@@ -2,6 +2,9 @@
 
   comethoufont doctor                      environment probe
   comethoufont bases [--axes]              hand-picked bases (Phase 1) with notes and axes
+  comethoufont directions [--words warm,70s] [--targets JSON] [--category SERIF] [--n 5]
+                                           rank corpus families for a brief (fit + distance from the pool)
+  comethoufont measure FONT|RECIPE         measurements, z-scores, distance from the common pool
   comethoufont ops                         operations and what they do
   comethoufont new BASE FAMILY [--op JSON]... [--why TEXT] [-o recipe.json]
   comethoufont build RECIPE [-o DIR]       recipe/specimen -> fonts + licence + recipe (fresh process)
@@ -12,6 +15,10 @@
   comethoufont check RECIPE [--fontbakery] [--diff] [-o DIR]   invariants vs the reference build (+ QA)
   comethoufont settings SPECIMEN_OR_RECIPES SETTINGS_FILE [--pick X] [--pin] [-o recipe.json]
   comethoufont extract SPECIMEN [-o DIR]   recipes embedded in a specimen
+  comethoufont rebuild RECIPE|SPECIMEN [--pick A] [-o DIR]   rebuild and verify against the recorded hash
+  comethoufont package RECIPE|SPECIMEN [--pick A] -o DIR [--tokens tokens.json] [--weights regular=400,...]
+                       [--sizes body=16,...] [--fallback Arial]   design-system package
+  comethoufont browser-proof PKG [--css site.css]... [--html snippet.html] [-o PNG]   needs Playwright
 """
 from __future__ import annotations
 
@@ -49,6 +56,52 @@ def cmd_bases(a):
                           "hidden": bool(x.flags & 1)} for x in tt["fvar"].axes] if "fvar" in tt else []
             e["features"] = feature_tags(tt)
         out.append(e)
+    _out(out)
+
+
+def cmd_directions(a):
+    from . import corpus
+    if not corpus.rows():
+        raise RuntimeError("no corpus in this install (data/corpus.jsonl missing)")
+    targets, prov = corpus.targets_from_words(a.words.split(",")) if a.words else ({}, {})
+    if a.targets:
+        targets.update(json.loads(a.targets))
+    if not targets:
+        raise SystemExit("give --words and/or --targets")
+    cats = a.category.split(",") if a.category else None
+    if not cats and a.words:
+        v = corpus.vocabulary()["words"]
+        cats = sorted({c for w in a.words.split(",") for c in (v.get(w.strip().lower()) or {}).get("categories", [])}) or None
+    res = corpus.rank(targets, cats, n=a.n, exclude=(a.exclude or "").split(",") if a.exclude else None, need_axes=a.need_axes)
+    levers = {}
+    if a.words:
+        v = corpus.vocabulary()["words"]
+        for w in a.words.split(","):
+            e = v.get(w.strip().lower()) or {}
+            e = v.get(e["same_as"], {}) if "same_as" in e else e
+            if e.get("levers"):
+                levers[w.strip()] = e["levers"]
+    _out({"targets": targets, "from_words": prov, "categories": cats, "levers": levers,
+          "corpus": {"families": len(corpus.rows()), "commit": corpus.meta().get("gf_commit")}, "directions": res})
+
+
+def cmd_measure(a):
+    from . import corpus
+    from .measure.metrics import measure
+    from fontTools.ttLib import TTFont
+    src = Path(a.source)
+    if src.suffix in (".ttf", ".otf", ".woff2"):
+        font = src
+    else:
+        from . import build
+        rep = build.build_isolated(_recipe_from(a.source), Path(tempfile.mkdtemp(prefix="cmtf-m-")))
+        font = Path(rep["files"]["ttf"])
+    m = measure(TTFont(font))
+    out = {"font": str(font), "measure": m}
+    if corpus.rows():
+        d, near = corpus.pool_distance(m)
+        out |= {"z": dict(zip(corpus.meta()["features"], [round(x, 2) for x in corpus.z(m)])),
+                "pool_distance": d, "nearest_pool": near, "about": corpus.describe(m)}
     _out(out)
 
 
@@ -222,6 +275,68 @@ def cmd_extract(a):
     _out({"ok": True, "recipes": paths})
 
 
+def _recipe_pick(source: str, pick: str | None) -> dict:
+    from . import recipe as rcp
+    text = Path(source).read_text()
+    if text.lstrip().startswith("{"):
+        return rcp.load(Path(source))
+    rs = rcp.extract_all(text)
+    if not rs:
+        raise SystemExit("no recipe found in that file")
+    if len(rs) > 1 and not pick:
+        raise SystemExit(f"the specimen holds {len(rs)} recipes ({', '.join(r['name']['family'] for r in rs)}); pass --pick A..")
+    r = rs["ABCDEFGH".index(pick)] if pick else rs[0]
+    rcp.validate(r)
+    return r
+
+
+def cmd_rebuild(a):
+    from . import build
+    r = _recipe_pick(a.source, a.pick)
+    recorded = (r.get("result") or {}).get("content_hash")
+    outdir = Path(a.o or f"build/{r['name']['family'].replace(' ', '')}")
+    rep = build.build_isolated(r, outdir)
+    same = recorded == rep["content_hash"] if recorded else None
+    note = ("identical to the recorded build" if same else
+            "no hash recorded in this recipe" if same is None else
+            f"differs from the recorded build (recorded with {r.get('tool')}; check tool versions)")
+    _out({"ok": same is not False, "family": rep["family"], "verified": same, "note": note,
+          "content_hash": rep["content_hash"], "recorded_hash": recorded, "files": rep["files"]})
+
+
+def cmd_package(a):
+    from . import build, ds
+    r = _recipe_pick(a.source, a.pick)
+    out = Path(a.o)
+    rep = build.build_isolated(r, out / "_build")
+    weights = sizes = None
+    if a.tokens:
+        weights, sizes = ds.read_scales(json.loads(Path(a.tokens).read_text()))
+    if a.weights:
+        weights = {k: float(v) for k, v in (x.split("=") for x in a.weights.split(","))}
+    if a.sizes:
+        sizes = {k: float(v) for k, v in (x.split("=") for x in a.sizes.split(","))}
+    from . import corpus, fetch
+    category = (corpus.by_key().get(r["base"]["key"]) or {}).get("category")
+    if not category:
+        try:
+            category = fetch.base_info(r["base"]["key"]).get("category")
+        except KeyError:
+            category = None
+    res = ds.package(out / "_build", out, weights=weights or None, sizes=sizes or None, category=category, fallback=a.fallback)
+    import shutil
+    shutil.rmtree(out / "_build", ignore_errors=True)
+    _out({"ok": True, **res, "content_hash": rep["content_hash"]})
+
+
+def cmd_browser_proof(a):
+    from .proof import browser
+    if not browser.available():
+        raise RuntimeError("Playwright is not installed here (pip install 'comethoufont[browser]'); use proof/compare instead")
+    out = browser.render(Path(a.pkg), Path(a.o), [Path(c) for c in a.css or []], Path(a.html).read_text() if a.html else None)
+    _out({"ok": True, "png": str(out)})
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="comethoufont", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--version", action="version", version=__version__)
@@ -229,6 +344,10 @@ def main(argv=None):
     sp.add_parser("doctor").set_defaults(fn=cmd_doctor)
     q = sp.add_parser("bases"); q.add_argument("--axes", action="store_true"); q.set_defaults(fn=cmd_bases)
     sp.add_parser("ops").set_defaults(fn=cmd_ops)
+    q = sp.add_parser("directions"); q.add_argument("--words"); q.add_argument("--targets"); q.add_argument("--category")
+    q.add_argument("--n", type=int, default=5); q.add_argument("--exclude"); q.add_argument("--need-axes", action="store_true")
+    q.set_defaults(fn=cmd_directions)
+    q = sp.add_parser("measure"); q.add_argument("source"); q.set_defaults(fn=cmd_measure)
     q = sp.add_parser("new"); q.add_argument("base"); q.add_argument("family"); q.add_argument("--op", action="append")
     q.add_argument("--why"); q.add_argument("--italic", action="store_true"); q.add_argument("-o"); q.set_defaults(fn=cmd_new)
     q = sp.add_parser("build"); q.add_argument("recipe"); q.add_argument("-o"); q.set_defaults(fn=cmd_build)
@@ -246,6 +365,13 @@ def main(argv=None):
     q.add_argument("--diff", action="store_true"); q.add_argument("-o"); q.set_defaults(fn=cmd_check)
     q = sp.add_parser("settings"); q.add_argument("source"); q.add_argument("settings"); q.add_argument("--pick")
     q.add_argument("--pin", action="store_true"); q.add_argument("-o", default="refined.recipe.json"); q.set_defaults(fn=cmd_settings)
+    q = sp.add_parser("rebuild"); q.add_argument("source"); q.add_argument("--pick"); q.add_argument("-o")
+    q.set_defaults(fn=cmd_rebuild)
+    q = sp.add_parser("package"); q.add_argument("source"); q.add_argument("--pick"); q.add_argument("-o", required=True)
+    q.add_argument("--tokens"); q.add_argument("--weights"); q.add_argument("--sizes")
+    q.add_argument("--fallback", choices=["Arial", "Times New Roman", "Courier New"]); q.set_defaults(fn=cmd_package)
+    q = sp.add_parser("browser-proof"); q.add_argument("pkg"); q.add_argument("--css", action="append"); q.add_argument("--html")
+    q.add_argument("-o", default="browser-proof.png"); q.set_defaults(fn=cmd_browser_proof)
     q = sp.add_parser("extract"); q.add_argument("specimen"); q.add_argument("-o"); q.set_defaults(fn=cmd_extract)
     a = p.parse_args(argv)
     try:

@@ -118,6 +118,20 @@ def _licence_blocks(items: list[tuple[str, str, str]]) -> list[dict]:
     return list(out.values())
 
 
+def _distance_note(rep: dict) -> str:
+    """' · 2.4 from the pool (nearest: Lora)' when a corpus is installed."""
+    try:
+        from .. import corpus
+        from ..measure.metrics import measure
+        from fontTools.ttLib import TTFont
+        if not corpus.rows():
+            return ""
+        d, near = corpus.pool_distance(measure(TTFont(rep["files"]["ttf"])))
+        return f" · {d:.1f} from the common pool (nearest: {near})"
+    except Exception:
+        return ""
+
+
 def _toggles(report: dict, r: dict) -> list[str]:
     """Optional features worth a toggle; features already made default by the recipe are left out."""
     frozen = {t for o in r["ops"] if o["op"] == "features.default" for t in o["args"]["features"]}
@@ -156,7 +170,7 @@ def grid(cands: list[Candidate], out: Path, brief: str, sample: str | None = Non
         faces.append(_face(f"cmtf-{fid}", woff))
         orig = original_instance(r)
         faces.append(_face(f"cmtf-{fid}-orig", orig))
-        fonts.append({"id": fid, "role": "candidate", "label": rep["family"], "from": f"from {rep['base']}",
+        fonts.append({"id": fid, "role": "candidate", "label": rep["family"], "from": f"from {rep['base']}" + _distance_note(rep),
                       "why": c.why or r.get("why", ""), "css": f"cmtf-{fid}", "axes": _axes(rep["font"]["axes"]),
                       "toggles": _toggles(rep, r), "feature_names": rep["font"]["feature_names"],
                       "orig": {"css": f"cmtf-{fid}-orig", "axes": []}, "recipe": True})

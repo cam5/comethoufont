@@ -84,17 +84,23 @@ def bases() -> dict:
 
 
 def base_info(key: str) -> dict:
-    b = bases()["bases"]
-    k = key.lower().replace(" ", "").replace("-", "")
-    if k not in b:
-        raise KeyError(f"unknown base {key!r}; known: {', '.join(sorted(b))}")
-    return b[k] | {"key": k}
+    """A base: hand-resolved (data/bases.json) first, then any family in the corpus."""
+    b = bases()
+    k = key.lower().replace(" ", "").replace("-", "").replace("_", "")
+    if k in b["bases"]:
+        return b["bases"][k] | {"key": k, "gf_repo": b["gf_repo"], "gf_commit": b["gf_commit"]}
+    from .. import corpus
+    r = corpus.by_key().get(k)
+    if r:
+        m = corpus.meta()
+        return r | {"key": k, "notes": corpus.describe(r["measure"]), "gf_repo": m["gf_repo"], "gf_commit": m["gf_commit"]}
+    raise KeyError(f"unknown base {key!r}: not a hand-picked base and not in the corpus")
 
 
 def base_font(key: str, italic: bool = False) -> tuple[dict, Path]:
     """Fetch the GF binary for a base. Returns (font entry, local path)."""
-    info, meta = base_info(key), bases()
+    info = base_info(key)
     f = next((f for f in info["fonts"] if f["italic"] == italic), None)
     if f is None:
         raise KeyError(f"{key} has no {'italic' if italic else 'upright'} font")
-    return f, get_file(meta["gf_repo"], meta["gf_commit"], f["path"], f["sha256"])
+    return f, get_file(info["gf_repo"], info["gf_commit"], f["path"], f["sha256"])

@@ -17,7 +17,7 @@ class RecipeError(ValueError):
 
 def new(base: str, family: str, ops: list[dict] | None = None, italic: bool = False, why: str = "") -> dict:
     """Scaffold a recipe for a base. names.rename is appended automatically if missing."""
-    info, meta = fetch.base_info(base), fetch.bases()
+    info = fetch.base_info(base)
     f = next(x for x in info["fonts"] if x["italic"] == italic)
     ops = list(ops or [])
     if not any(o["op"] == "names.rename" for o in ops):
@@ -32,11 +32,11 @@ def new(base: str, family: str, ops: list[dict] | None = None, italic: bool = Fa
             "key": info["key"],
             "family": info["family"],
             "license": {"id": info["license_id"], "rfn": None, "copyright": None},
-            "source": {"kind": "gf-binary", "repo": meta["gf_repo"], "commit": meta["gf_commit"],
+            "source": {"kind": "gf-binary", "repo": info["gf_repo"], "commit": info["gf_commit"],
                        "path": f["path"], "sha256": f["sha256"]},
-            "upstream": {k: v for k, v in info["upstream"].items() if k != "source"},
+            "upstream": {k: v for k, v in (info.get("upstream") or {}).items() if k != "source"},
             **({"upstream_source": {"repo": info["upstream"]["repo"], "commit": info["upstream"]["commit"],
-                                    **info["upstream"]["source"]}} if info["upstream"].get("source") else {}),
+                                    **info["upstream"]["source"]}} if (info.get("upstream") or {}).get("source") else {}),
         },
         "ops": [{"v": 1, **o} if "v" not in o else o for o in ops],
         "outputs": {"subset": "latin", "formats": ["ttf", "woff2"]},

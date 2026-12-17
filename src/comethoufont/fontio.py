@@ -22,7 +22,7 @@ SUBSETS = {"latin-core": LATIN_CORE, "latin": LATIN, "ascii": ASCII}
 def load(path_or_bytes) -> TTFont:
     if isinstance(path_or_bytes, (bytes, bytearray)):
         path_or_bytes = io.BytesIO(path_or_bytes)
-    tt = TTFont(path_or_bytes, lazy=False)
+    tt = TTFont(path_or_bytes, lazy=False, recalcTimestamp=False)
     tt.ensureDecompiled()
     return tt
 
@@ -31,6 +31,7 @@ def to_bytes(tt: TTFont, flavor: str | None = None) -> bytes:
     b = io.BytesIO()
     old = tt.flavor
     tt.flavor = flavor
+    tt.recalcTimestamp = False  # head.modified comes from the base, never the clock: rebuilds are byte-identical
     try:
         tt.save(b)
     finally:

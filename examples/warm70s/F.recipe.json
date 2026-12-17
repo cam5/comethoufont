@@ -1,0 +1,83 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "marmalune-20261217-186f",
+  "name": {
+    "family": "Marmalune"
+  },
+  "why": "Found by the corpus search: soft (0.6 sharp corners per letter), wide, very tight, tall x-height. Pushed toward 70s display: heavier default, tighter still.",
+  "base": {
+    "key": "sourgummy",
+    "family": "Sour Gummy",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": null,
+      "copyright": null
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/sourgummy/SourGummy[wdth,wght].ttf",
+      "sha256": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6"
+    },
+    "upstream": {
+      "repo": "googlefonts/Sour-Gummy-Fonts",
+      "commit": "36ed784f767ea3c7a56d8141ab187e49d3e9bb8d",
+      "license_path": null
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "wdth": [
+            100,
+            110,
+            125
+          ],
+          "wght": [
+            300,
+            650,
+            900
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.track",
+      "args": {
+        "units_per_1000": -10
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Marmalune"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.3.0"
+  },
+  "result": null,
+  "history": []
+}

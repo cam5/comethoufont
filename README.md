@@ -4,12 +4,15 @@ Vibe brief in, distinctive custom typeface out: built by **modifying open-licens
 (OFL / Apache), tuned to one design system, delivered as an interactive HTML specimen
 that carries its own rebuild recipe.
 
-Status: Tier 0 (settings) and **Tier 1 (outline edits on upstream sources)**, recipes, specimens, invariant checks, proofs, fontbakery/diffenator2. See [PLAN.md](PLAN.md).
+Status: corpus of 1,837 measured Google Fonts families with brief-to-direction ranking and
+distance from the common pool; Tier 0 (settings) and Tier 1 (outline edits on upstream sources);
+recipes, specimens, invariant checks, proofs, fontbakery/diffenator2; rebuild and design-system
+packaging (woff2 by unicode-range, metric-matched fallback, DTCG tokens). See [PLAN.md](PLAN.md).
 
 ```bash
-pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.3.0"
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.4.0"
 comethoufont doctor
-comethoufont bases --axes
+comethoufont directions --words warm,70s,confident
 comethoufont new fraunces "Amberlow" -o A.recipe.json --op '{"op":"axes.limit","args":{"limits":{"SOFT":100,"wght":[300,600,900]}}}'
 comethoufont grid A.recipe.json B.recipe.json C.recipe.json --brief "warm, a bit 70s" -o grid.html
 ```

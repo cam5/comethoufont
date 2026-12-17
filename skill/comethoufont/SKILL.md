@@ -18,7 +18,7 @@ Principles:
 ## 0. Setup (every session)
 
 ```bash
-pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.3.0"
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.4.0"
 comethoufont doctor
 ```
 If `ok` is false, report which check failed and stop. Fonts download on demand from
@@ -42,9 +42,26 @@ they said "just go".
 
 ## 2. Directions
 
-`comethoufont bases --axes` lists the available bases with their axes, features and notes. Pick
-**3–5 directions on different bases**, and prefer bases far from the common pool (Inter, Roboto,
-Poppins…). For each, write a recipe:
+Turn the agreed targets into a search of the whole corpus (every Latin family in Google Fonts,
+measured: x-height, weight, contrast, width, aperture, ascenders, descenders, spacing):
+
+```bash
+comethoufont directions --words warm,70s,confident --n 6
+comethoufont directions --targets '{"xh_cap":1.4,"spacing":-1,"contrast":0.4,"stem":0.8}' --category SERIF,DISPLAY
+```
+Targets are z-scores (+1 = one standard deviation above the corpus; `contrast` + = more monoline).
+`--words` sums starting targets from the vocabulary; adjust them with `--targets` to match what
+the person agreed in step 1, and say what you changed. Each result has a fit per feature, a
+plain-language `about`, its distance from the common pool, available axes, stylistic sets, and
+whether it supports outline edits (`tier1`). `levers` suggests which ops push each word further.
+
+Pick **3–5 directions on different bases**: usually the best fits, plus one wildcard that is far
+from the pool. Explain each in one line of typographic terms. Any corpus family works as a base
+(`comethoufont new <key> …`); the build confirms its licence upstream and refuses if it can't.
+`comethoufont measure <font or recipe>` gives the same numbers for anything you build, including
+how far a candidate ends up from the pool after its recipe.
+
+For each direction, write a recipe:
 
 ```bash
 comethoufont new fraunces "Amberlow" -o A.recipe.json --why "One line in typographic terms" \
@@ -100,7 +117,7 @@ fontmake. That's what makes the result its own face. Only bases with `"tier1": t
 `comethoufont bases` support it (Fraunces, Bricolage Grotesque, Commissioner today).
 
 ```bash
-pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.3.0"   # adds fontmake
+pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.4.0"   # adds fontmake
 ```
 Outline ops go **before** Tier 0 ops, and `outline.round_corners` goes **last** among them:
 - `outline.weight {x, y}`: stems (x) and horizontals (y), as fractions of the master's own stroke. `y>0` lowers contrast (friendlier, sturdier); `y<0` raises it. Range −0.5..0.8.
@@ -117,7 +134,7 @@ the others is usually a bug, not a style. Always look at a proof at display size
 ## 5. Final checks, then deliver
 
 ```bash
-pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.3.0"   # once
+pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.4.0"   # once
 comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 ```
 - `fail` blocks delivery. `fontbakery` reports only checks that are **worse than the base**; upstream issues are listed as inherited and don't block.
@@ -128,6 +145,23 @@ comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 - Final specimen (from the file): type tester, ladder, spacing, paragraphs, numerals, UI in context, recipe, licence. Its download button only works where the page's `downloads` capability is available.
 - Also hand over the files from `build/<Family>/`: `.ttf`, `.woff2`, `OFL.txt`, `.recipe.json`. In claude.ai, copy them to the outputs folder.
 - Say what they can do: use the fonts; the OFL licence and copyright must travel with them; the name is theirs; the recipe rebuilds the font anywhere (`comethoufont build`).
+
+## 6. Into a design system (Claude Code, in the person's repo)
+
+Starting point: the final specimen HTML or its recipe, pasted or saved in the repo.
+
+```bash
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.4.0"
+comethoufont rebuild specimen.html --pick A -o build/font        # verified against the recorded hash
+comethoufont package specimen.html --pick A -o src/fonts/<family> \
+  --tokens path/to/design-tokens.json                             # reads its weight and size scales
+comethoufont browser-proof src/fonts/<family> --css src/styles/global.css --html snippet.html -o proof.png
+```
+- **rebuild** says `identical` when the tool version matches the recording. If not, it says which versions differ. Install the recorded version for byte-identical files, or accept the new build after `check`.
+- **package** writes woff2 split by `unicode-range` (Latin core, Latin extended), `font.css` with a metric-matched fallback face (size-adjust plus ascent, descent and line-gap overrides, to minimise layout shift), DTCG `tokens.json` and `tokens.css` (weights clamped to the font's range and reported; sizes with optical size when the font has opsz), `OFL.txt`, the recipe and a README. Read `capCenterOffsetEm`: 0 means capitals centre in controls of any height. If it isn't near 0 and the system centres text in buttons, add `vmetrics.set ui-centered` to the recipe and rebuild.
+- Wire it in the way the repo already loads fonts (CSS import, framework font loader, token pipeline). Never hand-edit the generated files; change the recipe and repackage.
+- **browser-proof** (needs Playwright) shows the font inside the repo's real CSS. Use the repo's own components as `--html` when you can.
+- Commit the recipe next to the fonts. It's the source of truth.
 
 ## Resume
 

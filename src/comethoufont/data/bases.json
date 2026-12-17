@@ -31,7 +31,10 @@
           "path": "sources/Roman/Fraunces.designspace"
         }
       },
-      "tier1": true
+      "tier1": true,
+      "category": [
+        "SERIF"
+      ]
     },
     "recursive": {
       "family": "Recursive",
@@ -52,7 +55,11 @@
         "commit": "071fc21f217781110d67e8d0bf5021f31cbdcb85",
         "license_path": "OFL.txt"
       },
-      "tier1": false
+      "tier1": false,
+      "category": [
+        "SANS_SERIF",
+        "MONOSPACE"
+      ]
     },
     "robotoflex": {
       "family": "Roboto Flex",
@@ -73,7 +80,10 @@
         "commit": "739e06dc46ebb14cddd88b9768a6c1504d4677f6",
         "license_path": "OFL.txt"
       },
-      "tier1": false
+      "tier1": false,
+      "category": [
+        "SANS_SERIF"
+      ]
     },
     "bricolagegrotesque": {
       "family": "Bricolage Grotesque",
@@ -98,7 +108,10 @@
           "path": "sources/BricolageGrotesque.glyphs"
         }
       },
-      "tier1": true
+      "tier1": true,
+      "category": [
+        "SANS_SERIF"
+      ]
     },
     "commissioner": {
       "family": "Commissioner",
@@ -123,7 +136,10 @@
           "path": "sources/Commissioner.glyphs"
         }
       },
-      "tier1": true
+      "tier1": true,
+      "category": [
+        "SANS_SERIF"
+      ]
     },
     "inter": {
       "family": "Inter",
@@ -150,7 +166,10 @@
         "commit": "66647c0bbbe41a850d79d9c76fb13add3378940f",
         "license_path": "LICENSE.txt"
       },
-      "tier1": false
+      "tier1": false,
+      "category": [
+        "SANS_SERIF"
+      ]
     }
   }
 }

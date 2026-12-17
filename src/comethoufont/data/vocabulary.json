@@ -1,0 +1,407 @@
+{
+  "_doc": "Starting points, not rules. targets are z-scores (+1 = one standard deviation above the corpus) for measure/metrics.py features. contrast is thin/thick, so +contrast = MORE monoline (lower contrast). spacing + = looser. levers suggest Tier 0/1 ops that push further in the same direction. categories narrow the base search when a word implies a genre. corners + = more angular (sharp corners per letter).",
+  "words": {
+    "warm": {
+      "targets": {
+        "aperture": 0.5,
+        "contrast": 0.3,
+        "xh_cap": 0.4,
+        "corners": -0.8
+      },
+      "levers": [
+        "outline.round_corners",
+        "SOFT",
+        "outline.weight y>0"
+      ],
+      "note": "soft shapes, open counters, nothing sharp or cold"
+    },
+    "70s": {
+      "targets": {
+        "xh_cap": 1.3,
+        "spacing": -1.0,
+        "width": 0.4,
+        "asc": -0.6,
+        "desc": -0.6,
+        "corners": -0.5
+      },
+      "levers": [
+        "outline.xheight >1",
+        "spacing.scale <1",
+        "outline.round_corners",
+        "tight tracking"
+      ],
+      "note": "big x-height, tight setting, soft or ball terminals (Cooper, Avant Garde, Souvenir era)"
+    },
+    "seventies": {
+      "same_as": "70s"
+    },
+    "retro": {
+      "targets": {
+        "xh_cap": 0.8,
+        "spacing": -0.5,
+        "corners": -0.3
+      },
+      "levers": [
+        "outline.round_corners",
+        "features.default ss"
+      ],
+      "note": "period cues; pin down which period"
+    },
+    "confident": {
+      "targets": {
+        "stem": 0.8,
+        "xh_cap": 0.4,
+        "spacing": -0.4
+      },
+      "levers": [
+        "wght default 600+",
+        "outline.weight x>0"
+      ],
+      "note": "weight and presence, tighter"
+    },
+    "bold": {
+      "targets": {
+        "stem": 1.2
+      },
+      "levers": [
+        "wght default 700"
+      ]
+    },
+    "friendly": {
+      "targets": {
+        "aperture": 0.8,
+        "contrast": 0.5,
+        "xh_cap": 0.6,
+        "corners": -0.8
+      },
+      "levers": [
+        "outline.round_corners",
+        "CASL",
+        "SOFT"
+      ],
+      "note": "open, round, approachable"
+    },
+    "playful": {
+      "targets": {
+        "contrast": 0.3,
+        "xh_cap": 0.5,
+        "aperture": 0.5,
+        "corners": -0.4
+      },
+      "levers": [
+        "WONK",
+        "CASL",
+        "features.default ss"
+      ],
+      "categories": [
+        "DISPLAY",
+        "HANDWRITING",
+        "SANS_SERIF"
+      ]
+    },
+    "quirky": {
+      "targets": {},
+      "levers": [
+        "WONK",
+        "features.default ss",
+        "outline.width"
+      ],
+      "note": "prefer bases with unusual stylistic sets; distance from pool matters most"
+    },
+    "elegant": {
+      "targets": {
+        "contrast": -1.2,
+        "stem": -0.5,
+        "asc": 0.8,
+        "width": -0.3
+      },
+      "levers": [
+        "opsz high",
+        "outline.weight y<0"
+      ],
+      "categories": [
+        "SERIF",
+        "DISPLAY"
+      ]
+    },
+    "luxury": {
+      "targets": {
+        "contrast": -1.4,
+        "width": 0.3,
+        "spacing": 0.6
+      },
+      "levers": [
+        "positive tracking",
+        "opsz high"
+      ],
+      "categories": [
+        "SERIF",
+        "DISPLAY"
+      ]
+    },
+    "editorial": {
+      "targets": {
+        "contrast": -0.7,
+        "xh_cap": -0.2
+      },
+      "levers": [
+        "opsz"
+      ],
+      "categories": [
+        "SERIF"
+      ]
+    },
+    "bookish": {
+      "targets": {
+        "contrast": -0.6,
+        "xh_cap": -0.5,
+        "asc": 0.5
+      },
+      "categories": [
+        "SERIF"
+      ]
+    },
+    "literary": {
+      "same_as": "bookish"
+    },
+    "technical": {
+      "targets": {
+        "contrast": 0.8,
+        "aperture": -0.3,
+        "width": -0.2,
+        "spacing": 0.3,
+        "corners": 0.6
+      },
+      "levers": [
+        "MONO",
+        "features.default zero/tnum"
+      ],
+      "categories": [
+        "SANS_SERIF",
+        "MONOSPACE"
+      ]
+    },
+    "engineered": {
+      "same_as": "technical"
+    },
+    "modern": {
+      "targets": {
+        "contrast": 0.6,
+        "xh_cap": 0.4
+      },
+      "categories": [
+        "SANS_SERIF"
+      ]
+    },
+    "minimal": {
+      "targets": {
+        "contrast": 0.8,
+        "stem": -0.3
+      },
+      "categories": [
+        "SANS_SERIF"
+      ]
+    },
+    "geometric": {
+      "targets": {
+        "contrast": 0.8,
+        "width": 0.6,
+        "aperture": 0.3
+      },
+      "categories": [
+        "SANS_SERIF"
+      ],
+      "note": "circular o, single-storey a often"
+    },
+    "humanist": {
+      "targets": {
+        "aperture": 1.0,
+        "contrast": 0.0
+      },
+      "categories": [
+        "SANS_SERIF"
+      ]
+    },
+    "grotesque": {
+      "targets": {
+        "aperture": -0.7,
+        "contrast": 0.5
+      },
+      "categories": [
+        "SANS_SERIF"
+      ]
+    },
+    "condensed": {
+      "targets": {
+        "width": -1.5
+      },
+      "levers": [
+        "wdth",
+        "outline.width <1"
+      ]
+    },
+    "compact": {
+      "targets": {
+        "width": -0.8,
+        "spacing": -0.6
+      },
+      "levers": [
+        "outline.width <1",
+        "spacing.scale <1"
+      ]
+    },
+    "dense": {
+      "same_as": "compact"
+    },
+    "wide": {
+      "targets": {
+        "width": 1.4
+      },
+      "levers": [
+        "wdth",
+        "XTRA",
+        "outline.width >1"
+      ]
+    },
+    "airy": {
+      "targets": {
+        "spacing": 1.0,
+        "aperture": 0.6,
+        "stem": -0.4
+      },
+      "levers": [
+        "positive tracking",
+        "spacing.scale >1"
+      ]
+    },
+    "calm": {
+      "targets": {
+        "contrast": 0.4,
+        "spacing": 0.4,
+        "stem": -0.2
+      }
+    },
+    "light": {
+      "targets": {
+        "stem": -1.0
+      },
+      "levers": [
+        "wght default 300"
+      ]
+    },
+    "heavy": {
+      "targets": {
+        "stem": 1.5
+      },
+      "levers": [
+        "wght default 800"
+      ]
+    },
+    "sharp": {
+      "targets": {
+        "contrast": -0.6,
+        "aperture": -0.3,
+        "corners": 1.0
+      },
+      "levers": [
+        "avoid round_corners"
+      ]
+    },
+    "soft": {
+      "targets": {
+        "contrast": 0.4,
+        "corners": -1.2
+      },
+      "levers": [
+        "outline.round_corners",
+        "SOFT",
+        "outline.weight y>0"
+      ]
+    },
+    "brutal": {
+      "targets": {
+        "stem": 1.2,
+        "contrast": 0.8,
+        "spacing": -0.8,
+        "aperture": -0.6,
+        "corners": 0.8
+      },
+      "levers": [
+        "outline.width <1",
+        "tight tracking"
+      ]
+    },
+    "brutalist": {
+      "same_as": "brutal"
+    },
+    "classic": {
+      "targets": {
+        "contrast": -0.5
+      },
+      "categories": [
+        "SERIF"
+      ]
+    },
+    "approachable": {
+      "same_as": "friendly"
+    },
+    "serious": {
+      "targets": {
+        "contrast": -0.3,
+        "aperture": -0.2,
+        "stem": 0.2
+      }
+    },
+    "loud": {
+      "targets": {
+        "stem": 1.3,
+        "width": 0.6,
+        "spacing": -0.6
+      },
+      "categories": [
+        "DISPLAY",
+        "SANS_SERIF"
+      ]
+    },
+    "quiet": {
+      "targets": {
+        "stem": -0.5,
+        "spacing": 0.4
+      }
+    },
+    "handmade": {
+      "targets": {
+        "contrast": 0.2,
+        "corners": -0.3
+      },
+      "levers": [
+        "CASL",
+        "WONK"
+      ],
+      "categories": [
+        "HANDWRITING",
+        "DISPLAY"
+      ]
+    },
+    "organic": {
+      "targets": {
+        "aperture": 0.6,
+        "corners": -0.8
+      },
+      "levers": [
+        "outline.round_corners",
+        "SOFT"
+      ]
+    },
+    "crisp": {
+      "targets": {
+        "aperture": 0.3,
+        "spacing": 0.2,
+        "corners": 0.4
+      },
+      "levers": [
+        "avoid round_corners"
+      ]
+    }
+  }
+}

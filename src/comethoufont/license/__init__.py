@@ -16,6 +16,7 @@ from fontTools.ttLib import TTFont
 from .. import fetch
 
 ALLOWED = {"OFL-1.1", "Apache-2.0", "UFL-1.0"}
+UPSTREAM_LICENSE_NAMES = ["OFL.txt", "LICENSE.txt", "LICENSE.md", "LICENSE", "OFL.md", "LICENCE.txt", "LICENSE.OFL", "OFL"]
 
 
 class LicenseError(RuntimeError):
@@ -79,20 +80,27 @@ def _name(tt: TTFont, nid: int) -> str:
 
 def check_base(key: str, font_path=None) -> LicenseReport:
     """Run the licence gate for a base. Raises LicenseError on any problem."""
-    info, meta = fetch.base_info(key), fetch.bases()
+    info = fetch.base_info(key)
     texts: dict[str, str] = {}
     sources: dict[str, str | None] = {"metadata": info.get("license_id")}
-    texts["google/fonts"] = fetch.get_bytes(meta["gf_repo"], meta["gf_commit"], info["gf_license_path"]).decode("utf-8", "replace")
+    if not info.get("gf_license_path"):
+        raise LicenseError(f"{key}: no licence file in google/fonts. Refusing.")
+    texts["google/fonts"] = fetch.get_bytes(info["gf_repo"], info["gf_commit"], info["gf_license_path"]).decode("utf-8", "replace")
     sources["google/fonts"] = detect_id(texts["google/fonts"])
     up = info.get("upstream") or {}
-    if up.get("repo") and up.get("commit") and up.get("license_path"):
+    if not (up.get("repo") and up.get("commit")):
+        raise LicenseError(f"{key}: no upstream repository recorded. Refusing: licence must be confirmed upstream.")
+    names = [up["license_path"]] if up.get("license_path") else UPSTREAM_LICENSE_NAMES
+    for name in names:
         try:
-            texts["upstream"] = fetch.get_bytes(up["repo"], up["commit"], up["license_path"]).decode("utf-8", "replace")
+            texts["upstream"] = fetch.get_bytes(up["repo"], up["commit"], name).decode("utf-8", "replace")
             sources["upstream"] = detect_id(texts["upstream"])
-        except fetch.FetchError as e:
-            raise LicenseError(f"cannot read upstream licence for {key}: {e}. Refusing: licence must be confirmed upstream.")
+            break
+        except fetch.FetchError:
+            continue
     else:
-        raise LicenseError(f"{key}: upstream licence location unknown. Refusing: licence must be confirmed upstream.")
+        raise LicenseError(f"{key}: no licence file found upstream at {up['repo']}@{up['commit'][:10]}. "
+                           f"Refusing: licence must be confirmed upstream.")
     copyright = ""
     if font_path is not None:
         tt = TTFont(font_path, lazy=True)
