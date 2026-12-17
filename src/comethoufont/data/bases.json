@@ -1,0 +1,138 @@
+{
+  "gf_repo": "google/fonts",
+  "gf_commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+  "bases": {
+    "fraunces": {
+      "family": "Fraunces",
+      "role": "candidate",
+      "notes": "Soft 'Old Style' display serif. Levers: SOFT (0-100) rounds terminals, WONK swaps in leaning n/m/h, opsz 9-144 shifts contrast and spacing.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/fraunces/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+          "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+          "bytes": 414904,
+          "italic": true
+        },
+        {
+          "path": "ofl/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+          "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+          "bytes": 360440,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "undercasetype/Fraunces",
+        "commit": "d6d385783609ceb11ac0f220f3abd9f1631c8a36",
+        "license_path": "OFL.txt"
+      }
+    },
+    "recursive": {
+      "family": "Recursive",
+      "role": "candidate",
+      "notes": "Linear-to-casual sans/mono. Levers: CASL (casual brush), MONO (monospace), CRSV (cursive forms), slnt.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/recursive/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/recursive/Recursive[CASL,CRSV,MONO,slnt,wght].ttf",
+          "sha256": "653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c",
+          "bytes": 2379132,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "googlefonts/recursive",
+        "commit": "071fc21f217781110d67e8d0bf5021f31cbdcb85",
+        "license_path": "OFL.txt"
+      }
+    },
+    "robotoflex": {
+      "family": "Roboto Flex",
+      "role": "candidate",
+      "notes": "Parametric grotesque. Hidden axes XOPQ/YOPQ (stem thickness), XTRA (counter width), YTLC (x-height), YTUC/YTAS/YTDE/YTFI. Default is near the common pool; moves far when parametric axes are pushed.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/robotoflex/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/robotoflex/RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf",
+          "sha256": "9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281",
+          "bytes": 1787292,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "googlefonts/Roboto-Flex",
+        "commit": "739e06dc46ebb14cddd88b9768a6c1504d4677f6",
+        "license_path": "OFL.txt"
+      }
+    },
+    "bricolagegrotesque": {
+      "family": "Bricolage Grotesque",
+      "role": "candidate",
+      "notes": "Quirky grotesque with ink-trap-ish details at small opsz. Levers: opsz 12-96, wdth 75-100.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/bricolagegrotesque/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+          "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682",
+          "bytes": 408496,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "googlefonts/bricolage",
+        "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+        "license_path": "OFL.txt"
+      }
+    },
+    "commissioner": {
+      "family": "Commissioner",
+      "role": "candidate",
+      "notes": "Sans with flared terminals. Levers: FLAR (flare, 0-100), VOLM (volume, adds serif-like swelling), slnt.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/commissioner/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
+          "sha256": "866b403dd8ab4168858e1e8fca6485eea5c3ea7b99f7342039d083f28d561912",
+          "bytes": 728952,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "googlefonts/Commissioner",
+        "commit": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
+        "license_path": "OFL.txt"
+      }
+    },
+    "inter": {
+      "family": "Inter",
+      "role": "reference",
+      "notes": "Common-pool reference shown unmodified in grids.",
+      "license_id": "OFL-1.1",
+      "gf_license_path": "ofl/inter/OFL.txt",
+      "fonts": [
+        {
+          "path": "ofl/inter/Inter-Italic[opsz,wght].ttf",
+          "sha256": "acd98e64795781b2058f07b18475e0ecee2a0fe2b42a49e2f9e37d0d6bf66ce6",
+          "bytes": 906596,
+          "italic": true
+        },
+        {
+          "path": "ofl/inter/Inter[opsz,wght].ttf",
+          "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+          "bytes": 876576,
+          "italic": false
+        }
+      ],
+      "upstream": {
+        "repo": "googlefonts/inter",
+        "commit": "66647c0bbbe41a850d79d9c76fb13add3378940f",
+        "license_path": "LICENSE.txt"
+      }
+    }
+  }
+}

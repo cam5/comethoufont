@@ -1,0 +1,117 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "longsun-20261217-dcce",
+  "name": {
+    "family": "Longsun"
+  },
+  "why": "Wide, round, tall-x-height grotesque from Roboto Flex's hidden parametric axes: extra counter width and x-height, tight. Avant-garde-era confidence; far from Roboto once pushed.",
+  "base": {
+    "key": "robotoflex",
+    "family": "Roboto Flex",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": null,
+      "copyright": null
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/robotoflex/RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf",
+      "sha256": "9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281"
+    },
+    "upstream": {
+      "repo": "googlefonts/Roboto-Flex",
+      "commit": "739e06dc46ebb14cddd88b9768a6c1504d4677f6",
+      "license_path": "OFL.txt"
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "opsz": 36,
+          "GRAD": 0,
+          "slnt": 0,
+          "wdth": [
+            100,
+            125,
+            151
+          ],
+          "XTRA": [
+            500,
+            590,
+            603
+          ],
+          "YTLC": 560,
+          "YTUC": 712,
+          "YTAS": 760,
+          "YTDE": -190,
+          "YTFI": 738,
+          "XOPQ": [
+            60,
+            96,
+            160
+          ],
+          "YOPQ": [
+            60,
+            79,
+            110
+          ],
+          "wght": [
+            300,
+            600,
+            900
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "axes.unhide",
+      "args": {
+        "tags": [
+          "XTRA",
+          "XOPQ",
+          "YOPQ"
+        ]
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.track",
+      "args": {
+        "units_per_1000": -12
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Longsun"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.1.0"
+  },
+  "result": null,
+  "history": []
+}

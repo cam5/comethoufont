@@ -13,3 +13,5 @@ out/
 *.woff2
 !tests/fixtures/**
 .DS_Store
+examples/**/*.html
+.pytest_cache/

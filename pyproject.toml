@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "comethoufont"
+version = "0.1.0"
+description = "Vibe brief to custom typeface, by modifying open-licensed fonts. Recipes, specimens, proofs."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+  "fonttools[woff,unicode]>=4.69,<5",
+  "uharfbuzz>=0.45",
+  "skia-python>=87",
+  "certifi",
+]
+
+[project.optional-dependencies]
+qa = ["fontbakery>=1.0", "diffenator2>=0.5"]
+sources = ["fontmake>=3.10", "ufoLib2>=0.17", "glyphsLib>=6.10"]
+browser = ["playwright>=1.45"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+comethoufont = "comethoufont.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/comethoufont"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

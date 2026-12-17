@@ -1,0 +1,117 @@
+---
+name: comethoufont
+description: Design a distinctive custom typeface from a vibe brief ("warm, a bit 70s, confident") by modifying open-licensed fonts (OFL/Apache), in a chat. Shows candidates in an interactive HTML specimen, iterates from the person's picks, and ends with a final specimen, font files and a rebuild recipe. Use when someone wants a custom or "less generic" font for a brand, product or design system, wants to tune a typeface's character, or pastes a comethoufont recipe, specimen or "cmtf/1" settings block.
+---
+
+# comethoufont: vibe brief to custom typeface
+
+The person chooses by reacting, not by specifying. You translate their words into typographic
+terms, propose directions, build candidates, and show them in a specimen. They pick, slide and
+note, then paste a settings block back. All real work happens in the `comethoufont` CLI. Every
+command prints JSON.
+
+Principles:
+- **A font is a recipe**: upstream font at a pinned commit plus ordered, parameterised ops. Files are build output.
+- **Numbers over eyes**: anything measurable (widths, metrics, names, licences) comes from the CLI. Look at proof images only for texture, rhythm and character, and only with real text.
+- **Licences are a hard gate**: the build refuses anything unclear. Never work around it.
+
+## 0. Setup (every session)
+
+```bash
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.1.0"
+comethoufont doctor
+```
+If `ok` is false, report which check failed and stop. Fonts download on demand from
+raw.githubusercontent.com; nothing is bundled.
+
+## 1. Brief → typographic terms  (checkpoint)
+
+Restate the brief as 4–6 targets in glossary words (see `glossary.md`). For example, "warm, 70s,
+confident" becomes:
+
+| Quality | Target | Why |
+|---|---|---|
+| Terminals | soft, rounded, maybe ball | warmth; 70s display type |
+| x-height | tall | 70s grotesques and soft serifs |
+| Spacing | tight at display sizes | confident, punchy |
+| Weight | medium to heavy default | confidence |
+| Contrast | low to medium | friendly, not formal |
+
+Ask: "Does this match what you mean? Change anything." Don't build before they answer, unless
+they said "just go".
+
+## 2. Directions
+
+`comethoufont bases --axes` lists the available bases with their axes, features and notes. Pick
+**3–5 directions on different bases**, and prefer bases far from the common pool (Inter, Roboto,
+Poppins…). For each, write a recipe:
+
+```bash
+comethoufont new fraunces "Amberlow" -o A.recipe.json --why "One line in typographic terms" \
+  --op '{"op":"axes.limit","args":{"limits":{"opsz":72,"SOFT":[60,100,100],"WONK":1,"wght":[300,600,900]}}}' \
+  --op '{"op":"spacing.track","args":{"units_per_1000":-8}}' \
+  --op '{"op":"vmetrics.set","args":{"preset":"ui-centered","center":"mid"}}'
+```
+`comethoufont ops` documents every op. Tier 0 ops (no outline edits):
+- `axes.limit`: per axis, a number pins it, `[min,max]` narrows it, `[min,default,max]` narrows it and sets the default. Works on hidden parametric axes (Roboto Flex XTRA, YTLC…). Keep at most 2–3 axes free per candidate; the rest give character when pinned. Set `wght` defaults explicitly, because some bases default to 800–900.
+- `axes.unhide`: expose hidden axes to apps.
+- `features.default`: bake stylistic sets or alternates (`ss01`, `cv05`, `onum`…) in as the default.
+- `spacing.track`: tracking in 1/1000 em, baked in.
+- `vmetrics.set`: `ui-centered` puts cap height, x-height or their mean in the middle of the line box, so text centres in buttons.
+- `names.rename`: added automatically. **Name rules**: a new coined word, never the base's name or any part of it, never a Reserved Font Name, and not the name of an existing typeface you know of.
+
+## 3. Candidate grid  (checkpoint)
+
+```bash
+comethoufont grid A.recipe.json B.recipe.json C.recipe.json --brief "<their words>" \
+  --sample "<a line in their voice>" --build-dir build -o grid.html
+comethoufont proof build/Amberlow/Amberlow-VF.ttf -o A.png   # look: texture, rhythm, character
+```
+Check proofs before showing anything. If a candidate looks broken or too close to another, change
+its recipe and rebuild.
+
+**Publish `grid.html` as an artifact from the file.** Never retype its contents: it is about 1 MB
+of embedded fonts. Use a publish-from-file tool if you have one. Otherwise give the person the
+HTML file to open in a browser. Then tell them: pick one, move sliders, add a note, press
+**Copy settings**, and paste the block here.
+
+## 4. Refine  (loop)
+
+When they paste a block starting `cmtf/1`:
+```bash
+cat > pasted.txt   # their block, verbatim
+comethoufont settings grid.html pasted.txt -o refined.recipe.json   # add --pick X if no pick
+comethoufont specimen refined.recipe.json --sample "<their line>" --build-dir build -o specimen.html
+```
+Their axis values become the new defaults (ranges kept); tracking and features are baked in. Read
+their note and make the change it asks for in the recipe yourself (for example "less wobbly" →
+lower `SOFT`/`WONK`), then rebuild. Publish the single specimen the same way. Repeat until they're
+happy. Add `--pin` when they want axes other than weight fixed.
+
+## 5. Deliver
+
+- Final specimen (from the file): type tester, ladder, spacing, paragraphs, numerals, UI in context, recipe, licence. Its download button only works where the page's `downloads` capability is available.
+- Also hand over the files from `build/<Family>/`: `.ttf`, `.woff2`, `OFL.txt`, `.recipe.json`. In claude.ai, copy them to the outputs folder.
+- Say what they can do: use the fonts; the OFL licence and copyright must travel with them; the name is theirs; the recipe rebuilds the font anywhere (`comethoufont build`).
+
+## Resume
+
+- Pasted **recipe JSON**: save it, then `comethoufont specimen it.recipe.json -o specimen.html`.
+- **Specimen HTML** file: `comethoufont extract specimen.html -o recipes/`, then continue.
+- Pasted **settings block** with no specimen in this session: ask for the specimen or recipes. The block alone is not enough.
+
+## Stop and ask when
+
+- The build reports a licence problem. Never retry with a workaround; offer other bases.
+- A build fails twice on the same op.
+- Fewer than 3 bases fit the brief. Say which constraint is too tight.
+- A specimen is over budget. Narrow axes or use fewer candidates; never drop licence text.
+
+## Gates (what must pass before each step)
+
+| Before | Gate |
+|---|---|
+| Building anything | `doctor.ok` |
+| Every build | licence check (GF copy + upstream + name table agree; allowlisted; RFN-free name) runs inside the build |
+| Showing a grid | each candidate builds; you looked at its proof |
+| Delivering | specimen within budget; licence and attribution present (the builder enforces this) |

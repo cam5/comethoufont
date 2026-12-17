@@ -1,0 +1,85 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "amberlow-20261217-5f91",
+  "name": {
+    "family": "Amberlow"
+  },
+  "why": "Soft, chunky serif: SOFT at max rounds every terminal, wonky leaning n/m/h, display optical size. The Cooper-era warmth without Cooper.",
+  "base": {
+    "key": "fraunces",
+    "family": "Fraunces",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": null,
+      "copyright": null
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+    },
+    "upstream": {
+      "repo": "undercasetype/Fraunces",
+      "commit": "d6d385783609ceb11ac0f220f3abd9f1631c8a36",
+      "license_path": "OFL.txt"
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "opsz": 72,
+          "SOFT": [
+            60,
+            100,
+            100
+          ],
+          "WONK": 1,
+          "wght": [
+            300,
+            600,
+            900
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.track",
+      "args": {
+        "units_per_1000": -8
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Amberlow"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.1.0"
+  },
+  "result": null,
+  "history": []
+}

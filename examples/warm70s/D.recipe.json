@@ -1,0 +1,85 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "flarewell-20261217-7321",
+  "name": {
+    "family": "Flarewell"
+  },
+  "why": "Flared sans with swelling strokes (FLAR max, VOLM up): the warm humanist-display flavour of 70s packaging, confident at heavy weights.",
+  "base": {
+    "key": "commissioner",
+    "family": "Commissioner",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": null,
+      "copyright": null
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "sha256": "866b403dd8ab4168858e1e8fca6485eea5c3ea7b99f7342039d083f28d561912"
+    },
+    "upstream": {
+      "repo": "googlefonts/Commissioner",
+      "commit": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
+      "license_path": "OFL.txt"
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "FLAR": 100,
+          "VOLM": [
+            0,
+            60,
+            100
+          ],
+          "slnt": 0,
+          "wght": [
+            300,
+            600,
+            900
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.track",
+      "args": {
+        "units_per_1000": -6
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Flarewell"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.1.0"
+  },
+  "result": null,
+  "history": []
+}

@@ -4,7 +4,19 @@ Vibe brief in, distinctive custom typeface out: built by **modifying open-licens
 (OFL / Apache), tuned to one design system, delivered as an interactive HTML specimen
 that carries its own rebuild recipe.
 
-Status: **Phase 0, plan only.** See [PLAN.md](PLAN.md).
+Status: **Phase 1** (Tier 0 ops, recipes, specimens). See [PLAN.md](PLAN.md).
+
+```bash
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.1.0"
+comethoufont doctor
+comethoufont bases --axes
+comethoufont new fraunces "Amberlow" -o A.recipe.json --op '{"op":"axes.limit","args":{"limits":{"SOFT":100,"wght":[300,600,900]}}}'
+comethoufont grid A.recipe.json B.recipe.json C.recipe.json --brief "warm, a bit 70s" -o grid.html
+```
+
+The agent skill is in [skill/comethoufont/SKILL.md](skill/comethoufont/SKILL.md). A worked example
+(brief "warm, a bit 70s, confident": four recipes, a pasted settings block, the refined recipe) is in
+[examples/warm70s](examples/warm70s).
 
 - `scripts/doctor.py`: stdlib-only environment probe (run it in a claude.ai sandbox and paste the output back)
 - `spikes/`: Phase 0 prototypes (HarfBuzz + Skia text renderer, woff2 size measurement)
