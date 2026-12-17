@@ -29,6 +29,18 @@ def _res(check, status, detail, **data):
     return {"check": check, "status": status, "detail": detail, "data": data}
 
 
+def intended_letters(r: dict) -> set[str]:
+    """Letters a recipe changes on purpose (Tier 2 targets): shape checks report them, not flag them."""
+    out = set()
+    for o in r["ops"]:
+        a = o.get("args", {})
+        if o["op"] == "glyph.swap":
+            out |= {k for k in a.get("map", {}) if len(k) == 1}
+        elif o["op"] == "glyph.transplant":
+            out |= {k for k in a.get("glyphs", {}) if len(k) == 1}
+    return out
+
+
 def ref_recipe(r: dict) -> dict:
     """The comparison recipe: axis ops only, renamed to a neutral name."""
     from ..ops import get
@@ -125,11 +137,58 @@ def check_sidebearings(c: TTFont, r: TTFont, **opts):
     return _res("sidebearings", "fail" if issues else "pass", "; ".join(issues) or "matching shapes keep matching sidebearings", **data)
 
 
+def _pair_by_position(pc, pr):
+    """Greedy pairing of two equally long contour lists by position AND size -> [(area_c, area_r)].
+    Centroid distance (relative to contour size) separates a counter from an accent; the area ratio
+    separates concentric contours (o, 0, ring, @) that share a centroid."""
+    def cen(p):
+        return (sum(x for x, _ in p) / len(p), sum(y for _, y in p) / len(p))
+    cc, cr = [cen(p) for p in pc], [cen(p) for p in pr]
+    ac, ar = [abs(signed_area(p)) + 1 for p in pc], [abs(signed_area(p)) + 1 for p in pr]
+    def cost(i, j):
+        return math.dist(cc[i], cr[j]) / math.sqrt(ar[j]) + abs(math.log(ac[i] / ar[j]))
+    pairs = sorted((cost(i, j), i, j) for i in range(len(pc)) for j in range(len(pr)))
+    used_i, used_j, out = set(), set(), []
+    for _, i, j in pairs:
+        if i in used_i or j in used_j:
+            continue
+        used_i.add(i)
+        used_j.add(j)
+        out.append((signed_area(pc[i]), signed_area(pr[j])))
+    return out
+
+
+def _using(tt: TTFont, names: set[str]) -> set[str]:
+    """Glyphs that are, or are built from (via components, recursively), any of names."""
+    if not names or "glyf" not in tt:
+        return set(names)
+    glyf = tt["glyf"]
+    memo = {}
+    def uses(g):
+        if g in memo:
+            return memo[g]
+        memo[g] = False
+        gl = glyf[g]
+        memo[g] = g in names or (gl.isComposite() and any(uses(x.glyphName) for x in gl.components))
+        return memo[g]
+    return {g for g in tt.getGlyphOrder() if uses(g)}
+
+
 def check_contours(c: TTFont, r: TTFont, **opts):
     """Contour direction and count per glyph, across all glyphs both fonts share."""
     shared = sorted(set(c.getGlyphOrder()) & set(r.getGlyphOrder()))
+    intended = set(opts.get("intended") or ())
+    skip = _using(c, {_g(c, ch) for ch in intended if _g(c, ch)})  # redrawn on purpose
+    if intended:  # accented forms the build decomposed (à = a + grave) are redrawn too
+        import unicodedata
+        for cp, name in c.getBestCmap().items():
+            d = unicodedata.normalize("NFD", chr(cp))
+            if len(d) > 1 and d[0] in intended:
+                skip.add(name)
     flipped, recounted = [], []
     for g in shared:
+        if g in skip:
+            continue
         try:
             pc, pr = polygons(c, g), polygons(r, g)
         except Exception:
@@ -137,7 +196,9 @@ def check_contours(c: TTFont, r: TTFont, **opts):
         if len(pc) != len(pr):
             recounted.append(g)
             continue
-        if any((signed_area(a) > 0) != (signed_area(b) > 0) for a, b in zip(pc, pr) if abs(signed_area(b)) > 1):
+        # pair contours by position (nearest centroids), not index or size: reordering contours, or a
+        # counter and an accent swapping size order, is not damage; reversing a contour is
+        if any((a > 0) != (b > 0) for a, b in _pair_by_position(pc, pr) if abs(b) > 1):
             flipped.append(g)
     status = "fail" if flipped or recounted else "pass"
     return _res("contours", status,
@@ -345,11 +406,16 @@ def check_shape_drift(c: TTFont, r: TTFont, **opts):
     med = float(np.median(vals))
     mad = float(np.median(np.abs(vals - med)))
     cut = med - max(0.06, 5 * mad)
-    out = sorted((ch for ch, v in scores.items() if v < cut), key=lambda ch: scores[ch])
+    intended = set(opts.get("intended") or ())
+    flagged = sorted((ch for ch, v in scores.items() if v < cut), key=lambda ch: scores[ch])
+    out = [ch for ch in flagged if ch not in intended]
+    meant = [ch for ch in flagged if ch in intended]
     status = "fail" if len(out) > 6 else ("warn" if out else "pass")
     return _res("shape_drift", status,
-                f"median overlap with reference {med:.3f}" + (f"; outliers: {' '.join(out[:12])}" if out else "; no outliers"),
-                median=round(med, 4), outliers={ch: round(scores[ch], 3) for ch in out[:20]})
+                f"median overlap with reference {med:.3f}" + (f"; outliers: {' '.join(out[:12])}" if out else "; no outliers")
+                + (f"; changed on purpose (Tier 2): {' '.join(meant)}" if meant else ""),
+                median=round(med, 4), outliers={ch: round(scores[ch], 3) for ch in out[:20]},
+                intended={ch: round(scores[ch], 3) for ch in meant})
 
 
 ALL = [check_stems, check_overshoot, check_sidebearings, check_contours, check_extrema, check_composites,
@@ -357,14 +423,14 @@ ALL = [check_stems, check_overshoot, check_sidebearings, check_contours, check_e
 
 
 def run_invariants(cand: TTFont, ref: TTFont, base_family: str, rfn: list[str], only: list[str] | None = None,
-                   outline: bool = False) -> dict:
+                   outline: bool = False, intended: set[str] | None = None) -> dict:
     """outline=True when the recipe has outline (Tier 1+) ops: advances may change non-uniformly by design."""
     results = []
     for fn in ALL:
         if only and fn.__name__.replace("check_", "") not in only:
             continue
         try:
-            results.append(fn(cand, ref, outline=outline))
+            results.append(fn(cand, ref, outline=outline, intended=intended))
         except Exception as e:  # a check that crashes is a warning, never a silent pass
             results.append(_res(fn.__name__.replace("check_", ""), "warn", f"check could not run: {type(e).__name__}: {e}"))
     results.append(check_names(cand, base_family, rfn))

@@ -18,7 +18,7 @@ Principles:
 ## 0. Setup (every session)
 
 ```bash
-pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.4.0"
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
 comethoufont doctor
 ```
 If `ok` is false, report which check failed and stop. Fonts download on demand from
@@ -117,7 +117,7 @@ fontmake. That's what makes the result its own face. Only bases with `"tier1": t
 `comethoufont bases` support it (Fraunces, Bricolage Grotesque, Commissioner today).
 
 ```bash
-pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.4.0"   # adds fontmake
+pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.5.0"   # adds fontmake
 ```
 Outline ops go **before** Tier 0 ops, and `outline.round_corners` goes **last** among them:
 - `outline.weight {x, y}`: stems (x) and horizontals (y), as fractions of the master's own stroke. `y>0` lowers contrast (friendlier, sturdier); `y<0` raises it. Range −0.5..0.8.
@@ -131,10 +131,24 @@ sources built the same way**. Look closely at `shape_drift`: a letter that chang
 the others is usually a bug, not a style. Always look at a proof at display size
 (`comethoufont proof … --var wght=700`) before showing a Tier 1 candidate.
 
+## 4c. Signature letters (Tier 2)  (always a checkpoint)
+
+A few letters carry a face's personality: a, g, R, Q, t, y, the figures. Tier 2 changes those:
+- `glyph.swap {"map": {"g": "g.alt"}}`: make an alternate the designer already drew the default, as outlines in every master (accented forms follow). Find alternates with `comethoufont bases --axes` (features) or by asking the build log for glyph names.
+- `glyph.transplant {"donor": "jost", "glyphs": {"a": "a.alt"}}`: bring letters from another open font. Per master they're scaled to the x-height, cap or figure height, matched to stem and stroke, and spaced with the target's own sidebearings. The donor passes the licence gate, must have the same licence as the base, and its copyright and licence travel with the font. Pick donors whose letter is the shape you want (`comethoufont directions --targets ...` to search; look at the proof).
+
+Both refuse to build without `"approved": true`. The protocol:
+1. Write the recipe **without** the flag and a copy **with** it, then show `comethoufont compare base.recipe.json tier2.recipe.json` at display size with words full of the letter ("garage agate àáâ").
+2. Describe the change in one line ("single-storey a, from Jost, matched to your weight").
+3. Only after the person says yes, keep the flagged recipe. Never set the flag yourself without that yes, and never for letters they didn't approve.
+
+Tier 2 ops go before Tier 1 ops, so later outline ops (and corner rounding last) treat the new letters
+like the rest. `check` reports intended letters separately; anything else that drifts is a bug.
+
 ## 5. Final checks, then deliver
 
 ```bash
-pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.4.0"   # once
+pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.5.0"   # once
 comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 ```
 - `fail` blocks delivery. `fontbakery` reports only checks that are **worse than the base**; upstream issues are listed as inherited and don't block.
@@ -151,7 +165,7 @@ comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 Starting point: the final specimen HTML or its recipe, pasted or saved in the repo.
 
 ```bash
-pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.4.0"
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
 comethoufont rebuild specimen.html --pick A -o build/font        # verified against the recorded hash
 comethoufont package specimen.html --pick A -o src/fonts/<family> \
   --tokens path/to/design-tokens.json                             # reads its weight and size scales
@@ -175,6 +189,7 @@ comethoufont browser-proof src/fonts/<family> --css src/styles/global.css --html
 - A build fails twice on the same op.
 - Fewer than 3 bases fit the brief. Say which constraint is too tight.
 - A specimen is over budget. Narrow axes or use fewer candidates; never drop licence text.
+- Before any Tier 2 change: show the proof and get a yes (see 4c).
 
 ## Gates (what must pass before each step)
 

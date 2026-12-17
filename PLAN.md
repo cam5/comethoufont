@@ -1,4 +1,52 @@
-# comethoufont: Phase 0 plan
+# comethoufont: plan and status
+
+## Status (2026-12-17): Phases 0–5 built, v0.5.0
+
+| Phase | What exists | Tag |
+|---|---|---|
+| 0 | Environment probe (`scripts/doctor.py`, run in a claude.ai sandbox), this plan | – |
+| 1 | Fetch on demand (raw.githubusercontent.com, sha256-pinned), licence gate, Tier 0 ops, recipe v1, grid + single specimens, skill | v0.1.0 |
+| 2 | Invariant checks with a damage test each, proofs (HarfBuzz + Skia), fontbakery (only checks worse than the base), diffenator2 (vs the base configured identically) | v0.2.0 |
+| 5a | Tier 1 outline edits on upstream sources, every master (weight/contrast, width, x-height, spacing scale, corner rounding), fontmake in-session | v0.3.0 |
+| 3 | Corpus: 1,837 Google Fonts families measured (9 features), robust z-scores, distance from a 40-family pool, brief → directions ranker | v0.4.0 |
+| 4 | `rebuild` (byte-identical for the same tool version), `package` (woff2 by unicode-range, metric-matched fallback, DTCG tokens), `browser-proof` | v0.4.0 |
+| 5b | Tier 2 signature letters: `glyph.swap` (the designer's own alternates), `glyph.transplant` (donor font, matched per master, licence-checked, credited), approval-gated | v0.5.0 |
+
+Worked example (`examples/warm70s`): brief "warm, a bit 70s, confident" → five directions across every
+tier (grid artifact) → pasted pick → final specimen (artifact, downloads capability) → verified rebuild →
+design-system package with both licences. 48 tests, 3 of them full fontmake builds.
+
+### Where the build departed from this plan, and why
+
+- **Order**: Tier 1 moved ahead of the corpus (after Phase 2). Tier 0 alone is "the base, configured";
+  outline edits are what make a face its own, so they got the time first. The user agreed.
+- **Downloads in artifacts**: the claude.ai frame blocks page-initiated downloads. The specimen uses the
+  `downloads` capability when the page has it (declared on the published final specimen) and otherwise
+  falls back to Copy buttons; the skill has the agent hand over files in chat.
+- **Publishing specimens**: they are about 1 MB of embedded fonts, so they must be published from a file, never
+  retyped. Whether a claude.ai chat can publish a file as an artifact is unverified; the fallback is the
+  HTML file itself.
+- **Install**: `pip install git+https://…@tag` (codeload, used by archive URLs, is blocked in the sandbox).
+- **Terminal style** (cut-list item 2) was replaced by a measurable proxy, **sharp corners per letter**.
+  Without it the ranker put an angular techno face first for "warm".
+- **Size budget** is enforced with an actionable error; the automatic degradation ladder was not built.
+- **diffenator2** runs on the default instance only (all instances take ~2 min).
+- **Source repairs** were needed before outline edits: glyphsLib's eraseOpenCorners pre-filter is run on
+  the designer's geometry, and component names that differ between masters are unified the way the
+  variable-font build already treats them (Fraunces sources ship such a mismatch).
+- **Contour checks** pair contours by position and size (not index), after real cases where index and
+  size pairing both gave false alarms (accent vs counter, concentric rings).
+
+### Known limits
+
+- Tier 1/2 work on three bases with supported sources (Fraunces, Bricolage Grotesque, Commissioner).
+  Corpus families are Tier 0 until their sources are resolved in `factory/resolve_bases.py`.
+- The corpus is Google Fonts only. Upstream licences are confirmed at build time, by fetching.
+- The full chat flow has not yet been run in a real claude.ai conversation; each step has been run here.
+
+---
+
+# Original Phase 0 plan
 
 Vibe brief in, distinctive custom typeface out, made by modifying open-licensed fonts.
 This document covers environment checks, architecture, recipe schema, specimen design,

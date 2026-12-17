@@ -218,7 +218,8 @@ def run_checks(r: dict, outdir: Path, fontbakery=False, diff=False, built_ttf: s
         cand_font, ref_font = c.font, ref.font
     from .ops import get as get_op
     outline = any(get_op(o["op"], o.get("v", 1)).tier >= 1 for o in r["ops"])
-    rep = checks.run_invariants(cand_font, ref_font, r["base"]["family"], ref.license.rfn, outline=outline)
+    rep = checks.run_invariants(cand_font, ref_font, r["base"]["family"], ref.license.rfn, outline=outline,
+                               intended=checks.intended_letters(r))
     if fontbakery or diff:
         from .checks import qa
         cand_p, ref_p = outdir / "candidate.ttf", outdir / "reference.ttf"

@@ -1,0 +1,146 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "chirpwell-geo-20261217-bda6",
+  "name": {
+    "family": "Chirpwell Geo"
+  },
+  "why": "Chirpwell with Jost's Futura-style single-storey a transplanted in: a 70s geometric accent on a soft grotesque.",
+  "base": {
+    "key": "bricolagegrotesque",
+    "family": "Bricolage Grotesque",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": [],
+      "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)"
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682"
+    },
+    "upstream": {
+      "repo": "googlefonts/bricolage",
+      "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+      "license_path": "OFL.txt"
+    },
+    "upstream_source": {
+      "repo": "googlefonts/bricolage",
+      "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+      "format": "glyphs",
+      "path": "sources/BricolageGrotesque.glyphs"
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "glyph.transplant",
+      "args": {
+        "donor": "jost",
+        "glyphs": {
+          "a": "a.alt"
+        },
+        "approved": true
+      }
+    },
+    {
+      "v": 1,
+      "op": "outline.xheight",
+      "args": {
+        "factor": 1.07
+      }
+    },
+    {
+      "v": 1,
+      "op": "outline.weight",
+      "args": {
+        "y": 0.3
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.scale",
+      "args": {
+        "factor": 0.88
+      }
+    },
+    {
+      "v": 1,
+      "op": "outline.round_corners",
+      "args": {
+        "radius": 45
+      }
+    },
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "opsz": [
+            12,
+            48.0,
+            96
+          ],
+          "wdth": 100,
+          "wght": [
+            300,
+            640.0,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Chirpwell Geo"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.4.0",
+    "fonttools": "4.69.1"
+  },
+  "result": null,
+  "history": [
+    {
+      "applied": {
+        "axes": {
+          "wght": 640.0,
+          "opsz": 48.0
+        },
+        "track": 0,
+        "features": []
+      },
+      "note": "E, a touch heavier, display-ish"
+    }
+  ],
+  "donors": [
+    {
+      "key": "jost",
+      "family": "Jost",
+      "copyright": "Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)",
+      "license": "OFL-1.1",
+      "glyphs": [
+        "a"
+      ]
+    }
+  ]
+}

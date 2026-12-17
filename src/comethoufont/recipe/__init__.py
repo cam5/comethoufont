@@ -83,6 +83,10 @@ def validate(r: dict) -> None:
                                   f"{r['base']['family']} has no supported upstream sources yet")
         else:
             seen_tier0 = True
+    tiers = [get(o["op"], o.get("v", 1)).tier for o in ops if get(o["op"], o.get("v", 1)).tier >= 1]
+    if tiers != sorted(tiers, reverse=True):
+        raise RecipeError("Tier 2 ops (glyph.swap, glyph.transplant) must come before Tier 1 outline ops, so later "
+                          "outline edits treat the new letters like the rest")
     outline = [o["op"] for o in ops if get(o["op"], o.get("v", 1)).tier >= 1]
     if "outline.round_corners" in outline and outline[-1] != "outline.round_corners":
         raise RecipeError("outline.round_corners must be the last outline op: it splits curves at their "

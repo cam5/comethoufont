@@ -1,0 +1,3 @@
+cmtf/1 grid pick=E page=final
+E Chirpwell Geo: wght=640 opsz=48
+note: E, a touch heavier, display-ish

@@ -216,6 +216,9 @@ def package(built_dir: Path, outdir: Path, weights: dict | None = None, sizes: d
     (outdir / "tokens.css").write_text(":root {\n" + "\n".join(css_vars) + "\n}\n")
     (outdir / "font.css").write_text("\n".join(css))
     (outdir / "OFL.txt").write_text(Path(rep["files"]["license"]).read_text())
+    for k, v in rep["files"].items():
+        if k.startswith("license_"):  # Tier 2 donors' licences travel too
+            (outdir / Path(v).name).write_text(Path(v).read_text())
     (outdir / f"{stem}.recipe.json").write_text(json.dumps(recipe, indent=2, ensure_ascii=False) + "\n")
     (outdir / "README.md").write_text(_readme(family, rep, recipe, fallback, metrics, clamped))
     return {"family": family, "files": files, "fallback": fallback, "fallback_overrides": {k: round(v, 4) for k, v in fb.items()},

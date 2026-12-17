@@ -154,14 +154,25 @@ def _render(mode, title, heading, subhead, search, faces, data, recipes, files, 
     return tpl
 
 
-def _attribution(entries: list[tuple[str, str, str, str]]) -> str:
-    """[(new family, base family, copyright, licence id)]"""
-    return " ".join(f"{fam} is a Modified Version of {base} ({cr}; {lid})." for fam, base, cr, lid in entries)
+def _attribution(entries: list[tuple[str, str, str, str]], donors: dict | None = None) -> str:
+    """[(new family, base family, copyright, licence id)]; donors: {family: [donor dicts]}"""
+    out = []
+    for fam, base, cr, lid in entries:
+        s = f"{fam} is a Modified Version of {base} ({cr}; {lid})"
+        for d in (donors or {}).get(fam, []):
+            s += f", with {', '.join(d['glyphs'])} from {d['family']} ({d['copyright']}; {d['license']})"
+        out.append(s + ".")
+    return " ".join(out)
+
+
+def _donor_licences(rep: dict) -> list[tuple[str, str, str]]:
+    return [(rep["family"], d["family"], Path(v).read_text()) for k, v in rep["files"].items() if k.startswith("license_")
+            for d in rep.get("donors", []) if k == f"license_{d['key']}"]
 
 
 def grid(cands: list[Candidate], out: Path, brief: str, sample: str | None = None, reference: str = "inter") -> dict:
     letters = "ABCDEFGH"
-    faces, fonts, recipes, lic_items, attrib = [], [], [], [], []
+    faces, fonts, recipes, lic_items, attrib, donors = [], [], [], [], [], {}
     degraded = []
     for i, c in enumerate(cands):
         rep, r = c.report, c.recipe
@@ -177,7 +188,9 @@ def grid(cands: list[Candidate], out: Path, brief: str, sample: str | None = Non
         recipes.append((fid, rep["family"], r))
         ltext = Path(rep["files"]["license"]).read_text()
         lic_items.append((rep["family"], rep["base"], ltext))
+        lic_items += _donor_licences(rep)
         attrib.append((rep["family"], rep["base"], rep["license"]["copyright"], rep["license"]["id"]))
+        donors[rep["family"]] = rep.get("donors", [])
     if reference:
         rw, rinfo, rlic = reference_font(reference)
         faces.append(_face("cmtf-ref", rw))
@@ -186,7 +199,7 @@ def grid(cands: list[Candidate], out: Path, brief: str, sample: str | None = Non
         lic_items.append((rinfo["family"], rinfo["family"], rlic.texts.get("upstream") or rlic.texts["google/fonts"]))
     page_id = hashlib.sha1("".join(rcp.fingerprint(r) for _, _, r in recipes).encode()).hexdigest()[:8]
     data = {"mode": "grid", "sample": sample or SAMPLE, "paragraph": PARAGRAPH, "spacing": SPACING, "fonts": fonts,
-            "page_id": page_id, "attribution": _attribution(attrib), "licenses": _licence_blocks(lic_items),
+            "page_id": page_id, "attribution": _attribution(attrib, donors), "licenses": _licence_blocks(lic_items),
             "download_name": "candidates"}
     names = ", ".join(f["label"] for f in fonts if f["role"] == "candidate")
     page = _render("grid", "Typeface candidates", "Typeface candidates",
@@ -211,10 +224,15 @@ def single(cand: Candidate, out: Path, sample: str | None = None, tokens_css: st
             b = Path(files[k]).read_bytes()
             dl.append((Path(files[k]).name, gzip.compress(b, 9, mtime=0) if k == "ttf" else b, k == "ttf"))
     dl.append((Path(files["license"]).name, gzip.compress(ltext.encode(), 9, mtime=0), True))
+    for k, v in files.items():
+        if k.startswith("license_"):
+            dl.append((Path(v).name, gzip.compress(Path(v).read_text().encode(), 9, mtime=0), True))
     data = {"mode": "single", "sample": sample or SAMPLE, "paragraph": PARAGRAPH, "spacing": SPACING, "fonts": fonts,
             "page_id": rcp.fingerprint(r)[:8],
-            "attribution": _attribution([(rep["family"], rep["base"], rep["license"]["copyright"], rep["license"]["id"])]),
-            "licenses": _licence_blocks([(rep["family"], rep["base"], ltext)]), "download_name": rep["family"].replace(" ", "")}
+            "attribution": _attribution([(rep["family"], rep["base"], rep["license"]["copyright"], rep["license"]["id"])],
+                                        {rep["family"]: rep.get("donors", [])}),
+            "licenses": _licence_blocks([(rep["family"], rep["base"], ltext)] + _donor_licences(rep)),
+            "download_name": rep["family"].replace(" ", "")}
     page = _render("single", f"{rep['family']} specimen", rep["family"],
                    note or f"A Modified Version of {rep['base']}, built from the recipe embedded below. Type in the big line, move the sliders, compare with the original.",
                    f"An interactive type specimen for the {rep['family']} typeface: a type tester, axis sliders, size ladder, spacing strings, paragraphs, numerals and interface components set in the font, plus its rebuild recipe and font downloads.",

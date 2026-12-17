@@ -40,6 +40,16 @@ def describe_font(tt: TTFont) -> dict:
             "family": tt["name"].getDebugName(16) or tt["name"].getDebugName(1)}
 
 
+def _credit_donors(tt: TTFont, donors: list) -> None:
+    """OFL: keep every copyright. Transplanted glyphs bring their donor's notice into name ID 0."""
+    name = tt["name"]
+    base = name.getDebugName(0) or ""
+    extra = " ".join(f"Portions {d['copyright']}" if not d["copyright"].lower().startswith("copyright") else d["copyright"]
+                     for d in donors if d["copyright"] and d["copyright"] not in base)
+    if extra:
+        name.setName(f"{base} {extra}".strip(), 0, 3, 1, 0x409)
+
+
 def _finalize(tt: TTFont, ctx) -> None:
     """Hygiene applied to every build (part of the tool version, so rebuilds stay deterministic):
     no-break space uses the space glyph, so their widths match at every axis location."""
@@ -129,7 +139,7 @@ def build(r: dict) -> Built:
     except lic.LicenseError as e:
         raise BuildError(f"licence gate: {e}") from e
     r["base"]["license"] = {"id": report.license_id, "rfn": report.rfn, "copyright": report.copyright}
-    ctx = opsmod.Ctx(base_family=r["base"]["family"], rfn=report.rfn, recipe_id=r["id"])
+    ctx = opsmod.Ctx(base_family=r["base"]["family"], rfn=report.rfn, recipe_id=r["id"], license_id=report.license_id)
     lic.check_new_name(r["name"]["family"], ctx.base_family, ctx.rfn)
 
     created = TTFont(path, lazy=True)["head"].created
@@ -152,6 +162,9 @@ def build(r: dict) -> Built:
             tt = op.fn(tt, ctx, **args)
         except opsmod.OpError as e:
             raise BuildError(f"op {i} ({o['op']}): {e}") from e
+    if ctx.donors:
+        _credit_donors(tt, ctx.donors)
+        r["donors"] = ctx.donors
     _finalize(tt, ctx)
     tt["head"].created = created
     tt["head"].modified = created
@@ -181,10 +194,15 @@ def write_outputs(b: Built, outdir: Path, specimen: bool = True) -> dict:
     lic_name = "OFL.txt" if b.license.license_id == "OFL-1.1" else "LICENSE.txt"
     files["license"] = outdir / lic_name
     files["license"].write_text(b.license.texts.get("upstream") or b.license.texts["google/fonts"])
+    for d in b.recipe.get("donors", []):
+        dl = lic.check_base(d["key"])
+        f = outdir / f"{lic_name[:-4]}-{d['family'].replace(' ', '')}.txt"
+        f.write_text(dl.texts.get("upstream") or dl.texts["google/fonts"])
+        files[f"license_{d['key']}"] = f
     files["recipe"] = outdir / f"{stem}.recipe.json"
     files["recipe"].write_text(rcp.dumps(b.recipe))
     rep = {"recipe_id": b.recipe["id"], "family": fam, "base": b.recipe["base"]["family"],
-           "license": b.license.to_json(), "log": b.log, "font": describe_font(out),
+           "license": b.license.to_json(), "donors": b.recipe.get("donors", []), "log": b.log, "font": describe_font(out),
            "content_hash": b.recipe["result"]["content_hash"],
            "files": {k: str(v) for k, v in files.items()},
            "sizes": {k: v.stat().st_size for k, v in files.items()}}

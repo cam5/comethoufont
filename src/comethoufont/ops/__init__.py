@@ -20,6 +20,8 @@ class Ctx:
     recipe_id: str
     log: list[str] = field(default_factory=list)
     default_master: int = 0
+    license_id: str | None = None
+    donors: list = field(default_factory=list)  # Tier 2 transplants: credited in the copyright entry
 
 
 @dataclass
@@ -57,4 +59,4 @@ def describe() -> list[dict]:
 
 # populate the registry
 from .tier0 import axes, features, spacing, vmetrics, names  # noqa: E402,F401
-from . import tier1  # noqa: E402,F401
+from . import tier1, tier2  # noqa: E402,F401
