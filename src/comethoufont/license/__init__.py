@@ -44,6 +44,10 @@ def detect_id(text: str | None) -> str | None:
         return "Apache-2.0"
     if re.search(r"Ubuntu Font Licen[cs]e,? Version 1\.0", t, re.I):
         return "UFL-1.0"
+    if re.search(r"GNU General Public License", t, re.I):
+        return "GPL"
+    if re.search(r"All rights reserved", t, re.I) and "licensed under" not in t.lower():
+        return "proprietary"
     return None
 
 
@@ -96,17 +100,23 @@ def check_base(key: str, font_path=None) -> LicenseReport:
         sources["name-table"] = detect_id(name_text)  # None when the font doesn't say; that alone is not a conflict
         copyright = _name(tt, 0)
         texts["name-table"] = name_text
+    if not copyright:
+        copyright = texts["google/fonts"].strip().splitlines()[0]
+    return decide(key, sources, texts, copyright)
+
+
+def decide(key: str, sources: dict[str, str | None], texts: dict[str, str], copyright: str) -> LicenseReport:
+    """The policy, as a pure function of what was read. Sources must name a licence at least twice
+    (metadata/GF copy and upstream), agree, and be allowlisted."""
+    if not sources.get("upstream"):
+        raise LicenseError(f"{key}: upstream licence not recognised. Refusing: licence must be confirmed upstream.")
     found = {v for v in sources.values() if v}
-    if not found:
-        raise LicenseError(f"{key}: no recognisable licence. Refusing.")
     if len(found) > 1:
         raise LicenseError(f"{key}: licence sources disagree ({sources}). Refusing.")
     lic = found.pop()
     if lic not in ALLOWED:
         raise LicenseError(f"{key}: licence {lic} does not allow modification under this tool's policy. Refusing.")
     rfn = sorted({n for t in texts.values() for n in find_rfns(t)}, key=str.lower)
-    if not copyright:
-        copyright = texts["google/fonts"].strip().splitlines()[0]
     return LicenseReport(lic, rfn, copyright, texts, sources)
 
 

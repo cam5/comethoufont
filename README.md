@@ -4,10 +4,10 @@ Vibe brief in, distinctive custom typeface out: built by **modifying open-licens
 (OFL / Apache), tuned to one design system, delivered as an interactive HTML specimen
 that carries its own rebuild recipe.
 
-Status: **Phase 1** (Tier 0 ops, recipes, specimens). See [PLAN.md](PLAN.md).
+Status: **Phase 2** (Tier 0 ops, recipes, specimens, invariant checks, proofs, fontbakery/diffenator2). See [PLAN.md](PLAN.md).
 
 ```bash
-pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.1.0"
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.2.0"
 comethoufont doctor
 comethoufont bases --axes
 comethoufont new fraunces "Amberlow" -o A.recipe.json --op '{"op":"axes.limit","args":{"limits":{"SOFT":100,"wght":[300,600,900]}}}'

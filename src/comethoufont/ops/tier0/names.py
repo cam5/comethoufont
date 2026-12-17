@@ -22,6 +22,28 @@ WEIGHTS = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 500: "M
            600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black"}
 
 
+WIDTHS = {50: "UltraCondensed", 62.5: "ExtraCondensed", 75: "Condensed", 87.5: "SemiCondensed", 100: "",
+          112.5: "SemiExpanded", 125: "Expanded", 150: "ExtraExpanded", 200: "UltraExpanded"}
+
+
+def _width_name(font) -> str:
+    """Name of the default width when it isn't Normal (so 'Regular' never sits off wdth=100)."""
+    w = None
+    if "fvar" in font:
+        w = next((a.defaultValue for a in font["fvar"].axes if a.axisTag == "wdth"), None)
+    if w is None:
+        w = {1: 50, 2: 62.5, 3: 75, 4: 87.5, 5: 100, 6: 112.5, 7: 125, 8: 150, 9: 200}.get(font["OS/2"].usWidthClass, 100)
+    return WIDTHS[min(WIDTHS, key=lambda k: abs(k - w))]
+
+
+def _compose(width: str, weight: str, italic: bool) -> str:
+    parts = [p for p in (width, "" if weight == "Regular" and width else weight) if p]
+    s = " ".join(parts) or "Regular"
+    if italic:
+        s = "Italic" if s == "Regular" else f"{s} Italic"
+    return s
+
+
 def _italic(font) -> bool:
     return bool(font["head"].macStyle & 2) or bool(font["OS/2"].fsSelection & 1)
 
@@ -39,38 +61,60 @@ def _style_after_ops(font) -> str:
     Static fonts get a weight name from their weight class, plus 'Italic'."""
     w = _weight_of(font)
     font["OS/2"].usWeightClass = max(1, min(1000, w))
-    it = _italic(font)
-    if "fvar" in font:
-        return "Italic" if it else "Regular"
-    base = WEIGHTS[min(WEIGHTS, key=lambda k: abs(k - w))]
-    if it:
-        return "Italic" if base == "Regular" else f"{base} Italic"
-    return base
+    return _compose(_width_name(font), WEIGHTS[min(WEIGHTS, key=lambda k: abs(k - w))], _italic(font))
 
 
 def _rebuild_instances(font, new_ps: str) -> None:
-    """Named instances at standard weights inside the wght range, other axes at default.
-    The instancer drops the base's instances when ranges change; apps need them for weight menus."""
+    """Named instances at standard weights inside the wght range, for the default width and (when in
+    range) normal width 100, other axes at default. The instancer drops the base's instances when
+    ranges change; apps need them for style menus."""
     from fontTools.ttLib.tables._f_v_a_r import NamedInstance
     fvar, name = font["fvar"], font["name"]
     axes = {a.axisTag: a for a in fvar.axes}
     it = _italic(font)
-    insts = []
+    weights = [(None, "Regular")]
     if "wght" in axes:
         a = axes["wght"]
-        for w, label in WEIGHTS.items():
-            if a.minValue <= w <= a.maxValue:
-                insts.append((w, label))
-    if not insts:
-        insts = [(None, "Regular")]
+        weights = [(w, lab) for w, lab in WEIGHTS.items() if a.minValue <= w <= a.maxValue] or weights
+    widths = [None]
+    if "wdth" in axes:
+        wa = axes["wdth"]
+        widths = sorted({wa.defaultValue} | ({100.0} if wa.minValue <= 100 <= wa.maxValue else set()))
     fvar.instances = []
-    for w, label in insts:
-        sub = label if not it else ("Italic" if label == "Regular" else f"{label} Italic")
-        ni = NamedInstance()
-        ni.coordinates = {t: (w if t == "wght" and w is not None else a.defaultValue) for t, a in axes.items()}
-        ni.subfamilyNameID = name.addMultilingualName({"en": sub}, ttFont=font, minNameID=256)
-        ni.postscriptNameID = name.addMultilingualName({"en": f"{new_ps}-{ps_safe(sub)}"}, ttFont=font, minNameID=256)
-        fvar.instances.append(ni)
+    for wd in widths:
+        wname = "" if wd is None else WIDTHS[min(WIDTHS, key=lambda k: abs(k - wd))]
+        for w, label in weights:
+            sub = _compose(wname, label, it)
+            ni = NamedInstance()
+            ni.coordinates = {t: (w if t == "wght" and w is not None else wd if t == "wdth" and wd is not None else a.defaultValue)
+                              for t, a in axes.items()}
+            ni.subfamilyNameID = name.addMultilingualName({"en": sub}, ttFont=font, minNameID=256)
+            ni.postscriptNameID = name.addMultilingualName({"en": f"{new_ps}-{ps_safe(sub)}"}, ttFont=font, minNameID=256)
+            fvar.instances.append(ni)
+
+
+def _rebuild_stat(font) -> None:
+    """STAT matching the current fvar: weight values for each named weight (Regular elidable), one
+    elidable default value for every other remaining axis. Pinned axes disappear from STAT."""
+    from fontTools.otlLib.builder import buildStatTable
+    axes = []
+    for i, a in enumerate(font["fvar"].axes):
+        name = font["name"].getDebugName(a.axisNameID) or a.axisTag
+        if a.axisTag == "wght":
+            vals = [{"value": w, "name": lab, **({"flags": 0x2} if w == 400 else {}), **({"linkedValue": 700} if w == 400 else {})}
+                    for w, lab in WEIGHTS.items() if a.minValue <= w <= a.maxValue]
+            if not vals:
+                vals = [{"value": a.defaultValue, "name": "Regular", "flags": 0x2}]
+        elif a.axisTag == "wdth" and _width_name(font):
+            vals = [{"value": a.defaultValue, "name": _width_name(font)}]  # not elidable: it is part of every style name
+            if a.minValue <= 100 <= a.maxValue:
+                vals.append({"value": 100.0, "name": "Normal", "flags": 0x2})
+        else:
+            vals = [{"value": a.defaultValue, "name": "Normal" if a.axisTag != "ital" else "Roman", "flags": 0x2}]
+        axes.append({"tag": a.axisTag, "name": name, "ordering": i, "values": vals})
+    if "STAT" in font:
+        del font["STAT"]
+    buildStatTable(font, axes, elidedFallbackName="Regular")
 
 
 def _check(font, args):
@@ -114,6 +158,7 @@ def rename(font: TTFont, ctx, family: str) -> TTFont:
 
     if "fvar" in font:
         _rebuild_instances(font, new_ps)
+        _rebuild_stat(font)
     full = family if style == "Regular" else f"{family} {style}"
     version = (name.getDebugName(5) or "Version 1.000").replace("Version ", "").split(";")[0].strip()
     rbiz = style in ("Regular", "Italic", "Bold", "Bold Italic")
@@ -124,7 +169,7 @@ def rename(font: TTFont, ctx, family: str) -> TTFont:
         4: full,
         6: f"{new_ps}-{ps_safe(style)}",
         10: (f"Modified Version of {ctx.base_family}, made with {TOOL} (recipe {ctx.recipe_id}). "
-             f"Original copyright and licence retained."),
+             f"Original credits and licence retained."),
     }
     if name.getName(16, 3, 1, 0x409) is not None or not rbiz:
         fixed[16] = family

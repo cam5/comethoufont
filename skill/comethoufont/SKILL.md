@@ -18,7 +18,7 @@ Principles:
 ## 0. Setup (every session)
 
 ```bash
-pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.1.0"
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.2.0"
 comethoufont doctor
 ```
 If `ok` is false, report which check failed and stop. Fonts download on demand from
@@ -65,10 +65,14 @@ comethoufont new fraunces "Amberlow" -o A.recipe.json --why "One line in typogra
 ```bash
 comethoufont grid A.recipe.json B.recipe.json C.recipe.json --brief "<their words>" \
   --sample "<a line in their voice>" --build-dir build -o grid.html
-comethoufont proof build/Amberlow/Amberlow-VF.ttf -o A.png   # look: texture, rhythm, character
 ```
-Check proofs before showing anything. If a candidate looks broken or too close to another, change
-its recipe and rebuild.
+`grid` runs the invariant checks on every candidate and refuses to build the page if one fails
+(fix the recipe; `--force` only if you can say why the failure is acceptable). It also writes
+proofs: `build/compare.png` (all candidates, same text) and `build/<Family>/proof.png` (spacing
+strings, three paragraph sizes, blurred paragraph). **Look at them before showing anything**: for
+texture, rhythm, character, and whether two candidates are too alike. If one is, change its
+recipe and rebuild. Never judge widths, weights or spacing by eye; `comethoufont check` gives
+the numbers.
 
 **Publish `grid.html` as an artifact from the file.** Never retype its contents: it is about 1 MB
 of embedded fonts. Use a publish-from-file tool if you have one. Otherwise give the person the
@@ -88,7 +92,16 @@ their note and make the change it asks for in the recipe yourself (for example "
 lower `SOFT`/`WONK`), then rebuild. Publish the single specimen the same way. Repeat until they're
 happy. Add `--pin` when they want axes other than weight fixed.
 
-## 5. Deliver
+## 5. Final checks, then deliver
+
+```bash
+pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.2.0"   # once
+comethoufont check final.recipe.json --fontbakery --diff -o build/checks
+```
+- `fail` blocks delivery. `fontbakery` reports only checks that are **worse than the base**; upstream issues are listed as inherited and don't block.
+- `warn`: tell the person in one line what it means (for example "math signs have uneven widths at this width setting").
+- `--diff` writes a diffenator2 report comparing the font with the base configured the same way. It shows exactly what the recipe changed.
+
 
 - Final specimen (from the file): type tester, ladder, spacing, paragraphs, numerals, UI in context, recipe, licence. Its download button only works where the page's `downloads` capability is available.
 - Also hand over the files from `build/<Family>/`: `.ttf`, `.woff2`, `OFL.txt`, `.recipe.json`. In claude.ai, copy them to the outputs folder.
@@ -113,5 +126,5 @@ happy. Add `--pin` when they want axes other than weight fixed.
 |---|---|
 | Building anything | `doctor.ok` |
 | Every build | licence check (GF copy + upstream + name table agree; allowlisted; RFN-free name) runs inside the build |
-| Showing a grid | each candidate builds; you looked at its proof |
-| Delivering | specimen within budget; licence and attribution present (the builder enforces this) |
+| Showing a grid | each candidate builds and passes invariants (stems, overshoot, sidebearings, contours, extrema, composites, kerning collisions, vertical metrics, variation corners, names); you looked at the proofs |
+| Delivering | `check --fontbakery` has no `fail`; specimen within budget; licence and attribution present (the builder enforces this) |

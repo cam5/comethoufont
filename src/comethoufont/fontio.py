@@ -59,6 +59,8 @@ def subset(tt: TTFont, which: str = "latin") -> TTFont:
     s = ftsubset.Subsetter(o)
     s.populate(unicodes=ftsubset.parse_unicodes(SUBSETS[which]))
     s.subset(out)
+    if "OS/2" in out:
+        out["OS/2"].recalcAvgCharWidth(out)
     return roundtrip(out)
 
 

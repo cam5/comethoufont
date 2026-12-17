@@ -40,6 +40,15 @@ def describe_font(tt: TTFont) -> dict:
             "family": tt["name"].getDebugName(16) or tt["name"].getDebugName(1)}
 
 
+def _finalize(tt: TTFont, ctx) -> None:
+    """Hygiene applied to every build (part of the tool version, so rebuilds stay deterministic):
+    no-break space uses the space glyph, so their widths match at every axis location."""
+    for table in tt["cmap"].tables:
+        if table.isUnicode() and 0x20 in table.cmap and 0xA0 in table.cmap and table.cmap[0xA0] != table.cmap[0x20]:
+            table.cmap[0xA0] = table.cmap[0x20]
+            ctx.log.append("finalize: U+00A0 mapped to the space glyph")
+
+
 def build(r: dict) -> Built:
     rcp.validate(r)
     r = copy.deepcopy(r)
@@ -68,6 +77,7 @@ def build(r: dict) -> Built:
             tt = op.fn(tt, ctx, **args)
         except opsmod.OpError as e:
             raise BuildError(f"op {i} ({o['op']}): {e}") from e
+    _finalize(tt, ctx)
     tt["head"].created = created
     tt["head"].modified = created
     tt = fontio.roundtrip(tt)

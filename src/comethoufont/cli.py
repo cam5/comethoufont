@@ -6,8 +6,10 @@
   comethoufont new BASE FAMILY [--op JSON]... [--why TEXT] [-o recipe.json]
   comethoufont build RECIPE [-o DIR]       recipe/specimen -> fonts + licence + recipe (fresh process)
   comethoufont proof RECIPE|FONT [-o PNG] [--var wght=500 ...]
+  comethoufont compare FONT_OR_RECIPE... [-o PNG]   same paragraph in several fonts
   comethoufont grid RECIPE... --brief TEXT [--why TEXT]... [-o specimen.html] [--sample TEXT]
   comethoufont specimen RECIPE [-o specimen.html]
+  comethoufont check RECIPE [--fontbakery] [--diff] [-o DIR]   invariants vs the reference build (+ QA)
   comethoufont settings SPECIMEN_OR_RECIPES SETTINGS_FILE [--pick X] [--pin] [-o recipe.json]
   comethoufont extract SPECIMEN [-o DIR]   recipes embedded in a specimen
 """
@@ -94,6 +96,20 @@ def cmd_proof(a):
     _out({"ok": True, "png": str(out)})
 
 
+def cmd_compare(a):
+    from . import proof, build
+    ents = []
+    for src in a.sources:
+        p = Path(src)
+        if p.suffix not in (".ttf", ".otf"):
+            r = _recipe_from(src)
+            rep = build.build_isolated(r, Path(tempfile.mkdtemp(prefix="cmtf-cmp-")))
+            p = Path(rep["files"]["ttf"])
+        ents.append((p.stem, str(p), None))
+    out = proof.compare_sheet(ents, Path(a.o))
+    _out({"ok": True, "png": str(out)})
+
+
 def _built(recipe_arg: str, root: Path):
     from . import build, specimen
     r = _recipe_from(recipe_arg)
@@ -106,10 +122,26 @@ def cmd_grid(a):
     from . import specimen
     root = Path(a.build_dir or tempfile.mkdtemp(prefix="cmtf-grid-"))
     cands = [_built(r, root) for r in a.recipes]
+    gate = {}
+    if not a.no_check:
+        for r_arg, c in zip(a.recipes, cands):
+            rep = run_checks(_recipe_from(r_arg), c.dir / "checks", built_ttf=c.report["files"]["ttf"])
+            gate[c.report["family"]] = {"status": rep["status"], "failed": [x["check"] + ": " + x["detail"] for x in rep["checks"] if x["status"] == "fail"]}
+        bad = {k: v for k, v in gate.items() if v["status"] == "fail"}
+        if bad and not a.force:
+            _out({"ok": False, "error": "invariant checks failed; fix the recipes or pass --force", "checks": gate})
+            return
     for c, w in zip(cands, a.why or []):
         c.why = w
+    from . import proof
+    proofs = []
+    for c in cands:
+        ttf = c.report["files"]["ttf"]
+        proofs.append(str(proof.proof_sheet(ttf, c.dir / "proof.png", label=f"{c.report['family']} (from {c.report['base']})")))
+    compare_png = proof.compare_sheet([(f"{c.report['family']} (from {c.report['base']})", c.report["files"]["ttf"], None) for c in cands],
+                                      root / "compare.png", text=proof.PARAGRAPH)
     res = specimen.grid(cands, Path(a.o), a.brief, sample=a.sample, reference=None if a.no_reference else "inter")
-    _out({"ok": True, **res, "candidates": [{"family": c.report["family"], "base": c.report["base"], "dir": str(c.dir)} for c in cands]})
+    _out({"ok": True, **res, "checks": gate, "proofs": {"compare": str(compare_png), "each": proofs}, "candidates": [{"family": c.report["family"], "base": c.report["base"], "dir": str(c.dir)} for c in cands]})
 
 
 def cmd_specimen(a):
@@ -118,6 +150,43 @@ def cmd_specimen(a):
     c = _built(a.recipe, root)
     res = specimen.single(c, Path(a.o), sample=a.sample, tokens_css=Path(a.tokens_css).read_text() if a.tokens_css else "")
     _out({"ok": True, **res, "files": c.report["files"]})
+
+
+def run_checks(r: dict, outdir: Path, fontbakery=False, diff=False, built_ttf: str | None = None) -> dict:
+    """Invariants vs the reference build. built_ttf: reuse an already-built candidate (same recipe)."""
+    from . import build, checks, fetch, fontio
+    outdir.mkdir(parents=True, exist_ok=True)
+    ref = build.build(checks.ref_recipe(r))
+    if built_ttf and not (fontbakery or diff):
+        cand_font = fontio.load(Path(built_ttf).read_bytes())
+        ref_font = ref.output()  # same subset as the built candidate
+    else:
+        c = build.build(r)
+        cand_font, ref_font = c.font, ref.font
+    rep = checks.run_invariants(cand_font, ref_font, r["base"]["family"], ref.license.rfn)
+    if fontbakery or diff:
+        from .checks import qa
+        cand_p, ref_p = outdir / "candidate.ttf", outdir / "reference.ttf"
+        cand_p.write_bytes(fontio.to_bytes(c.output()))
+        ref_p.write_bytes(fontio.to_bytes(ref.output()))
+        if fontbakery:
+            src = r["base"]["source"]
+            base_p = fetch.get_file(src["repo"], src["commit"], src["path"], src["sha256"])
+            rep["checks"].append(qa.fontbakery_vs_base(cand_p, base_p))
+        if diff:
+            style = c.font["name"].getDebugName(17) or c.font["name"].getDebugName(2) or "Regular"
+            rep["checks"].append(qa.diffenator(cand_p, ref_p, outdir / "diff", styles=f"^{style}$"))
+        order = {"pass": 0, "warn": 1, "fail": 2}
+        rep["status"] = max((x["status"] for x in rep["checks"]), key=order.get)
+    rep["family"] = r["name"]["family"]
+    (outdir / "checks.json").write_text(json.dumps(rep, indent=2, default=str))
+    return rep
+
+
+def cmd_check(a):
+    r = _recipe_from(a.recipe)
+    rep = run_checks(r, Path(a.o or f"build/{r['name']['family'].replace(' ', '')}-checks"), a.fontbakery, a.diff)
+    _out({"ok": rep["status"] != "fail", **rep})
 
 
 def cmd_settings(a):
@@ -163,11 +232,16 @@ def main(argv=None):
     q = sp.add_parser("build"); q.add_argument("recipe"); q.add_argument("-o"); q.set_defaults(fn=cmd_build)
     q = sp.add_parser("proof"); q.add_argument("source"); q.add_argument("-o"); q.add_argument("--var", action="append")
     q.add_argument("--label"); q.set_defaults(fn=cmd_proof)
+    q = sp.add_parser("compare"); q.add_argument("sources", nargs="+"); q.add_argument("-o", default="compare.png")
+    q.set_defaults(fn=cmd_compare)
     q = sp.add_parser("grid"); q.add_argument("recipes", nargs="+"); q.add_argument("--brief", required=True)
     q.add_argument("--why", action="append"); q.add_argument("--sample"); q.add_argument("--no-reference", action="store_true")
+    q.add_argument("--no-check", action="store_true"); q.add_argument("--force", action="store_true")
     q.add_argument("--build-dir"); q.add_argument("-o", default="specimen.html"); q.set_defaults(fn=cmd_grid)
     q = sp.add_parser("specimen"); q.add_argument("recipe"); q.add_argument("--sample"); q.add_argument("--tokens-css")
     q.add_argument("--build-dir"); q.add_argument("-o", default="specimen.html"); q.set_defaults(fn=cmd_specimen)
+    q = sp.add_parser("check"); q.add_argument("recipe"); q.add_argument("--fontbakery", action="store_true")
+    q.add_argument("--diff", action="store_true"); q.add_argument("-o"); q.set_defaults(fn=cmd_check)
     q = sp.add_parser("settings"); q.add_argument("source"); q.add_argument("settings"); q.add_argument("--pick")
     q.add_argument("--pin", action="store_true"); q.add_argument("-o", default="refined.recipe.json"); q.set_defaults(fn=cmd_settings)
     q = sp.add_parser("extract"); q.add_argument("specimen"); q.add_argument("-o"); q.set_defaults(fn=cmd_extract)
