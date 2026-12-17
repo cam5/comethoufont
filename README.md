@@ -8,7 +8,7 @@ Status: corpus of 1,837 measured Google Fonts families with brief-to-direction r
 distance from the common pool; Tier 0 (settings) and Tier 1 (outline edits on upstream sources);
 Tier 2 signature letters (swap, transplant; approval-gated); recipes, specimens, invariant checks,
 proofs, fontbakery/diffenator2; rebuild and design-system packaging (woff2 by unicode-range,
-metric-matched fallback, DTCG tokens). See the status table in [PLAN.md](PLAN.md). See [PLAN.md](PLAN.md).
+metric-matched fallback, DTCG tokens). See the status table in [PLAN.md](PLAN.md).
 
 ```bash
 pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
