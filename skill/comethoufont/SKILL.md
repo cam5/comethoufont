@@ -18,7 +18,7 @@ Principles:
 ## 0. Setup (every session)
 
 ```bash
-pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.6.0"
 comethoufont doctor
 ```
 If `ok` is false, report which check failed and stop. Fonts download on demand from
@@ -60,6 +60,15 @@ from the pool. Explain each in one line of typographic terms. Any corpus family 
 (`comethoufont new <key> …`); the build confirms its licence upstream and refuses if it can't.
 `comethoufont measure <font or recipe>` gives the same numbers for anything you build, including
 how far a candidate ends up from the pool after its recipe.
+
+**Every direction is a weight family** (Regular to Bold at least; the build refuses less). Each
+result says how it gets its weights (`weights.plan`):
+- `axis`: the base has a weight axis. Keep `wght` as a **range** in `axes.limit`, never a single value.
+- `statics`: the family ships drawn static weights (Lato: Thin to Black). `new` pins them all and the build applies the same recipe to each, delivering a family of static fonts. Settings ops only; asking for outline edits switches the plan to `synthesize`.
+- `sources`: the family's separately drawn weights are interpolation-compatible; `new` builds them from sources into one variable font.
+- `synthesize`: the base ships one weight. `new` adds `axes.synthesize_weight`, which places the face on the weight axis by its measured stem and makes lighter and heavier masters by point-preserving emboldening, stopping before counters close. The axis ends say what was actually reached (for example 300–740). Tell the person plainly: "weights made from its one drawn weight". Look at the light and heavy ends in a proof (`comethoufont proof … --var wght=<min>` and `<max>`) before showing it.
+
+Only if the person asks for a single weight: `comethoufont new … --single-weight`.
 
 For each direction, write a recipe:
 
@@ -109,15 +118,37 @@ their note and make the change it asks for in the recipe yourself (for example "
 lower `SOFT`/`WONK`), then rebuild. Publish the single specimen the same way. Repeat until they're
 happy. Add `--pin` when they want axes other than weight fixed.
 
+### Pairing
+
+Once a direction is picked, offer a companion: a text face for a display pick, or a heading face for a text pick.
+```bash
+comethoufont pair <key | recipe | font> --role text      # or --role display
+comethoufont specimen final.recipe.json --pair <key> -o final.html   # adds a pairing section
+```
+Companions are ranked by matching x-height and width (so they sit together), contrasting genre, role
+fit (open aperture and real weights for text), and distance from the pool. Say why in one line
+("matches its x-height; a humanist sans under a soft serif"). The companion is shown unmodified; if
+the person keeps it, give it a recipe too (rename, metrics) so it isn't a pool font with a new name tag.
+
+### Italics
+
+Add a companion italic to refined and final recipes (`comethoufont new … --italic-companion auto`,
+or set `"outputs": {"italic": "auto"}`). It's built with the same recipe:
+- the base's drawn italic when it has one (from its italic sources if the recipe edits outlines);
+- otherwise a **synthetic oblique** (10°) from the upright sources. Say so; a drawn italic is always better.
+Signature-letter (Tier 2) changes aren't applied to the italic. The specimen gets an Italic toggle and
+section; downloads and `package` include it. Skip italics in the first grid to keep it fast.
+
 ## 4b. Outline edits (Tier 1)  (checkpoint: ask "want to go further than settings?")
 
 Tier 0 picks settings inside a font's design space; a type person would still recognise the base.
 Tier 1 changes the **outlines** in the upstream sources (every master), then compiles them with
-fontmake. That's what makes the result its own face. Only bases with `"tier1": true` in
-`comethoufont bases` support it (Fraunces, Bricolage Grotesque, Commissioner today).
+fontmake. That's what makes the result its own face. Bases with `"tier1": true` in
+`comethoufont directions` results support it: about 730 corpus families whose upstream sources were
+found (plus Fraunces, Bricolage Grotesque, Commissioner).
 
 ```bash
-pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.5.0"   # adds fontmake
+pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.6.0"   # adds fontmake
 ```
 Outline ops go **before** Tier 0 ops, and `outline.round_corners` goes **last** among them:
 - `outline.weight {x, y}`: stems (x) and horizontals (y), as fractions of the master's own stroke. `y>0` lowers contrast (friendlier, sturdier); `y<0` raises it. Range −0.5..0.8.
@@ -148,7 +179,7 @@ like the rest. `check` reports intended letters separately; anything else that d
 ## 5. Final checks, then deliver
 
 ```bash
-pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.5.0"   # once
+pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.6.0"   # once
 comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 ```
 - `fail` blocks delivery. `fontbakery` reports only checks that are **worse than the base**; upstream issues are listed as inherited and don't block.
@@ -165,7 +196,7 @@ comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 Starting point: the final specimen HTML or its recipe, pasted or saved in the repo.
 
 ```bash
-pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.6.0"
 comethoufont rebuild specimen.html --pick A -o build/font        # verified against the recorded hash
 comethoufont package specimen.html --pick A -o src/fonts/<family> \
   --tokens path/to/design-tokens.json                             # reads its weight and size scales

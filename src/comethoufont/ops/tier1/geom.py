@@ -262,3 +262,21 @@ def repair_component_mismatches(masters, default_index: int) -> list[str]:
             pen.replay(g.getPen())
         fixed.append(name + " (decomposed)")
     return fixed
+
+
+def repair_anchor_mismatches(masters) -> list[str]:
+    """Keep, per glyph, only the anchors every master has. A variable font can only interpolate
+    anchors present in all masters; sources sometimes carry extra ones in a few (Fraunces Italic's
+    tildecmb 'center'). Returns the glyphs changed."""
+    names = set()
+    for m in masters:
+        names |= {g.name for g in m if g.anchors}
+    fixed = []
+    for name in sorted(names):
+        present = [m[name] for m in masters if name in m]
+        common = set.intersection(*({a.name for a in g.anchors} for g in present)) if present else set()
+        if any({a.name for a in g.anchors} != common for g in present):
+            for g in present:
+                g.anchors = [a for a in g.anchors if a.name in common]
+            fixed.append(name)
+    return fixed

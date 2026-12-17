@@ -343,3 +343,52 @@ def spacing_scale(masters, ctx, factor: float) -> None:
         for pair in list(f.kerning.keys()):
             f.kerning[pair] = round(f.kerning[pair] * factor)
         ctx.log.append(f"spacing.scale master {f.name}: sidebearings and kerning x{factor}")
+
+
+# ------------------------------------------------------------------ outline.slant
+def _check_slant(masters, args):
+    _num(args, "angle", 3, 20)
+
+
+@register("outline.slant", tier=1, check=_check_slant)
+def slant(masters, ctx, angle: float) -> None:
+    """Synthetic oblique for fonts without a drawn italic: shear every outline, anchor and component
+    by angle degrees about half the x-height (keeps sidebearings balanced), and mark the font italic.
+    Used for italic companions when the base has no italic; a drawn italic is always preferred."""
+    t = math.tan(math.radians(angle))
+    for f in masters:
+        y0 = zones(f)["xh"] / 2
+        for g in f:
+            for c in g.contours:
+                for p in c.points:
+                    p.x += t * (p.y - y0)
+            for a in g.anchors:
+                a.x += t * (a.y - y0)
+            for comp in g.components:
+                tr = comp.transformation
+                comp.transformation = Transform(tr[0], tr[1], tr[2], tr[3], tr[4] + t * tr[5], tr[5])
+        if f.is_default_layer:
+            f.info.italicAngle = -angle
+            f.info.postscriptSlantAngle = -angle
+            sm = (f.info.styleMapStyleName or "regular").lower()
+            f.info.styleMapStyleName = "bold italic" if "bold" in sm else "italic"
+        ctx.log.append(f"outline.slant master {f.name}: {angle} degrees")
+
+
+# ------------------------------------------------------------------ axes.synthesize_weight
+def _check_synth(masters, args):
+    lo, hi = _num(args, "min", 100, 500, 300), _num(args, "max", 500, 1000, 800)
+    if lo >= hi:
+        raise OpError("axes.synthesize_weight: min must be below max")
+    _num(args, "lighter", 0.1, 0.55, 0.45)  # thinning further folds outlines at joins
+    _num(args, "heavier", 0.2, 1.5, 1.2)
+
+
+@register("axes.synthesize_weight", tier=1, check=_check_synth)
+def synthesize_weight(masters, ctx, min: float = 300, max: float = 800, lighter: float = 0.45, heavier: float = 1.2) -> None:
+    """Make a single-weight face a weight family: every master keeps its own weight on a new wght
+    axis, and gets a light copy at `min` (stems thinned by `lighter`) and a heavy copy at `max` (stems
+    thickened by `heavier`), made with point-preserving emboldening so all masters interpolate.
+    Structural: the build adds the masters to the designspace (it must be the first outline op).
+    Drawn weights are always better; use this when the base ships one weight."""
+    raise OpError("axes.synthesize_weight is applied by the build, not as a plain op")  # see build._synthesize_weight

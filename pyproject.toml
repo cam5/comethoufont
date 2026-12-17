@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "comethoufont"
-version = "0.5.0"
+version = "0.6.0"
 description = "Vibe brief to custom typeface, by modifying open-licensed fonts. Recipes, specimens, proofs."
 readme = "README.md"
 license = "Apache-2.0"

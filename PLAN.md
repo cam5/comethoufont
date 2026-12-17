@@ -12,6 +12,8 @@
 | 4 | `rebuild` (byte-identical for the same tool version), `package` (woff2 by unicode-range, metric-matched fallback, DTCG tokens), `browser-proof` | v0.4.0 |
 | 5b | Tier 2 signature letters: `glyph.swap` (the designer's own alternates), `glyph.transplant` (donor font, matched per master, licence-checked, credited), approval-gated | v0.5.0 |
 
+| 6 | Weight families by default (drawn axis, drawn statics, or a weight axis synthesized from one weight by measured stem, capped before counters close); italic companions (drawn italic or synthetic oblique); outline edits for ~730 corpus families via resolved upstream sources; pairing | v0.6.0 |
+
 Worked example (`examples/warm70s`): brief "warm, a bit 70s, confident" → five directions across every
 tier (grid artifact) → pasted pick → final specimen (artifact, downloads capability) → verified rebuild →
 design-system package with both licences. 48 tests, 3 of them full fontmake builds.
@@ -39,8 +41,10 @@ design-system package with both licences. 48 tests, 3 of them full fontmake buil
 
 ### Known limits
 
-- Tier 1/2 work on three bases with supported sources (Fraunces, Bricolage Grotesque, Commissioner).
-  Corpus families are Tier 0 until their sources are resolved in `factory/resolve_bases.py`.
+- Outline edits need upstream sources: ~730 corpus families (sample-verified 22/24 build unmodified).
+  Families shipping only drawn statics take settings recipes per weight, or synthesis from sources.
+- No per-weight source set in the corpus turned out to be interpolation-compatible (0/55), so the
+  "combine drawn per-weight sources" path exists but currently never applies.
 - The corpus is Google Fonts only. Upstream licences are confirmed at build time, by fetching.
 - The full chat flow has not yet been run in a real claude.ai conversation; each step has been run here.
 

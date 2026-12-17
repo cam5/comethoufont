@@ -22,6 +22,9 @@ class Ctx:
     default_master: int = 0
     license_id: str | None = None
     donors: list = field(default_factory=list)  # Tier 2 transplants: credited in the copyright entry
+    lenient: bool = False  # italic companions: drop axis limits / features the italic doesn't have (logged)
+    synthetic_weight: bool = False  # set when axes.synthesize_weight made the weight axis
+    static_weight: int | None = None  # drawn static weight from METADATA (names by it; class kept)
 
 
 @dataclass

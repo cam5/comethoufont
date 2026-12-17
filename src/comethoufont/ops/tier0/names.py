@@ -45,7 +45,13 @@ def _compose(width: str, weight: str, italic: bool) -> str:
 
 
 def _italic(font) -> bool:
-    return bool(font["head"].macStyle & 2) or bool(font["OS/2"].fsSelection & 1)
+    """Italic by flag, or by a slanted post table (some italic sources don't set the style-map flags).
+    When detected, make the flags agree so apps group the italic correctly."""
+    it = bool(font["head"].macStyle & 2) or bool(font["OS/2"].fsSelection & 1) or ("post" in font and font["post"].italicAngle != 0)
+    if it:
+        font["head"].macStyle |= 2
+        font["OS/2"].fsSelection = (font["OS/2"].fsSelection | 1) & ~(1 << 6)  # ITALIC on, REGULAR off
+    return it
 
 
 def _weight_of(font) -> int:
@@ -56,11 +62,14 @@ def _weight_of(font) -> int:
     return font["OS/2"].usWeightClass
 
 
-def _style_after_ops(font) -> str:
+def _style_after_ops(font, explicit_weight: int | None = None) -> str:
     """Variable fonts are named 'Regular'/'Italic' (styles come from axes and named instances).
     Static fonts get a weight name from their weight class, plus 'Italic'."""
-    w = _weight_of(font)
-    font["OS/2"].usWeightClass = max(1, min(1000, w))
+    if explicit_weight:  # a drawn static: name it by its catalogue weight, keep its weight class
+        w = explicit_weight  # (Thin is often 250 and ExtraLight 275, to stop Windows faux-bolding them)
+    else:
+        w = _weight_of(font)
+        font["OS/2"].usWeightClass = max(1, min(1000, w))
     return _compose(_width_name(font), WEIGHTS[min(WEIGHTS, key=lambda k: abs(k - w))], _italic(font))
 
 
@@ -140,7 +149,7 @@ def rename(font: TTFont, ctx, family: str) -> TTFont:
     old_fam = name.getDebugName(16) or name.getDebugName(1)
     old_ps_prefix = (name.getDebugName(25) or (name.getDebugName(6) or "").split("-")[0]) or ps_safe(old_fam)
     new_ps = ps_safe(family)
-    style = _style_after_ops(font)
+    style = _style_after_ops(font, getattr(ctx, "static_weight", None))
 
     for rec in list(name.names):
         if rec.nameID in KEEP:
@@ -163,9 +172,10 @@ def rename(font: TTFont, ctx, family: str) -> TTFont:
     version = (name.getDebugName(5) or "Version 1.000").replace("Version ", "").split(";")[0].strip()
     rbiz = style in ("Regular", "Italic", "Bold", "Bold Italic")
     fixed = {
-        1: family if rbiz else full,
+        1: family if rbiz else f"{family} {style.replace(' Italic', '').replace('Italic', '').strip()}".strip(),
         2: style if rbiz else ("Italic" if "Italic" in style else "Regular"),
         3: f"{version};{TOOL};{new_ps}-{ps_safe(style)}",
+        5: f"Version {version}",  # the original's version text may carry its name or URLs
         4: full,
         6: f"{new_ps}-{ps_safe(style)}",
         10: (f"Modified Version of {ctx.base_family}, made with {TOOL} (recipe {ctx.recipe_id}). "

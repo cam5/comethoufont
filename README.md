@@ -11,7 +11,7 @@ proofs, fontbakery/diffenator2; rebuild and design-system packaging (woff2 by un
 metric-matched fallback, DTCG tokens). See the status table in [PLAN.md](PLAN.md).
 
 ```bash
-pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.5.0"
+pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.6.0"
 comethoufont doctor
 comethoufont directions --words warm,70s,confident
 comethoufont new fraunces "Amberlow" -o A.recipe.json --op '{"op":"axes.limit","args":{"limits":{"SOFT":100,"wght":[300,600,900]}}}'

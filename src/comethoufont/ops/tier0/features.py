@@ -55,7 +55,7 @@ def _check(font, args):
         raise OpError("features.default: give at least one feature tag")
     have = feature_tags(font)
     for t in tags:
-        if t not in have:
+        if t not in have and not args.get("__lenient"):
             raise OpError(f"features.default: font has no GSUB feature {t!r}; has {', '.join(have)}")
 
 
@@ -65,7 +65,11 @@ def make_default(font: TTFont, ctx, features: list[str], alternate: int = 0) -> 
     character map to their substitute glyphs (single and alternate substitutions). Contextual
     and ligature substitutions stay optional. Fails if the feature changes no encoded character."""
     total = 0
+    have = set(feature_tags(font))
     for tag in features:
+        if tag not in have and ctx.lenient:
+            ctx.log.append(f"features.default {tag}: not in this font; skipped")
+            continue
         m = _single_subs(font, tag, alternate)
         n = 0
         for table in font["cmap"].tables:
@@ -75,6 +79,9 @@ def make_default(font: TTFont, ctx, features: list[str], alternate: int = 0) -> 
                 if g in m:
                     table.cmap[cp] = m[g]
                     n += 1
+        if n == 0 and ctx.lenient:
+            ctx.log.append(f"features.default {tag}: changes no encoded character here; skipped")
+            continue
         if n == 0:
             raise OpError(f"features.default: {tag} has no single/alternate substitutions on encoded characters")
         total += n

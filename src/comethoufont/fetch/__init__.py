@@ -32,8 +32,14 @@ def raw_url(repo: str, commit: str, path: str) -> str:
     return f"{RAW}/{repo}/{commit}/{urllib.parse.quote(path)}"
 
 
-def get_bytes(repo: str, commit: str, path: str, sha256: str | None = None, retries: int = 3) -> bytes:
-    """Return file bytes at a pinned commit, from cache when possible. Verifies sha256 if given."""
+def git_blob_id(data: bytes) -> str:
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def get_bytes(repo: str, commit: str, path: str, sha256: str | None = None, retries: int = 3,
+              git_blob: str | None = None) -> bytes:
+    """Return file bytes at a pinned commit, from cache when possible. Verifies sha256 (or the git blob
+    id, for files pinned from a git tree) when given."""
     if sha256:
         hit = cache_dir() / "blobs" / sha256
         if hit.exists():
@@ -41,7 +47,10 @@ def get_bytes(repo: str, commit: str, path: str, sha256: str | None = None, retr
     key = hashlib.sha256(f"{repo}@{commit}:{path}".encode()).hexdigest()
     by_path = cache_dir() / "paths" / key
     if by_path.exists() and not sha256:
-        return by_path.read_bytes()
+        data = by_path.read_bytes()
+        if git_blob and git_blob_id(data) != git_blob:  # a cache hit is verified like a download
+            raise FetchError(f"git blob mismatch for {path}: expected {git_blob[:12]} (cached copy)")
+        return data
     url = raw_url(repo, commit, path)
     err = None
     for attempt in range(retries):
@@ -59,6 +68,8 @@ def get_bytes(repo: str, commit: str, path: str, sha256: str | None = None, retr
     else:
         raise FetchError(f"could not fetch {url}: {err}")
     digest = hashlib.sha256(data).hexdigest()
+    if git_blob and git_blob_id(data) != git_blob:
+        raise FetchError(f"git blob mismatch for {path}: expected {git_blob[:12]}")
     if sha256 and digest != sha256:
         raise FetchError(f"sha256 mismatch for {path}: expected {sha256[:12]}, got {digest[:12]}")
     for p in (cache_dir() / "blobs" / digest, by_path):
@@ -67,9 +78,9 @@ def get_bytes(repo: str, commit: str, path: str, sha256: str | None = None, retr
     return data
 
 
-def get_file(repo: str, commit: str, path: str, sha256: str | None = None) -> Path:
+def get_file(repo: str, commit: str, path: str, sha256: str | None = None, git_blob: str | None = None) -> Path:
     """Like get_bytes, but returns a path in the cache (named for humans, content-addressed underneath)."""
-    data = get_bytes(repo, commit, path, sha256)
+    data = get_bytes(repo, commit, path, sha256, git_blob=git_blob)
     digest = sha256 or hashlib.sha256(data).hexdigest()
     p = cache_dir() / "files" / digest[:16] / Path(path).name
     if not p.exists():
@@ -103,4 +114,4 @@ def base_font(key: str, italic: bool = False) -> tuple[dict, Path]:
     f = next((f for f in info["fonts"] if f["italic"] == italic), None)
     if f is None:
         raise KeyError(f"{key} has no {'italic' if italic else 'upright'} font")
-    return f, get_file(info["gf_repo"], info["gf_commit"], f["path"], f["sha256"])
+    return f, get_file(info["gf_repo"], info["gf_commit"], f["path"], f.get("sha256"), git_blob=f.get("git_blob"))

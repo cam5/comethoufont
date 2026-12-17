@@ -105,7 +105,7 @@ const fresh = () => ({
   view: 'headline', size: D.mode === 'grid' ? 56 : 96, pick: null, notes: '',
   f: Object.fromEntries(D.fonts.map(f => [f.id, {
     ax: Object.fromEntries(f.axes.map(a => [a.tag, a.default])), track: 0,
-    feat: Object.fromEntries((f.toggles || []).map(t => [t, false])), orig: false }]))
+    feat: Object.fromEntries((f.toggles || []).map(t => [t, false])), orig: false, it: false }]))
 });
 let S = fresh();
 
@@ -117,7 +117,7 @@ function fvs(f, st, useOrig) {
 function styleFor(f) {
   const st = S.f[f.id]; const o = st.orig && f.orig;
   const feats = Object.entries(st.feat).filter(([, on]) => on).map(([t]) => `'${t}' 1`).join(', ') || 'normal';
-  return `font-family:'${o ? f.orig.css : f.css}',system-ui;font-variation-settings:${o ? 'normal' : fvs(f, st)};` +
+  return `font-family:'${o ? f.orig.css : f.css}',system-ui;font-style:${st.it && !o ? 'italic' : 'normal'};font-variation-settings:${o ? 'normal' : fvs(f, st)};` +
          `font-feature-settings:${o ? 'normal' : feats};letter-spacing:${o ? 0 : st.track / 1000}em;--sz:${S.size}px`;
 }
 const UI = () => `<div class="ui"><div class="uil">Account settings</div><div class="uih">Plan your next season</div>
@@ -244,19 +244,29 @@ function single() {
         <p class="small" style="margin-top:10px">Click the line above to type your own copy.</p></div>
       <div class="ctl">${axesCtl(f)}
         <label class="ax"><span>Size</span><input type="range" id="size" min="24" max="160" value="${S.size}"><output id="o-size">${S.size}</output></label>
-        ${f.orig ? `<button type="button" id="orig-${f.id}" data-orig="${f.id}" aria-pressed="${st.orig}">Compare original</button>` : ''}
+        <div class="row">${f.italic ? `<button type="button" id="ital-${f.id}" data-ital="${f.id}" aria-pressed="${st.it}" title="Companion italic (${esc(f.italic.mode)})">Italic</button>` : ''}
+        ${f.orig ? `<button type="button" id="orig-${f.id}" data-orig="${f.id}" aria-pressed="${st.orig}">Compare original</button>` : ''}</div>
         <button type="button" class="pri" id="copy">Copy settings</button>
         <textarea id="settings" readonly rows="3" aria-label="Settings to paste">${esc(settingsText())}</textarea>
         <label for="notes" class="small">Note (optional)</label><textarea id="notes" rows="2">${esc(S.notes)}</textarea>
       </div></div></div>
     <div id="live" style="${esc(styleFor(f))}">
     <section class="band"><h3>Size ladder</h3><div class="ladder">${[12, 14, 16, 20, 24, 32, 48, 64, 96].map(z => `<p style="font-size:${z}px"><span>${z}</span>${esc(D.sample)}</p>`).join('')}</div></section>
+    ${f.weights ? `<section class="band"><h3>Weights ${f.weights.min}–${f.weights.max}${f.weights.synthetic ? ' (synthesized from the base\'s one weight)' : f.weights.statics ? ' (drawn static weights)' : ''}</h3><div class="ladder">${f.weights.steps.map(([v, n]) => `<p class="wrow" data-w="${v}" style="font-size:40px;font-weight:${v};font-variation-settings:'wght' ${v}"><span>${esc(String(v))}</span>${esc(n)} · ${esc(D.sample)}</p>`).join('')}</div></section>` : ''}
     <section class="band"><h3>Spacing</h3>${D.spacing.map(s => `<p class="spc" style="font-size:48px">${esc(s)}</p>`).join('')}</section>
     <section class="band"><h3>Paragraphs</h3>${[22, 17, 14].map(z => `<p class="para" style="font-size:${z}px;margin-bottom:18px">${esc(D.paragraph)}</p>`).join('')}</section>
+    ${f.italic ? `<section class="band"><h3>Italic${f.italic.mode === 'oblique' ? ' (synthetic oblique: the base has no drawn italic)' : ''}</h3><p class="para" style="font-size:22px;margin-bottom:12px"><span style="font-style:normal">Roman, then </span><em style="font-style:italic">${esc(D.paragraph.split('. ')[0])}.</em></p><p class="para" style="font-size:17px;font-style:italic">${esc(D.paragraph)}</p></section>` : ''}
     <section class="band"><h3>Numerals</h3><div class="nums">
       <div><p class="small">Proportional</p><p style="font-variant-numeric:proportional-nums">0123456789<br>$3,141.59 · 11:47</p></div>
       <div><p class="small">Tabular</p><p style="font-variant-numeric:tabular-nums">0123456789<br>$3,141.59 · 11:47</p></div>
       <div><p class="small">Fractions and signs</p><p>½ ¼ ¾ · 98.6% · −40° · #27</p></div></div></section>
+    ${D.pair ? `<section class="band"><h3>Pairing: ${esc(f.label)} with ${esc(D.pair.label)} (shown unmodified)</h3>
+      <div class="pairing" style="max-width:760px">
+        <p style="${esc(styleFor(f))};font-size:56px;line-height:1.05;margin:0 0 14px">${esc(D.sample)}</p>
+        <p style="font-family:'${D.pair.css}',system-ui;font-size:18px;line-height:1.55;margin:0 0 12px">${esc(D.paragraph)}</p>
+        <p style="${esc(styleFor(f))};font-size:26px;line-height:1.15;margin:18px 0 8px">Seventy-two hours in Lisbon</p>
+        <p style="font-family:'${D.pair.css}',system-ui;font-size:16px;line-height:1.55;margin:0">Tiles, trams and the long evening light. A short guide to eating well and walking further than you planned.</p>
+      </div></section>` : ''}
     <section class="band"><h3>In context</h3><div class="ctxp">
       <div class="card">${UI()}</div>
       <div class="card"><div class="ui"><div class="uil">Card</div><div class="uih">Seventy-two hours in Lisbon</div><p style="margin:0">Tiles, trams and the long evening light. A short guide to eating well and walking further than you planned.</p><span class="uib" style="justify-self:start">Read the guide</span></div></div>
@@ -310,6 +320,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.view) { S.view = b.dataset.view; render(); }
   else if (b.dataset.pick) { S.pick = S.pick === b.dataset.pick ? null : b.dataset.pick; render(); }
+  else if (b.dataset.ital) { const st = S.f[b.dataset.ital]; st.it = !st.it; b.setAttribute('aria-pressed', st.it); refresh(b.dataset.ital); }
   else if (b.dataset.orig) { const st = S.f[b.dataset.orig]; st.orig = !st.orig; b.setAttribute('aria-pressed', st.orig); refresh(b.dataset.orig); }
   else if (b.dataset.feat) { const st = S.f[b.dataset.f]; st.feat[b.dataset.feat] = !st.feat[b.dataset.feat]; b.setAttribute('aria-pressed', st.feat[b.dataset.feat]); refresh(b.dataset.f); }
   else if (b.id === 'copy') copy(settingsText(), b);

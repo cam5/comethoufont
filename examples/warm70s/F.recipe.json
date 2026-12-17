@@ -1,10 +1,10 @@
 {
   "schema": "comethoufont.recipe/1",
-  "id": "marmalune-20261217-186f",
+  "id": "marmalune-20261217-d91c",
   "name": {
     "family": "Marmalune"
   },
-  "why": "Found by the corpus search: soft (0.6 sharp corners per letter), wide, very tight, tall x-height. Pushed toward 70s display: heavier default, tighter still.",
+  "why": "Found by the corpus search: soft (0.6 sharp corners per letter), wide, very tight, tall x-height. Pushed toward 70s display: heavier default, tighter still. With its drawn italic.",
   "base": {
     "key": "sourgummy",
     "family": "Sour Gummy",
@@ -23,7 +23,17 @@
     "upstream": {
       "repo": "googlefonts/Sour-Gummy-Fonts",
       "commit": "36ed784f767ea3c7a56d8141ab187e49d3e9bb8d",
-      "license_path": null
+      "license_path": null,
+      "italic_source": {
+        "format": "glyphs",
+        "path": "sources/SourGummy-Italic.glyphs"
+      }
+    },
+    "upstream_source": {
+      "repo": "googlefonts/Sour-Gummy-Fonts",
+      "commit": "36ed784f767ea3c7a56d8141ab187e49d3e9bb8d",
+      "format": "glyphs",
+      "path": "sources/SourGummy.glyphs"
     }
   },
   "ops": [
@@ -73,10 +83,11 @@
     "formats": [
       "ttf",
       "woff2"
-    ]
+    ],
+    "italic": "auto"
   },
   "tool": {
-    "comethoufont": "0.3.0"
+    "comethoufont": "0.5.0"
   },
   "result": null,
   "history": []

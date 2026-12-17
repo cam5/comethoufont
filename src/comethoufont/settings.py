@@ -55,7 +55,7 @@ def parse(text: str) -> dict:
 
 def _base_axes(r: dict) -> dict:
     src = r["base"]["source"]
-    tt = TTFont(fetch.get_file(src["repo"], src["commit"], src["path"], src["sha256"]), lazy=True)
+    tt = TTFont(fetch.get_file(src["repo"], src["commit"], src["path"], src.get("sha256"), git_blob=src.get("git_blob")), lazy=True)
     return {a.axisTag: a for a in tt["fvar"].axes} if "fvar" in tt else {}
 
 

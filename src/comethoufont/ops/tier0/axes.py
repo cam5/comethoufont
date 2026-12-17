@@ -38,10 +38,13 @@ def _norm_limit(tag, v, a):
 
 
 def _check_limit(font, args):
+    lenient = args.get("__lenient", False)  # set by the build for italic companions
     axes = axes_of(font)
     if not axes:
         raise OpError("axes.limit: font is not variable")
     for tag, v in args.get("limits", {}).items():
+        if tag not in axes and lenient:
+            continue
         if tag not in axes:
             raise OpError(f"axes.limit: no axis {tag!r}; font has {', '.join(axes)}")
         _norm_limit(tag, v, axes[tag])
@@ -52,7 +55,10 @@ def limit(font: TTFont, ctx, limits: dict) -> TTFont:
     """Pin axes (number) or narrow them ([min, max] or [min, default, max]; the middle value becomes
     the new default instance). Works on hidden parametric axes too. Pinning every axis gives a static font."""
     axes = axes_of(font)
-    norm = {t: _norm_limit(t, v, axes[t]) for t, v in limits.items()}
+    dropped = [t for t in limits if t not in axes]
+    if dropped and ctx.lenient:
+        ctx.log.append(f"axes.limit: this font has no {dropped}; skipped")
+    norm = {t: _norm_limit(t, v, axes[t]) for t, v in limits.items() if t in axes}
     norm = {t: v for t, v in norm.items() if v is not None}
     out = instancer.instantiateVariableFont(font, norm, inplace=False, updateFontNames=False)
     ctx.log.append(f"axes.limit {norm}")

@@ -107,16 +107,20 @@ def _axis(tt, tag):
     return next((a for a in tt["fvar"].axes if a.axisTag == tag), None)
 
 
-def face_css(tt: TTFont, family: str, url: str, unicode_range: str) -> str:
+def face_css(tt: TTFont, family: str, url: str, unicode_range: str, italic: bool = False,
+             weight_value: int | None = None) -> str:
+    """weight_value: a drawn static's catalogue weight (its OS/2 class may be 250 for Thin, a Windows workaround)."""
     w, wd, sl = _axis(tt, "wght"), _axis(tt, "wdth"), _axis(tt, "slnt")
-    weight = f"{w.minValue:g} {w.maxValue:g}" if w else str(tt["OS/2"].usWeightClass)
+    weight = f"{w.minValue:g} {w.maxValue:g}" if w else str(weight_value or tt["OS/2"].usWeightClass)
     lines = [f'  font-family: "{family}";',
              f'  src: url("{url}") format("woff2-variations"), url("{url}") format("woff2");' if "fvar" in tt
              else f'  src: url("{url}") format("woff2");',
              f"  font-weight: {weight};"]
     if wd:
         lines.append(f"  font-stretch: {wd.minValue:g}% {wd.maxValue:g}%;")
-    if sl and sl.minValue < sl.maxValue:
+    if italic:
+        lines.append("  font-style: italic;")
+    elif sl and sl.minValue < sl.maxValue:
         lines.append(f"  font-style: oblique {-sl.maxValue:g}deg {-sl.minValue:g}deg;")
     else:
         lines.append(f"  font-style: {'italic' if tt['post'].italicAngle else 'normal'};")
@@ -173,6 +177,27 @@ def package(built_dir: Path, outdir: Path, weights: dict | None = None, sizes: d
         f.write_bytes(fontio.woff2(subset_cps(tt, cps)))
         files[name] = {"path": f"fonts/{f.name}", "bytes": f.stat().st_size}
         css.append(face_css(tt, family, f"fonts/{f.name}", _ranges(cps)))
+    for e in rep.get("statics") or []:  # drawn static weights: one face per weight
+        stt = fontio.load(Path(e["ttf"]).read_bytes())
+        scmap = set(stt.getBestCmap())
+        for name, cps in (("latin", _cps(fontio.LATIN_CORE) & scmap), ("latin-ext", (_cps(fontio.LATIN) & scmap) - _cps(fontio.LATIN_CORE))):
+            if not cps:
+                continue
+            f = outdir / "fonts" / f"{stem}-{e['style']}-{name}.woff2"
+            f.write_bytes(fontio.woff2(subset_cps(stt, cps)))
+            files[f"{e['style']}-{name}"] = {"path": f"fonts/{f.name}", "bytes": f.stat().st_size}
+            css.append(face_css(stt, family, f"fonts/{f.name}", _ranges(cps), weight_value=e["weight"]))
+    if "italic_ttf" in rep["files"]:
+        itt = fontio.load(Path(rep["files"]["italic_ttf"]).read_bytes())
+        icore = _cps(fontio.LATIN_CORE) & set(itt.getBestCmap())
+        iext = (_cps(fontio.LATIN) & set(itt.getBestCmap())) - icore
+        for name, cps in (("latin", icore), ("latin-ext", iext)):
+            if not cps:
+                continue
+            f = outdir / "fonts" / f"{stem}-Italic-{name}.woff2"
+            f.write_bytes(fontio.woff2(subset_cps(itt, cps)))
+            files[f"italic-{name}"] = {"path": f"fonts/{f.name}", "bytes": f.stat().st_size}
+            css.append(face_css(itt, family, f"fonts/{f.name}", _ranges(cps), italic=True))
     fallback = fallback or pick_fallback(tt, category)
     fb_css, fb = fallback_face(tt, family, fallback)
     css.append(fb_css)
@@ -180,11 +205,12 @@ def package(built_dir: Path, outdir: Path, weights: dict | None = None, sizes: d
     stack = [family, f"{family} Fallback", generic]
     # weights: system scale clamped into the font's range
     w = _axis(tt, "wght")
-    lo, hi = (w.minValue, w.maxValue) if w else (tt["OS/2"].usWeightClass,) * 2
-    wscale = weights or {k: v for k, v in WEIGHT_NAMES.items() if lo <= v <= hi}
+    available = sorted({tt["OS/2"].usWeightClass} | {e["weight"] for e in rep.get("statics") or []})
+    lo, hi = (w.minValue, w.maxValue) if w else (available[0], available[-1])
+    wscale = weights or {k: v for k, v in WEIGHT_NAMES.items() if (lo <= v <= hi if w else v in available)}
     wt, clamped = {}, {}
     for k, v in wscale.items():
-        cv = min(max(v, lo), hi)
+        cv = min(max(v, lo), hi) if w else min(available, key=lambda a: abs(a - v))  # statics: nearest drawn weight
         wt[k] = {"$type": "fontWeight", "$value": cv}
         if cv != v:
             clamped[k] = (v, cv)

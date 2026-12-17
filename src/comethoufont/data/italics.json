@@ -1,0 +1,1470 @@
+{
+ "abeezee": {
+  "path": "ofl/abeezee/ABeeZee-Italic.ttf",
+  "git_blob": "da4bf4754d583f833e0dd276094697275c0a53d2"
+ },
+ "adventpro": {
+  "path": "ofl/adventpro/AdventPro-Italic[wdth,wght].ttf",
+  "git_blob": "1622c2450763d17da365c824994b5ce95eb3f90f"
+ },
+ "afacad": {
+  "path": "ofl/afacad/Afacad-Italic[wght].ttf",
+  "git_blob": "2b3a5ac4ac36f1e6c98dea43755c6b0748f3f3c1"
+ },
+ "albertsans": {
+  "path": "ofl/albertsans/AlbertSans-Italic[wght].ttf",
+  "git_blob": "e632b1c74e89d59bd1942d95a813e03530dfae7e"
+ },
+ "alegreya": {
+  "path": "ofl/alegreya/Alegreya-Italic[wght].ttf",
+  "git_blob": "890f8f127bf3ea38676272dc589df02fd3072397"
+ },
+ "alegreyasans": {
+  "path": "ofl/alegreyasans/AlegreyaSans-Italic.ttf",
+  "git_blob": "085cf9425ac0353ab08be4e09cf0b6452bc89278"
+ },
+ "alegreyasanssc": {
+  "path": "ofl/alegreyasanssc/AlegreyaSansSC-Italic.ttf",
+  "git_blob": "c413d6f7e102532a652959b9c9f3de1d4a53d691"
+ },
+ "alegreyasc": {
+  "path": "ofl/alegreyasc/AlegreyaSC-Italic.ttf",
+  "git_blob": "41546971adf0da89a09d006ac0aa5e61c07d53f4"
+ },
+ "aleo": {
+  "path": "ofl/aleo/Aleo-Italic[wght].ttf",
+  "git_blob": "c80a58babdcce549b23b0b6f70f12d3778e945d0"
+ },
+ "almendra": {
+  "path": "ofl/almendra/Almendra-Italic.ttf",
+  "git_blob": "cd643b3a1e696b385c8f12fdfc982074c223a655"
+ },
+ "alumnisans": {
+  "path": "ofl/alumnisans/AlumniSans-Italic[wght].ttf",
+  "git_blob": "019c9b044a0eada983791b286751859ef9860e0d"
+ },
+ "alumnisanscollegiateone": {
+  "path": "ofl/alumnisanscollegiateone/AlumniSansCollegiateOne-Italic.ttf",
+  "git_blob": "9aa89946eee00a29a7f48be71dd905c211d2d0b8"
+ },
+ "alumnisanscollegiateonesc": {
+  "path": "ofl/alumnisanscollegiateonesc/AlumniSansCollegiateOneSC-Italic.ttf",
+  "git_blob": "c4f3e9cadb8bfa1be4e91a2eb1f39839831dfb58"
+ },
+ "alumnisansinlineone": {
+  "path": "ofl/alumnisansinlineone/AlumniSansInlineOne-Italic.ttf",
+  "git_blob": "d49d8b86ca467c0e81e28a7fc58c8992a20b4195"
+ },
+ "alumnisanspinstripe": {
+  "path": "ofl/alumnisanspinstripe/AlumniSansPinstripe-Italic.ttf",
+  "git_blob": "45fb57b0d286a0ccedcdaa53e364c8741d242dab"
+ },
+ "alumnisanssc": {
+  "path": "ofl/alumnisanssc/AlumniSansSC-Italic[wght].ttf",
+  "git_blob": "0c2b6049554233df3724b7dfeec1144fecb7b6a2"
+ },
+ "amaranth": {
+  "path": "ofl/amaranth/Amaranth-Italic.ttf",
+  "git_blob": "00ad4c0251785041fb50b9ec2a04a86a05f1245f"
+ },
+ "amarna": {
+  "path": "ofl/amarna/Amarna-Italic[wght].ttf",
+  "git_blob": "c9d755b2fbeee7d3d85a5dc6f314853ed4f466fa"
+ },
+ "amiri": {
+  "path": "ofl/amiri/Amiri-Italic.ttf",
+  "git_blob": "df72bf385ad8229c4e5c9103603d148358e76f32"
+ },
+ "ancizarsans": {
+  "path": "ofl/ancizarsans/AncizarSans-Italic[wght].ttf",
+  "git_blob": "d226c7a1fae1fe37d35c1a41975dc3f3bfbb56e7"
+ },
+ "ancizarserif": {
+  "path": "ofl/ancizarserif/AncizarSerif-Italic[wght].ttf",
+  "git_blob": "a0a34154336634d06e7087f70237a3f011c63f4a"
+ },
+ "andadapro": {
+  "path": "ofl/andadapro/AndadaPro-Italic[wght].ttf",
+  "git_blob": "3cf0761c5edf9f7169fda099dee0829c33a853bf"
+ },
+ "andika": {
+  "path": "ofl/andika/Andika-Italic.ttf",
+  "git_blob": "d83493d04e1504d010c44815d7d1214054271cc0"
+ },
+ "anonymouspro": {
+  "path": "ofl/anonymouspro/AnonymousPro-Italic.ttf",
+  "git_blob": "a854ae899ef83b85a0a1c9d2ee53549a6e8ee5c9"
+ },
+ "anybody": {
+  "path": "ofl/anybody/Anybody-Italic[wdth,wght].ttf",
+  "git_blob": "a81dae9a9fa79b300cd023f8b7aadee9c2f5ab8c"
+ },
+ "arapey": {
+  "path": "ofl/arapey/Arapey-Italic.ttf",
+  "git_blob": "5ade9b41ad231bedfb20c84e03c37cdce9c7f46c"
+ },
+ "archivo": {
+  "path": "ofl/archivo/Archivo-Italic[wdth,wght].ttf",
+  "git_blob": "41577c6b91d4c12d6490a6957f7c68f3c226c625"
+ },
+ "archivonarrow": {
+  "path": "ofl/archivonarrow/ArchivoNarrow-Italic[wght].ttf",
+  "git_blob": "1fa53405ff6add84547656cc06b211280492b85b"
+ },
+ "arimo": {
+  "path": "ofl/arimo/Arimo-Italic[wght].ttf",
+  "git_blob": "2d2519e651227ab7c6bb6c9d1722529291a1f626"
+ },
+ "arsenal": {
+  "path": "ofl/arsenal/Arsenal-Italic.ttf",
+  "git_blob": "a369739b119da9775ad3ba4831f5b519b931469e"
+ },
+ "arsenalsc": {
+  "path": "ofl/arsenalsc/ArsenalSC-Italic.ttf",
+  "git_blob": "3cf0c8f04cc62d833778c25eefe3783f62674051"
+ },
+ "arvo": {
+  "path": "ofl/arvo/Arvo-Italic.ttf",
+  "git_blob": "023efad63e592300614b67d373747fd0ba3b2ff2"
+ },
+ "asap": {
+  "path": "ofl/asap/Asap-Italic[wdth,wght].ttf",
+  "git_blob": "d16b3180a12f95b54fead94b0b656035ca001600"
+ },
+ "asapcondensed": {
+  "path": "ofl/asapcondensed/AsapCondensed-Italic.ttf",
+  "git_blob": "1152d52c6a089306189e7f85d3e9fcc87aae952c"
+ },
+ "asapsharp": {
+  "path": "ofl/asapsharp/AsapSharp-Italic[wdth,wght].ttf",
+  "git_blob": "c845537a031496f3288adf7c325441b40233a825"
+ },
+ "atkinsonhyperlegible": {
+  "path": "ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Italic.ttf",
+  "git_blob": "9ee68183aed5bf84af3bd4eac52e3c723a02d5a5"
+ },
+ "atkinsonhyperlegiblemono": {
+  "path": "ofl/atkinsonhyperlegiblemono/AtkinsonHyperlegibleMono-Italic[wght].ttf",
+  "git_blob": "4b6dec4bfafa5aaceae12b78aeb16090bcd4d75a"
+ },
+ "atkinsonhyperlegiblenext": {
+  "path": "ofl/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext-Italic[wght].ttf",
+  "git_blob": "a21e13bcbacc0a33e536bc107973cc458e85ef54"
+ },
+ "averialibre": {
+  "path": "ofl/averialibre/AveriaLibre-Italic.ttf",
+  "git_blob": "b8731f77e792f0750e643bd9134c6387eecdff65"
+ },
+ "averiasanslibre": {
+  "path": "ofl/averiasanslibre/AveriaSansLibre-Italic.ttf",
+  "git_blob": "4ceeb0a73a42568d675fa1028518ab17ce081da5"
+ },
+ "averiaseriflibre": {
+  "path": "ofl/averiaseriflibre/AveriaSerifLibre-Italic.ttf",
+  "git_blob": "01ce538221b1d6c0c57c52bddabc9a60e6136463"
+ },
+ "azeretmono": {
+  "path": "ofl/azeretmono/AzeretMono-Italic[wght].ttf",
+  "git_blob": "f39675d172d2427ea83836a633d90da3e87bf6c5"
+ },
+ "b612": {
+  "path": "ofl/b612/B612-Italic.ttf",
+  "git_blob": "497253d14293289460461ff2d59e8a04fef8fadd"
+ },
+ "b612mono": {
+  "path": "ofl/b612mono/B612Mono-Italic.ttf",
+  "git_blob": "0473409c732725725634a97a26951a4769f5e4ba"
+ },
+ "baijamjuree": {
+  "path": "ofl/baijamjuree/BaiJamjuree-Italic.ttf",
+  "git_blob": "01a5f42c374d4dc9d4d5e764e275697fb30e53e4"
+ },
+ "balsamiqsans": {
+  "path": "ofl/balsamiqsans/BalsamiqSans-Italic.ttf",
+  "git_blob": "296ea4f3fb0c339635b099f2123cf0360f68bd49"
+ },
+ "barlow": {
+  "path": "ofl/barlow/Barlow-Italic.ttf",
+  "git_blob": "52d25befd268591d0347563ac7ebb28e8776c90a"
+ },
+ "barlowcondensed": {
+  "path": "ofl/barlowcondensed/BarlowCondensed-Italic.ttf",
+  "git_blob": "a21a34af919e5cbf86b16c1d2aae9ef820fe6e7f"
+ },
+ "barlowsemicondensed": {
+  "path": "ofl/barlowsemicondensed/BarlowSemiCondensed-Italic.ttf",
+  "git_blob": "386ca1168eab1d2306f83295206b6261fef07994"
+ },
+ "baskervville": {
+  "path": "ofl/baskervville/Baskervville-Italic[wght].ttf",
+  "git_blob": "357510874783a3d8aae4314a893cde96e219a69c"
+ },
+ "bellota": {
+  "path": "ofl/bellota/Bellota-Italic.ttf",
+  "git_blob": "384efc962c6df3222503fc54463f6ff65b25a78e"
+ },
+ "bellotatext": {
+  "path": "ofl/bellotatext/BellotaText-Italic.ttf",
+  "git_blob": "f9d02982886065d565e2f91e57219929c9c79390"
+ },
+ "besley": {
+  "path": "ofl/besley/Besley-Italic[wght].ttf",
+  "git_blob": "f955c652664de7d2b7db77ecd10b3d6b08d244d8"
+ },
+ "bevan": {
+  "path": "ofl/bevan/Bevan-Italic.ttf",
+  "git_blob": "d64d0397cf00c877eb1f00f2fcb145484f72bb0e"
+ },
+ "bevietnampro": {
+  "path": "ofl/bevietnampro/BeVietnamPro-Italic.ttf",
+  "git_blob": "d9d0134f4120078d3c815bc20cd7e9dfc5ff66c2"
+ },
+ "bitter": {
+  "path": "ofl/bitter/Bitter-Italic[wght].ttf",
+  "git_blob": "39180c778f100c7d378198d7d570b4cea8c1d829"
+ },
+ "bodonimoda": {
+  "path": "ofl/bodonimoda/BodoniModa-Italic[opsz,wght].ttf",
+  "git_blob": "174375b9265ac430071f6f1f20de8dbe088c61c1"
+ },
+ "bodonimodasc": {
+  "path": "ofl/bodonimodasc/BodoniModaSC-Italic[opsz,wght].ttf",
+  "git_blob": "c04d049cf144017995c1e5f0b4ed9bfc9ecbe2ed"
+ },
+ "bonanova": {
+  "path": "ofl/bonanova/BonaNova-Italic.ttf",
+  "git_blob": "05eab26de233d2a73acec1147f188ff920fc9335"
+ },
+ "bonanovasc": {
+  "path": "ofl/bonanovasc/BonaNovaSC-Italic.ttf",
+  "git_blob": "d3fbe55feb083704ee77efbb674e917644facf40"
+ },
+ "brygada1918": {
+  "path": "ofl/brygada1918/Brygada1918-Italic[wght].ttf",
+  "git_blob": "407625d2e1441a8560b3bef13605a2330f798907"
+ },
+ "cabin": {
+  "path": "ofl/cabin/Cabin-Italic[wdth,wght].ttf",
+  "git_blob": "5b2a6821089fa55add418e17c8b0391160d433c5"
+ },
+ "caladea": {
+  "path": "ofl/caladea/Caladea-Italic.ttf",
+  "git_blob": "2c910c61f92637fd3ec1332340f14f80a0f82573"
+ },
+ "calsans": {
+  "path": "ofl/calsans/CalSans-Italic[GEOM,SHRP,opsz,wght].ttf",
+  "git_blob": "f5b404f4abfe0fcb2009758663ebb1cdfc57acae"
+ },
+ "calsanstextui": {
+  "path": "ofl/calsanstextui/CalSansTextUI-Italic[wght].ttf",
+  "git_blob": "af2e15d0484ba14ccbaedda00c32860da227b014"
+ },
+ "cambay": {
+  "path": "ofl/cambay/Cambay-Italic.ttf",
+  "git_blob": "08edd83e7ff50f59f9439b37feb73670cd243f56"
+ },
+ "cantarell": {
+  "path": "ofl/cantarell/Cantarell-Italic.ttf",
+  "git_blob": "de4680f51a0e74a8d417551b5aa11ec6ed22df10"
+ },
+ "cardo": {
+  "path": "ofl/cardo/Cardo-Italic.ttf",
+  "git_blob": "2fdfe4b8ece48af3b44174e1fa1cd1f82540e6fa"
+ },
+ "carlito": {
+  "path": "ofl/carlito/Carlito-Italic.ttf",
+  "git_blob": "8dc3c84edfc8f0b6c6acdbd112abfda827b484ac"
+ },
+ "cascadiacode": {
+  "path": "ofl/cascadiacode/CascadiaCode-Italic[wght].ttf",
+  "git_blob": "998bbf4395e353959e80744789eb79b9105e1a7f"
+ },
+ "cascadiamono": {
+  "path": "ofl/cascadiamono/CascadiaMono-Italic[wght].ttf",
+  "git_blob": "b58ea7203a218f8ecea5963a711f53b3a76d424e"
+ },
+ "castoro": {
+  "path": "ofl/castoro/Castoro-Italic[wght].ttf",
+  "git_blob": "05bd0d8458480a5dca9b7dd001a2dc1ca58d7574"
+ },
+ "caudex": {
+  "path": "ofl/caudex/Caudex-Italic.ttf",
+  "git_blob": "625233fd0255524f5f246fa97790cb27b78a7943"
+ },
+ "chakrapetch": {
+  "path": "ofl/chakrapetch/ChakraPetch-Italic.ttf",
+  "git_blob": "4656c738c51523a4cc93d00d3eb1c1d4be6e2d37"
+ },
+ "changaone": {
+  "path": "ofl/changaone/ChangaOne-Italic.ttf",
+  "git_blob": "fe6bd6088d55778ebd0e49e3e7f245a5d3c3fc73"
+ },
+ "charissil": {
+  "path": "ofl/charissil/CharisSIL-Italic.ttf",
+  "git_blob": "4d0d7d4ba7d2ecba71331ea25da6a6c840d12b88"
+ },
+ "chauphilomeneone": {
+  "path": "ofl/chauphilomeneone/ChauPhilomeneOne-Italic.ttf",
+  "git_blob": "550f13d8896095c097f3c2442bb367d6731a5ef1"
+ },
+ "chironheihk": {
+  "path": "ofl/chironheihk/ChironHeiHK-Italic[wght].ttf",
+  "git_blob": "0dcb61ce9bca43381ab419bbb3593932ac630b17"
+ },
+ "chironsunghk": {
+  "path": "ofl/chironsunghk/ChironSungHK-Italic[wght].ttf",
+  "git_blob": "381728ddafea23dfeb3662fa609570366a27e492"
+ },
+ "chivo": {
+  "path": "ofl/chivo/Chivo-Italic[wght].ttf",
+  "git_blob": "2329a46ba0005ff5ab88231c3fb8a055c77ae2d3"
+ },
+ "chivomono": {
+  "path": "ofl/chivomono/ChivoMono-Italic[wght].ttf",
+  "git_blob": "61bfa8ec0aad2fb88f27f0d8c63851c758e985e6"
+ },
+ "claritycity": {
+  "path": "ofl/claritycity/ClarityCity-Italic[wght].ttf",
+  "git_blob": "fd465cd4cc5f15dff09473eb67ce8a6b5e239dff"
+ },
+ "comicneue": {
+  "path": "ofl/comicneue/ComicNeue-Italic.ttf",
+  "git_blob": "72d9b0b829fc8ab058865463187a303ea723c4f8"
+ },
+ "cormorant": {
+  "path": "ofl/cormorant/Cormorant-Italic[wght].ttf",
+  "git_blob": "12a720e539e2d9df0778b7b473680048c347835e"
+ },
+ "cormorantgaramond": {
+  "path": "ofl/cormorantgaramond/CormorantGaramond-Italic[wght].ttf",
+  "git_blob": "0d914e7663b7a1429d06ec60a5c5bb026031a2ef"
+ },
+ "cormorantinfant": {
+  "path": "ofl/cormorantinfant/CormorantInfant-Italic[wght].ttf",
+  "git_blob": "116bbaac3bb484c57d845226c915211cf6ffff36"
+ },
+ "courierprime": {
+  "path": "ofl/courierprime/CourierPrime-Italic.ttf",
+  "git_blob": "9f8dc6ca39f4f68c59c8517d04bbeb7c6b6218ee"
+ },
+ "cousine": {
+  "path": "ofl/cousine/Cousine-Italic.ttf",
+  "git_blob": "e40f400320afdf8ae0d34181e8ac5e98ca51fc14"
+ },
+ "creteround": {
+  "path": "ofl/creteround/CreteRound-Italic.ttf",
+  "git_blob": "465b974b8730a84d297c00a676230a8ddbfdddfc"
+ },
+ "crimsonpro": {
+  "path": "ofl/crimsonpro/CrimsonPro-Italic[wght].ttf",
+  "git_blob": "d8fb3a3c3ad32ca5608969654feb002df9dd78f9"
+ },
+ "crimsontext": {
+  "path": "ofl/crimsontext/CrimsonText-Italic.ttf",
+  "git_blob": "1b6e617e0bcdf7d27c196870d448ba338d91016e"
+ },
+ "cuprum": {
+  "path": "ofl/cuprum/Cuprum-Italic[wght].ttf",
+  "git_blob": "9db9ce28696c0ce41faa5cfca3fe2873e924c899"
+ },
+ "daibannasil": {
+  "path": "ofl/daibannasil/DaiBannaSIL-Italic.ttf",
+  "git_blob": "be6de2c98995bceb307856ad6152a3b972721064"
+ },
+ "dmmono": {
+  "path": "ofl/dmmono/DMMono-Italic.ttf",
+  "git_blob": "d7045a1329b42aee102cb73975c32c10111f031d"
+ },
+ "dmsans": {
+  "path": "ofl/dmsans/DMSans-Italic[opsz,wght].ttf",
+  "git_blob": "bf6819b0f811026ecf98d66183509b7302c0bf61"
+ },
+ "dmserifdisplay": {
+  "path": "ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf",
+  "git_blob": "5369414a2df59bf462a88aa0f04a81ff18f1eb80"
+ },
+ "dmseriftext": {
+  "path": "ofl/dmseriftext/DMSerifText-Italic.ttf",
+  "git_blob": "f069f2be8ab2ad6feb6fe9cc06e15eb862996f62"
+ },
+ "ebgaramond": {
+  "path": "ofl/ebgaramond/EBGaramond-Italic[wght].ttf",
+  "git_blob": "f9ad996001c8ee72fd43b4b8e67c8924b7f615b1"
+ },
+ "economica": {
+  "path": "ofl/economica/Economica-Italic.ttf",
+  "git_blob": "e525362ba3717ede602d7c34e71e1a918fa797d8"
+ },
+ "elmssans": {
+  "path": "ofl/elmssans/ElmsSans-Italic[wght].ttf",
+  "git_blob": "87113dabb4ac00bd3f4e2902b5ca04628d753749"
+ },
+ "epilogue": {
+  "path": "ofl/epilogue/Epilogue-Italic[wght].ttf",
+  "git_blob": "83f4290ef76c29cbb03728aa0616966ec66dc019"
+ },
+ "epundasans": {
+  "path": "ofl/epundasans/EpundaSans-Italic[wght].ttf",
+  "git_blob": "36f09671c4fecda4da1dd9fbb90d4f62681da543"
+ },
+ "epundaslab": {
+  "path": "ofl/epundaslab/EpundaSlab-Italic[wght].ttf",
+  "git_blob": "85e6a7e68bda6743e1afa73fd878372cd39a908b"
+ },
+ "exo": {
+  "path": "ofl/exo/Exo-Italic[wght].ttf",
+  "git_blob": "61e6b3677619bdca9c90e128c8aea4a05b85eb21"
+ },
+ "exo2": {
+  "path": "ofl/exo2/Exo2-Italic[wght].ttf",
+  "git_blob": "912ba6554cc506e532ecb59d0c72406ac7deaed1"
+ },
+ "expletussans": {
+  "path": "ofl/expletussans/ExpletusSans-Italic[wght].ttf",
+  "git_blob": "0afcff945024d96c91b0f7bb9b0877935279d48d"
+ },
+ "fahkwang": {
+  "path": "ofl/fahkwang/Fahkwang-Italic.ttf",
+  "git_blob": "08cf48bda5e872430de43cecbf4caf645049a78c"
+ },
+ "familjengrotesk": {
+  "path": "ofl/familjengrotesk/FamiljenGrotesk-Italic[wght].ttf",
+  "git_blob": "7afdf44889e113ef4e246a1f49b2c5c24b472b41"
+ },
+ "fanwoodtext": {
+  "path": "ofl/fanwoodtext/FanwoodText-Italic.ttf",
+  "git_blob": "ec97943c476dfdc5c9e5e3515536ff9638ad730c"
+ },
+ "faustina": {
+  "path": "ofl/faustina/Faustina-Italic[wght].ttf",
+  "git_blob": "ac42eca35fa66b227d051f00b01e789a161b5f70"
+ },
+ "figtree": {
+  "path": "ofl/figtree/Figtree-Italic[wght].ttf",
+  "git_blob": "fbcbb0f5631ea7a524d24b9699a9f68cc7c5b295"
+ },
+ "finlandica": {
+  "path": "ofl/finlandica/Finlandica-Italic[wght].ttf",
+  "git_blob": "f78f05481c9e24e07581f22397fbecefe6522bdc"
+ },
+ "finlandicaheadline": {
+  "path": "ofl/finlandicaheadline/FinlandicaHeadline-Italic[wght].ttf",
+  "git_blob": "9df7f8a2cbc03a49aa5e28433a6e49feb1a3fcb2"
+ },
+ "finlandicatext": {
+  "path": "ofl/finlandicatext/FinlandicaText-Italic[wght].ttf",
+  "git_blob": "13ccea7e1198e4a9ce01160bdd95d00cf73ee8c7"
+ },
+ "firasans": {
+  "path": "ofl/firasans/FiraSans-Italic.ttf",
+  "git_blob": "1f0b83086ee89e0c7a3f98c08b13431397da5c29"
+ },
+ "firasanscondensed": {
+  "path": "ofl/firasanscondensed/FiraSansCondensed-Italic.ttf",
+  "git_blob": "552b17a6471d7704bb7e18d776cf02c5c2be94b3"
+ },
+ "firasansextracondensed": {
+  "path": "ofl/firasansextracondensed/FiraSansExtraCondensed-Italic.ttf",
+  "git_blob": "c3bc965fb74cf9177953142dea9934b9c7f6adb4"
+ },
+ "fondamento": {
+  "path": "ofl/fondamento/Fondamento-Italic.ttf",
+  "git_blob": "153ad45d407b26b7efe4898f35e1a83ff1a73162"
+ },
+ "fragmentmono": {
+  "path": "ofl/fragmentmono/FragmentMono-Italic.ttf",
+  "git_blob": "f3bd580dfd48aef4593e97b63d01ef184b90e3a0"
+ },
+ "fragmentmonosc": {
+  "path": "ofl/fragmentmonosc/FragmentMonoSC-Italic.ttf",
+  "git_blob": "28b56265ef7d88846beda4abc1465becf70197ca"
+ },
+ "fraunces": {
+  "path": "ofl/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+  "git_blob": "2ddf59a11b89a3d6b2816ea6ae7965026c08143a"
+ },
+ "fruktur": {
+  "path": "ofl/fruktur/Fruktur-Italic.ttf",
+  "git_blob": "be5494177baab6976d66db1067ef157e90f5efe8"
+ },
+ "funnelsans": {
+  "path": "ofl/funnelsans/FunnelSans-Italic[wght].ttf",
+  "git_blob": "3ef20c512c6d490256570e5c4f5e2718a66a5f39"
+ },
+ "gantari": {
+  "path": "ofl/gantari/Gantari-Italic[wght].ttf",
+  "git_blob": "7899771303362bf74f7ff09ae5603c139ec19a23"
+ },
+ "geist": {
+  "path": "ofl/geist/Geist-Italic[wght].ttf",
+  "git_blob": "63c3c6c2154421e6eb445e328fb17734593fad7a"
+ },
+ "geistmono": {
+  "path": "ofl/geistmono/GeistMono-Italic[wght].ttf",
+  "git_blob": "9a0d8997e9686aafcbef468b7b985b310d5a4202"
+ },
+ "gelasio": {
+  "path": "ofl/gelasio/Gelasio-Italic[wght].ttf",
+  "git_blob": "21e3c87ca4dbf1e298a0b4ce5e31e1fbeb0e7ea4"
+ },
+ "genos": {
+  "path": "ofl/genos/Genos-Italic[wght].ttf",
+  "git_blob": "f723f1c5e5ddfe3277a58f267a8a1bc9fc5f0287"
+ },
+ "gentiumbookplus": {
+  "path": "ofl/gentiumbookplus/GentiumBookPlus-Italic.ttf",
+  "git_blob": "1260d5adaa1e7db7aced36066772239a53349006"
+ },
+ "gentiumplus": {
+  "path": "ofl/gentiumplus/GentiumPlus-Italic.ttf",
+  "git_blob": "47461fc0516b658d7ed8697049e6e4fa61decbd7"
+ },
+ "geom": {
+  "path": "ofl/geom/Geom-Italic[wght].ttf",
+  "git_blob": "9126ae5dab89de94afb981d73945bdfbb77c1ce5"
+ },
+ "georama": {
+  "path": "ofl/georama/Georama-Italic[wdth,wght].ttf",
+  "git_blob": "f246a1d23a09ead965d17c44529d77d105b6663e"
+ },
+ "glory": {
+  "path": "ofl/glory/Glory-Italic[wght].ttf",
+  "git_blob": "d38a897ea3565a250a8784e9ef53086ade5a63d2"
+ },
+ "googlesans": {
+  "path": "ofl/googlesans/GoogleSans-Italic[GRAD,opsz,wght].ttf",
+  "git_blob": "251bc21aa4c958e63fa192e685396fb810625090"
+ },
+ "googlesanscode": {
+  "path": "ofl/googlesanscode/GoogleSansCode-Italic[wght].ttf",
+  "git_blob": "f05ee5febff8ef300edfba3824d0fd35f6d99830"
+ },
+ "googlesansgurage": {
+  "path": "ofl/googlesansgurage/GoogleSansGurage-Italic[opsz,wght].ttf",
+  "git_blob": "404e1408dd7aec7fe2e3da12628466a9635d41c8"
+ },
+ "googlesanskhmerloopless": {
+  "path": "ofl/googlesanskhmerloopless/GoogleSansKhmerLoopless-Italic[opsz,wght].ttf",
+  "git_blob": "c55d041c1fee2a69fb02d6b4278e32e23d199f8e"
+ },
+ "googlesanslaoloopless": {
+  "path": "ofl/googlesanslaoloopless/GoogleSansLaoLoopless-Italic[opsz,wght].ttf",
+  "git_blob": "60e63693bfaba1f51e5e2c7b1964d88d6a36f8f8"
+ },
+ "googlesansthailoopless": {
+  "path": "ofl/googlesansthailoopless/GoogleSansThaiLoopless-Italic[opsz,wght].ttf",
+  "git_blob": "9ddaac4d1cf3b632e6058ac089c3cf79857c8364"
+ },
+ "grandstander": {
+  "path": "ofl/grandstander/Grandstander-Italic[wght].ttf",
+  "git_blob": "a114e01e01d61d61273d980adcf871b2182711b4"
+ },
+ "grenze": {
+  "path": "ofl/grenze/Grenze-Italic[wght].ttf",
+  "git_blob": "4912fbe66bd1a671680100829078437295082e22"
+ },
+ "gudea": {
+  "path": "ofl/gudea/Gudea-Italic.ttf",
+  "git_blob": "0ffd5be5d0b73916fb8da3fbacc86a1bdbb982d5"
+ },
+ "hankengrotesk": {
+  "path": "ofl/hankengrotesk/HankenGrotesk-Italic[wght].ttf",
+  "git_blob": "fc68f0022d3d8f9e2845e0c7af44bbdc7a2ef876"
+ },
+ "hostgrotesk": {
+  "path": "ofl/hostgrotesk/HostGrotesk-Italic[wght].ttf",
+  "git_blob": "40b3b90c68c3a18ffeddad8577a00b53914cd93a"
+ },
+ "hubotsans": {
+  "path": "ofl/hubotsans/HubotSans-Italic[wdth,wght].ttf",
+  "git_blob": "def83f7a9e4201a07390f90e6217dea5a2e55446"
+ },
+ "ibarrarealnova": {
+  "path": "ofl/ibarrarealnova/IbarraRealNova-Italic[wght].ttf",
+  "git_blob": "8d4f51eb00738e8a9da89341743b5296bb832a98"
+ },
+ "ibmplexmono": {
+  "path": "ofl/ibmplexmono/IBMPlexMono-Italic.ttf",
+  "git_blob": "d7f69134614ebdcaa10ebd36b0be1a44a035e157"
+ },
+ "ibmplexsans": {
+  "path": "ofl/ibmplexsans/IBMPlexSans-Italic[wdth,wght].ttf",
+  "git_blob": "35722e5e79e3616407f479ece5c60c39c1efd68f"
+ },
+ "ibmplexsanscondensed": {
+  "path": "ofl/ibmplexsanscondensed/IBMPlexSansCondensed-Italic.ttf",
+  "git_blob": "58cde2c185264c8408a22990adbc13cec4d054c0"
+ },
+ "ibmplexserif": {
+  "path": "ofl/ibmplexserif/IBMPlexSerif-Italic.ttf",
+  "git_blob": "977ec6c4522dcd714bf51e49ec484e096e4f8d7c"
+ },
+ "imfelldoublepica": {
+  "path": "ofl/imfelldoublepica/IMFELLDoublePica-Italic.ttf",
+  "git_blob": "0f74f05df3138c0e5198f0a2b86459465bb455b4"
+ },
+ "inclusivesans": {
+  "path": "ofl/inclusivesans/InclusiveSans-Italic[wght].ttf",
+  "git_blob": "6b18dcbc212cd3510bb2f53b77e62d8b79480fbc"
+ },
+ "inriasans": {
+  "path": "ofl/inriasans/InriaSans-Italic.ttf",
+  "git_blob": "3efea3137249c928ddc2b778b108264b3d4647a2"
+ },
+ "inriaserif": {
+  "path": "ofl/inriaserif/InriaSerif-Italic.ttf",
+  "git_blob": "0b85cf70721658fe63dfd6f565dd2af38720db22"
+ },
+ "instrumentsans": {
+  "path": "ofl/instrumentsans/InstrumentSans-Italic[wdth,wght].ttf",
+  "git_blob": "72c12d6254b5151b3a31ba769d0a66433b85a87d"
+ },
+ "instrumentserif": {
+  "path": "ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+  "git_blob": "192c3eda9864241ad280e9bcc84e258c80a4a588"
+ },
+ "intelonemono": {
+  "path": "ofl/intelonemono/IntelOneMono-Italic[wght].ttf",
+  "git_blob": "5304424e3aa2f6819c64f32650b558cb597aab51"
+ },
+ "inter": {
+  "path": "ofl/inter/Inter-Italic[opsz,wght].ttf",
+  "git_blob": "c177578428248f08eedcc60e292acc6f414c2167"
+ },
+ "intertight": {
+  "path": "ofl/intertight/InterTight-Italic[wght].ttf",
+  "git_blob": "2373bae2cff6c0160e4f3a0f9e0bcf65633e567c"
+ },
+ "iosevkacharon": {
+  "path": "ofl/iosevkacharon/IosevkaCharon-Italic.ttf",
+  "git_blob": "2b7119de5ba63e3a5b8fcdfed34e7e0f89083986"
+ },
+ "iosevkacharonmono": {
+  "path": "ofl/iosevkacharonmono/IosevkaCharonMono-Italic.ttf",
+  "git_blob": "9becc45c0655285c7badc948ff3862361330393a"
+ },
+ "istokweb": {
+  "path": "ofl/istokweb/IstokWeb-Italic.ttf",
+  "git_blob": "e1c0a6724ce7cce40a6c423df0886c5b0b78bb4e"
+ },
+ "jetbrainsmono": {
+  "path": "ofl/jetbrainsmono/JetBrainsMono-Italic[wght].ttf",
+  "git_blob": "5210f7350c95eef62d53de85b5953f4d5ff022ec"
+ },
+ "josefinsans": {
+  "path": "ofl/josefinsans/JosefinSans-Italic[wght].ttf",
+  "git_blob": "2496e84a6e1ba39a678bf76dfb0329e43a4a7254"
+ },
+ "josefinslab": {
+  "path": "ofl/josefinslab/JosefinSlab-Italic[wght].ttf",
+  "git_blob": "70ba2368e6835b0c0dc39f3b6a0c8b849a2abbc1"
+ },
+ "jost": {
+  "path": "ofl/jost/Jost-Italic[wght].ttf",
+  "git_blob": "9f832325cd82b04d7ba49993fbdc68b84a05f50b"
+ },
+ "judson": {
+  "path": "ofl/judson/Judson-Italic.ttf",
+  "git_blob": "70f39021d2fc27c73ff4871fe6cbe95bd304c993"
+ },
+ "k2d": {
+  "path": "ofl/k2d/K2D-Italic.ttf",
+  "git_blob": "9b45858cae4855145788c484a30c9bb1bfc82425"
+ },
+ "kanit": {
+  "path": "ofl/kanit/Kanit-Italic.ttf",
+  "git_blob": "4871300fe702998f78428c8c081c7a02988f9bbb"
+ },
+ "kantumruypro": {
+  "path": "ofl/kantumruypro/KantumruyPro-Italic[wght].ttf",
+  "git_blob": "a707d1ca154157265d00f0514dec2c72634bf07b"
+ },
+ "karla": {
+  "path": "ofl/karla/Karla-Italic[wght].ttf",
+  "git_blob": "7d36b815746d38e62350bb2ce324d39ea1684595"
+ },
+ "kodchasan": {
+  "path": "ofl/kodchasan/Kodchasan-Italic.ttf",
+  "git_blob": "4d689bdb98334e71f4023bee0232da9b120f25f1"
+ },
+ "koho": {
+  "path": "ofl/koho/KoHo-Italic.ttf",
+  "git_blob": "3199f195048857c2da4180b781bff79a0dad7406"
+ },
+ "krub": {
+  "path": "ofl/krub/Krub-Italic.ttf",
+  "git_blob": "90a0c1c20ab2e4936bec02dcb8d7774a5d0b1ab6"
+ },
+ "kufam": {
+  "path": "ofl/kufam/Kufam-Italic[wght].ttf",
+  "git_blob": "9c59816ba200cad8e0c5dc0e4079ed11c6cee577"
+ },
+ "kulimpark": {
+  "path": "ofl/kulimpark/KulimPark-Italic.ttf",
+  "git_blob": "98d1229d64ed10878dcb09f528e107ef7d5e1b3e"
+ },
+ "labrada": {
+  "path": "ofl/labrada/Labrada-Italic[wght].ttf",
+  "git_blob": "cd13111b5231151245e34a328bc1ee5bf2675e30"
+ },
+ "lato": {
+  "path": "ofl/lato/Lato-Italic.ttf",
+  "git_blob": "70a870f40ad0be24f2409f3875c8126b55aa41aa"
+ },
+ "lekton": {
+  "path": "ofl/lekton/Lekton-Italic.ttf",
+  "git_blob": "a23c4ce419d80ec52f27cdf146efe11510aee565"
+ },
+ "libertinussans": {
+  "path": "ofl/libertinussans/LibertinusSans-Italic.ttf",
+  "git_blob": "b6d44b5c5d3025e058732fd66831d0a5bbd5c023"
+ },
+ "libertinusserif": {
+  "path": "ofl/libertinusserif/LibertinusSerif-Italic.ttf",
+  "git_blob": "297dc416a758998fe30a5bf2a34e0586e2fe5d37"
+ },
+ "librebaskerville": {
+  "path": "ofl/librebaskerville/LibreBaskerville-Italic[wght].ttf",
+  "git_blob": "22a7e0fa0ed2724dd8b592f3f8c0de85f3d3fda1"
+ },
+ "librebodoni": {
+  "path": "ofl/librebodoni/LibreBodoni-Italic[wght].ttf",
+  "git_blob": "a45c34592160435c6715f2480d1a0e78ab667f38"
+ },
+ "librecasloncondensed": {
+  "path": "ofl/librecasloncondensed/LibreCaslonCondensed-Italic[wght].ttf",
+  "git_blob": "0074ee3bbbaa78c22bb54ed401b68c2902e8220e"
+ },
+ "librecaslontext": {
+  "path": "ofl/librecaslontext/LibreCaslonText-Italic[wght].ttf",
+  "git_blob": "23d0b072dea233ce7218acc17ae4f588828ff2ff"
+ },
+ "librefranklin": {
+  "path": "ofl/librefranklin/LibreFranklin-Italic[wght].ttf",
+  "git_blob": "7e8406a3784937a20ff124c85508e480f4dd54c2"
+ },
+ "lilex": {
+  "path": "ofl/lilex/Lilex-Italic[wght].ttf",
+  "git_blob": "1aca6062dbfb45e7d82cb37e8d3876eaf391e449"
+ },
+ "lindenhill": {
+  "path": "ofl/lindenhill/LindenHill-Italic.ttf",
+  "git_blob": "8c76a0fa143dab129c1ea0e746464944195045d8"
+ },
+ "lisubosa": {
+  "path": "ofl/lisubosa/LisuBosa-Italic.ttf",
+  "git_blob": "4d8af78340cd49a5e6e94d01f5b6c6ab3bd81f0e"
+ },
+ "literata": {
+  "path": "ofl/literata/Literata-Italic[opsz,wght].ttf",
+  "git_blob": "8690209cd1bb4d9be1c1a0e976ee2f740c94093b"
+ },
+ "livvic": {
+  "path": "ofl/livvic/Livvic-Italic.ttf",
+  "git_blob": "ca6207b6733b3cf581f2bce256af9b0b52e73fd9"
+ },
+ "lobstertwo": {
+  "path": "ofl/lobstertwo/LobsterTwo-Italic.ttf",
+  "git_blob": "26fbca8cbb4520c39de713d0ee2f977eb7bc2e4d"
+ },
+ "lora": {
+  "path": "ofl/lora/Lora-Italic[wght].ttf",
+  "git_blob": "e973ccf7e5c69a831090c729a0dc2c592f42f4cc"
+ },
+ "mali": {
+  "path": "ofl/mali/Mali-Italic.ttf",
+  "git_blob": "a459a7bac373d78684c715f318451529e317855d"
+ },
+ "manuale": {
+  "path": "ofl/manuale/Manuale-Italic[wght].ttf",
+  "git_blob": "5c9a86817d1c1ee84a46af321dbd538f0828d846"
+ },
+ "marvel": {
+  "path": "ofl/marvel/Marvel-Italic.ttf",
+  "git_blob": "b42cd3e058b34d9fca33afdd70054b328f047f15"
+ },
+ "mate": {
+  "path": "ofl/mate/Mate-Italic.ttf",
+  "git_blob": "3e5fec70c3002cc010f51c16920323ad5a1f756c"
+ },
+ "merriweather": {
+  "path": "ofl/merriweather/Merriweather-Italic[opsz,wdth,wght].ttf",
+  "git_blob": "f16120757a8a92cfa12a5fc9a7dcbaa2f8297ab6"
+ },
+ "merriweathersans": {
+  "path": "ofl/merriweathersans/MerriweatherSans-Italic[wght].ttf",
+  "git_blob": "8650dcda91cf91e055e6ca537b16682503f7425c"
+ },
+ "mirandasans": {
+  "path": "ofl/mirandasans/MirandaSans-Italic[wght].ttf",
+  "git_blob": "4bfa809446daef77c7834dd1cac4970ac9122257"
+ },
+ "mohave": {
+  "path": "ofl/mohave/Mohave-Italic[wght].ttf",
+  "git_blob": "ec3cdaed7e810c3f70de7ca27e28cc5a6715b52f"
+ },
+ "monasans": {
+  "path": "ofl/monasans/MonaSans-Italic[wdth,wght].ttf",
+  "git_blob": "1eb48973bb204fd830b6c549985dbaf0e4a68562"
+ },
+ "montserrat": {
+  "path": "ofl/montserrat/Montserrat-Italic[wght].ttf",
+  "git_blob": "c8b8441744f2092ea8cbeb7b6f881e53bfe9c623"
+ },
+ "montserratalternates": {
+  "path": "ofl/montserratalternates/MontserratAlternates-Italic.ttf",
+  "git_blob": "954c8b43824df56fd015ca32296c62240236c9c6"
+ },
+ "montserratunderline": {
+  "path": "ofl/montserratunderline/MontserratUnderline-Italic[wght].ttf",
+  "git_blob": "4a2228c914311b8570f5651689229dbaac3583cd"
+ },
+ "mulish": {
+  "path": "ofl/mulish/Mulish-Italic[wght].ttf",
+  "git_blob": "6dbac2b8ff9846c08cf62d8b9c024fdb98148a25"
+ },
+ "museomoderno": {
+  "path": "ofl/museomoderno/MuseoModerno-Italic[wght].ttf",
+  "git_blob": "ac7f6545b29f81f1dbab5c05d2c8a80cf52ece11"
+ },
+ "neuton": {
+  "path": "ofl/neuton/Neuton-Italic.ttf",
+  "git_blob": "607a6755600cee37c15818881edb33895b42caf6"
+ },
+ "nevermind": {
+  "path": "ofl/nevermind/Nevermind-Italic[wght].ttf",
+  "git_blob": "95301d4ab591946a2a5d9403750683b6212b3a88"
+ },
+ "newsreader": {
+  "path": "ofl/newsreader/Newsreader-Italic[opsz,wght].ttf",
+  "git_blob": "d25879656a601d44c49836f9e773d100190c62e1"
+ },
+ "niramit": {
+  "path": "ofl/niramit/Niramit-Italic.ttf",
+  "git_blob": "ee7c69003d0e7700537a148f09b78fa54a447e5a"
+ },
+ "nobile": {
+  "path": "ofl/nobile/Nobile-Italic.ttf",
+  "git_blob": "bb0bfffaa05e8339e0000eae2323c342113b4318"
+ },
+ "noticiatext": {
+  "path": "ofl/noticiatext/NoticiaText-Italic.ttf",
+  "git_blob": "69598e396e75cfcafe09945273b132eb7be68c1c"
+ },
+ "notosans": {
+  "path": "ofl/notosans/NotoSans-Italic[wdth,wght].ttf",
+  "git_blob": "429692da4c3f2751f50bdfab7d0fdb3639717524"
+ },
+ "notosansdisplay": {
+  "path": "ofl/notosansdisplay/NotoSansDisplay-Italic[wdth,wght].ttf",
+  "git_blob": "5ca7fedcbce67de2e8a7a3818f058661a6b427d7"
+ },
+ "notoserif": {
+  "path": "ofl/notoserif/NotoSerif-Italic[wdth,wght].ttf",
+  "git_blob": "0e60f3e9248b524e6c9a28d38fbfc147463b1f5a"
+ },
+ "notoserifdisplay": {
+  "path": "ofl/notoserifdisplay/NotoSerifDisplay-Italic[wdth,wght].ttf",
+  "git_blob": "39f77c9274d2fbfc9ce9b3ea9aec537502c7e184"
+ },
+ "notoseriftamil": {
+  "path": "ofl/notoseriftamil/NotoSerifTamil-Italic[wdth,wght].ttf",
+  "git_blob": "4f385128b597b3990f18cb37eeda351e345f5de5"
+ },
+ "nunito": {
+  "path": "ofl/nunito/Nunito-Italic[wght].ttf",
+  "git_blob": "e63b7a6b390495bfe2ec827b723b51679022b61e"
+ },
+ "nunitosans": {
+  "path": "ofl/nunitosans/NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+  "git_blob": "5b325adf55fe1e0e99b10a4ef74a205b322e3cd5"
+ },
+ "oflsortsmillgoudytt": {
+  "path": "ofl/oflsortsmillgoudytt/OFLGoudyStMTT-Italic.ttf",
+  "git_blob": "b72caf594cafb3fb41a40a8fef1baa0b214a3997"
+ },
+ "oldstandardtt": {
+  "path": "ofl/oldstandardtt/OldStandard-Italic.ttf",
+  "git_blob": "c6bd25f9dd03e5a6ecce32b66f5ad0d62f06c729"
+ },
+ "opensans": {
+  "path": "ofl/opensans/OpenSans-Italic[wdth,wght].ttf",
+  "git_blob": "6c2997999ce43d4ab5b377b712f2b10aca5e4bc1"
+ },
+ "opensanshebrew": {
+  "path": "apache/opensanshebrew/OpenSansHebrew-Italic.ttf",
+  "git_blob": "a0bd495b0a0d1a58f34e5f17f656aa5960e75332"
+ },
+ "opensanshebrewcondensed": {
+  "path": "apache/opensanshebrewcondensed/OpenSansHebrewCondensed-Italic.ttf",
+  "git_blob": "1d339db7ed69377be7ad333e785b07b5d62f3ca9"
+ },
+ "oregano": {
+  "path": "ofl/oregano/Oregano-Italic.ttf",
+  "git_blob": "8c4ef2269cb1fe5f653266250fdeab7d46571888"
+ },
+ "overlock": {
+  "path": "ofl/overlock/Overlock-Italic.ttf",
+  "git_blob": "9a5db6806b74e42c830d20a4ead0104f9a52ccf1"
+ },
+ "overpass": {
+  "path": "ofl/overpass/Overpass-Italic[wght].ttf",
+  "git_blob": "5d2dda1612e9f1ac36b16b84156992a3b7da6a8d"
+ },
+ "pathwayextreme": {
+  "path": "ofl/pathwayextreme/PathwayExtreme-Italic[opsz,wdth,wght].ttf",
+  "git_blob": "433d965cdf57d80f9147a6b53328643dc49dffec"
+ },
+ "petrona": {
+  "path": "ofl/petrona/Petrona-Italic[wght].ttf",
+  "git_blob": "9bc233441185f43f93c6146a4e082f7440de2ab9"
+ },
+ "philosopher": {
+  "path": "ofl/philosopher/Philosopher-Italic.ttf",
+  "git_blob": "a4c831dcfa7d3386f60d723d53826b74f460c04c"
+ },
+ "piazzolla": {
+  "path": "ofl/piazzolla/Piazzolla-Italic[opsz,wght].ttf",
+  "git_blob": "0e7ec6fefaffb22d4b4c3c2756630b4d3de7f762"
+ },
+ "platypi": {
+  "path": "ofl/platypi/Platypi-Italic[wght].ttf",
+  "git_blob": "8901b6205070ae725f2ad441de87da50d721de42"
+ },
+ "playfair": {
+  "path": "ofl/playfair/Playfair-Italic[opsz,wdth,wght].ttf",
+  "git_blob": "87e12f2ddcee96bf51138a1d4bb05640295d6f35"
+ },
+ "playfairdisplay": {
+  "path": "ofl/playfairdisplay/PlayfairDisplay-Italic[wght].ttf",
+  "git_blob": "94fae1f2853dd325b1a3602370780d154ffc8c89"
+ },
+ "playfairdisplaysc": {
+  "path": "ofl/playfairdisplaysc/PlayfairDisplaySC-Italic.ttf",
+  "git_blob": "66f6d303cb5c944b2b105435fb856624df9bcdf5"
+ },
+ "playwriteat": {
+  "path": "ofl/playwriteat/PlaywriteAT-Italic[wght].ttf",
+  "git_blob": "5556648cce59835a869086cc55b3817166c97876"
+ },
+ "playwriteatguides": {
+  "path": "ofl/playwriteatguides/PlaywriteATGuides-Italic.ttf",
+  "git_blob": "369bc1bfefcd59ba028cb222e5790a39a03822cd"
+ },
+ "playwritegbj": {
+  "path": "ofl/playwritegbj/PlaywriteGBJ-Italic[wght].ttf",
+  "git_blob": "7363f2c9c57eaf44487ef72da50e1a9111634640"
+ },
+ "playwritegbjguides": {
+  "path": "ofl/playwritegbjguides/PlaywriteGBJGuides-Italic.ttf",
+  "git_blob": "ba04c2d6b54f5d198fbb6bf9911ba853494386ac"
+ },
+ "playwritegbs": {
+  "path": "ofl/playwritegbs/PlaywriteGBS-Italic[wght].ttf",
+  "git_blob": "0ef97af186a25e90f4a8ca9e7b99d4ab2d938160"
+ },
+ "playwritegbsguides": {
+  "path": "ofl/playwritegbsguides/PlaywriteGBSGuides-Italic.ttf",
+  "git_blob": "f8482cb4b2a06f3eddf8fbffdef0faf8961025ea"
+ },
+ "pliant": {
+  "path": "ofl/pliant/Pliant-Italic[wdth,wght].ttf",
+  "git_blob": "6974f3e6aa23516b855011d9d11b95f16208a5c5"
+ },
+ "plusjakartasans": {
+  "path": "ofl/plusjakartasans/PlusJakartaSans-Italic[wght].ttf",
+  "git_blob": "82b042caaaf271beb9e3cbd95ba4741a3d5b8926"
+ },
+ "poltawskinowy": {
+  "path": "ofl/poltawskinowy/PoltawskiNowy-Italic[wght].ttf",
+  "git_blob": "a1a85f8a51619a6ef76483388fbecb9f4154006d"
+ },
+ "poly": {
+  "path": "ofl/poly/Poly-Italic.ttf",
+  "git_blob": "176b7a33a45825e243aa34d4d3c51d97c5abbe59"
+ },
+ "poppins": {
+  "path": "ofl/poppins/Poppins-Italic.ttf",
+  "git_blob": "8631652654966ed9fe10bd5b6cda0d8337866117"
+ },
+ "prompt": {
+  "path": "ofl/prompt/Prompt-Italic.ttf",
+  "git_blob": "05457347a1c0c05e8fd7e154dfccea138f405647"
+ },
+ "prozalibre": {
+  "path": "ofl/prozalibre/ProzaLibre-Italic.ttf",
+  "git_blob": "694d4f65845974816d99ddc2f5f3088cc6eb6ef1"
+ },
+ "ptsans": {
+  "path": "ofl/ptsans/PT_Sans-Web-Italic.ttf",
+  "git_blob": "180a5d68d3f9979aa58d59ff7c775d7aac095573"
+ },
+ "ptserif": {
+  "path": "ofl/ptserif/PT_Serif-Web-Italic.ttf",
+  "git_blob": "b690e26058970205f7cb1bcb4434827281a1707c"
+ },
+ "ptserifcaption": {
+  "path": "ofl/ptserifcaption/PT_Serif-Caption-Web-Italic.ttf",
+  "git_blob": "9a1a192f895ce0cc5acd41c74f85eff18434e65c"
+ },
+ "publicsans": {
+  "path": "ofl/publicsans/PublicSans-Italic[wght].ttf",
+  "git_blob": "b5e5f4c2025e6e86e484582f7199f6b09a5116ea"
+ },
+ "puritan": {
+  "path": "ofl/puritan/Puritan-Italic.ttf",
+  "git_blob": "ae43b505ddea570beaa26e6ab895188964ef6408"
+ },
+ "quantico": {
+  "path": "ofl/quantico/Quantico-Italic.ttf",
+  "git_blob": "ae6761f90f1c20f02312c6a00d16464fffa8a2a2"
+ },
+ "quattrocentosans": {
+  "path": "ofl/quattrocentosans/QuattrocentoSans-Italic.ttf",
+  "git_blob": "f76e7ce63db9bbf1748d795341ed29b1715d9978"
+ },
+ "radiocanada": {
+  "path": "ofl/radiocanada/RadioCanada-Italic[wdth,wght].ttf",
+  "git_blob": "b0e9b9995673661f03beaa2bd53ff558cf61112b"
+ },
+ "radiocanadabig": {
+  "path": "ofl/radiocanadabig/RadioCanadaBig-Italic[wght].ttf",
+  "git_blob": "c1ee02ce9c49b7ca8639f2eda66a0d8cfd06d32b"
+ },
+ "radley": {
+  "path": "ofl/radley/Radley-Italic.ttf",
+  "git_blob": "361374ec3f278e263b473bc1569bf3451f5544f1"
+ },
+ "raleway": {
+  "path": "ofl/raleway/Raleway-Italic[wght].ttf",
+  "git_blob": "62d9e8480909eb2df71e230a67a4013490d0d5f3"
+ },
+ "rambla": {
+  "path": "ofl/rambla/Rambla-Italic.ttf",
+  "git_blob": "d1973d6a5c8210f343b95936c3158a20f804da82"
+ },
+ "rasa": {
+  "path": "ofl/rasa/Rasa-Italic[wght].ttf",
+  "git_blob": "8915480dc2da3f76783b17046b0cc19beb350068"
+ },
+ "redaction": {
+  "path": "ofl/redaction/Redaction-Italic.ttf",
+  "git_blob": "3599e19919a3818f060bee4d89af209d473be34b"
+ },
+ "redaction10": {
+  "path": "ofl/redaction10/Redaction10-Italic.ttf",
+  "git_blob": "864aaa23f715b0ca8bd8fe84447525b1a990e291"
+ },
+ "redaction100": {
+  "path": "ofl/redaction100/Redaction100-Italic.ttf",
+  "git_blob": "70c857340ac28a1a396fe268743a2316bcaa06e1"
+ },
+ "redaction20": {
+  "path": "ofl/redaction20/Redaction20-Italic.ttf",
+  "git_blob": "8e701346d159522ecd38ab08560b1ad4a3398e53"
+ },
+ "redaction35": {
+  "path": "ofl/redaction35/Redaction35-Italic.ttf",
+  "git_blob": "e851d0c46ed43ca42eca0718f2c6df121308cbe9"
+ },
+ "redaction50": {
+  "path": "ofl/redaction50/Redaction50-Italic.ttf",
+  "git_blob": "9f56760a7f72c9772af8bbe460b86d1b07a989eb"
+ },
+ "redaction70": {
+  "path": "ofl/redaction70/Redaction70-Italic.ttf",
+  "git_blob": "b07efc3d834288c6ca4f9fff67f8d13f9b4e98b0"
+ },
+ "redditsans": {
+  "path": "ofl/redditsans/RedditSans-Italic[wght].ttf",
+  "git_blob": "3dcf7aae68a9a00e3756d30f8c888a774d125cf5"
+ },
+ "redhatdisplay": {
+  "path": "ofl/redhatdisplay/RedHatDisplay-Italic[wght].ttf",
+  "git_blob": "4e8430766a5a6b87c604c0621a037f43db803e62"
+ },
+ "redhatmono": {
+  "path": "ofl/redhatmono/RedHatMono-Italic[wght].ttf",
+  "git_blob": "12d416c1ad36e84bcd9afaaf5496e6a9bd4c29b8"
+ },
+ "redhattext": {
+  "path": "ofl/redhattext/RedHatText-Italic[wght].ttf",
+  "git_blob": "881b06064abcbdb94e7d8af8313cc20d48ff6ca1"
+ },
+ "rem": {
+  "path": "ofl/rem/REM-Italic[wght].ttf",
+  "git_blob": "470a01d5762df77e3734f618fc35c935a76b41a4"
+ },
+ "rethinksans": {
+  "path": "ofl/rethinksans/RethinkSans-Italic[wght].ttf",
+  "git_blob": "c5d40d6d9b487668ec15e009be13f7b6a06b6f0b"
+ },
+ "roboto": {
+  "path": "ofl/roboto/Roboto-Italic[wdth,wght].ttf",
+  "git_blob": "a122c13964daac37f1186a22603a5180d2dba5d6"
+ },
+ "robotocondensed": {
+  "path": "ofl/robotocondensed/RobotoCondensed-Italic[wght].ttf",
+  "git_blob": "5fc354723ea141a7af72f7f7ddb2a53c3ad462ad"
+ },
+ "robotomono": {
+  "path": "ofl/robotomono/RobotoMono-Italic[wght].ttf",
+  "git_blob": "414a5121f4ca743f0c64e82e22d91e426aa7d432"
+ },
+ "robotoserif": {
+  "path": "ofl/robotoserif/RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf",
+  "git_blob": "dcc60b04e1a348f921aee84d4d41f74bac1a092a"
+ },
+ "rokkitt": {
+  "path": "ofl/rokkitt/Rokkitt-Italic[wght].ttf",
+  "git_blob": "c29a7e254993de248a5e02c17a810a0e672217b8"
+ },
+ "ropasans": {
+  "path": "ofl/ropasans/RopaSans-Italic.ttf",
+  "git_blob": "b79252d7bc68461232f4a7f6d145d393404a777d"
+ },
+ "rosario": {
+  "path": "ofl/rosario/Rosario-Italic[wght].ttf",
+  "git_blob": "b34fbd7034aafae6259c4602436a88916653dd11"
+ },
+ "rosarivo": {
+  "path": "ofl/rosarivo/Rosarivo-Italic.ttf",
+  "git_blob": "2f5b225a13c01ce95f6d22f15e48a4cd3c3b37f0"
+ },
+ "rubik": {
+  "path": "ofl/rubik/Rubik-Italic[wght].ttf",
+  "git_blob": "2d9fcc4cf00e21f231277467b50eb80a2779a356"
+ },
+ "saira": {
+  "path": "ofl/saira/Saira-Italic[wdth,wght].ttf",
+  "git_blob": "91a7f41356b3e936d3a0b7a9df53ce7a1fef0e3a"
+ },
+ "sairastencil": {
+  "path": "ofl/sairastencil/SairaStencil-Italic[wdth,wght].ttf",
+  "git_blob": "7984c3dc0f4de514428b434206ad8b24d010306c"
+ },
+ "sanchez": {
+  "path": "ofl/sanchez/Sanchez-Italic.ttf",
+  "git_blob": "37f2ab9c896a177cee68579650e35274c5a5b8ee"
+ },
+ "sansation": {
+  "path": "ofl/sansation/Sansation-Italic.ttf",
+  "git_blob": "d1c09e423ca980f6ddd56707d14a214bb2f70190"
+ },
+ "sansita": {
+  "path": "ofl/sansita/Sansita-Italic.ttf",
+  "git_blob": "9ae7755cd6b3fa0b8d42da5d784c4455a3eb87d0"
+ },
+ "sarabun": {
+  "path": "ofl/sarabun/Sarabun-Italic.ttf",
+  "git_blob": "c2147e28cd0322df7cbdf169a0442fbee422e546"
+ },
+ "savate": {
+  "path": "ofl/savate/Savate-Italic[wght].ttf",
+  "git_blob": "90eab8b1fb0eb62f1b16cd5bd7d03eb7410636a5"
+ },
+ "scada": {
+  "path": "ofl/scada/Scada-Italic.ttf",
+  "git_blob": "247624fb32e841887bf9f4a695dbd62ba34ac439"
+ },
+ "schibstedgrotesk": {
+  "path": "ofl/schibstedgrotesk/SchibstedGrotesk-Italic[wght].ttf",
+  "git_blob": "767429f91dec44375ea7ee94d2fb6e966f106a30"
+ },
+ "scoutiesans": {
+  "path": "ofl/scoutiesans/ScoutieSans-Italic[wght].ttf",
+  "git_blob": "9e2e8338d23038b27d93a11377b5fa1a22c1b075"
+ },
+ "sedan": {
+  "path": "ofl/sedan/Sedan-Italic.ttf",
+  "git_blob": "68b9ff26295e39f576dd2617141790c04795cbed"
+ },
+ "shantellsans": {
+  "path": "ofl/shantellsans/ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+  "git_blob": "e08031509607f9360e1bb5ba28b132a128ecda3f"
+ },
+ "share": {
+  "path": "ofl/share/Share-Italic.ttf",
+  "git_blob": "9364d80534977418d39fb7dca5d6030261e92ca3"
+ },
+ "simonetta": {
+  "path": "ofl/simonetta/Simonetta-Italic.ttf",
+  "git_blob": "ead3f8b0177a97b43de2f2f2f507889e73186219"
+ },
+ "sistype": {
+  "path": "ofl/sistype/Sistype-Italic.ttf",
+  "git_blob": "8ce23e8a186cfe29e0ee6d7d7569359aeca8243f"
+ },
+ "sitara": {
+  "path": "ofl/sitara/Sitara-Italic.ttf",
+  "git_blob": "b7a1a320604b18f26414110a8ba8921b63abb35c"
+ },
+ "snpro": {
+  "path": "ofl/snpro/SNPro-Italic[wght].ttf",
+  "git_blob": "6ceea97695ccc6d913ee1a1ca02d8644e4462ab1"
+ },
+ "sofiasans": {
+  "path": "ofl/sofiasans/SofiaSans-Italic[wght].ttf",
+  "git_blob": "443b9f30a93aeecb07a75b7171e699843d9d69c2"
+ },
+ "sofiasanscondensed": {
+  "path": "ofl/sofiasanscondensed/SofiaSansCondensed-Italic[wght].ttf",
+  "git_blob": "ac40e32cd6dc53d8aa6cdcd5647aa89450976e02"
+ },
+ "sofiasansextracondensed": {
+  "path": "ofl/sofiasansextracondensed/SofiaSansExtraCondensed-Italic[wght].ttf",
+  "git_blob": "3445a2714b5d61562f712cc5acb6d236bb57a031"
+ },
+ "sofiasanssemicondensed": {
+  "path": "ofl/sofiasanssemicondensed/SofiaSansSemiCondensed-Italic[wght].ttf",
+  "git_blob": "54c10b8cc857309da51ba40bd0f55d9473afc188"
+ },
+ "sometypemono": {
+  "path": "ofl/sometypemono/SometypeMono-Italic[wght].ttf",
+  "git_blob": "e01ad748a1ab170bd97c9d835d6b73e03fea56d6"
+ },
+ "sortsmillgoudy": {
+  "path": "ofl/sortsmillgoudy/SortsMillGoudy-Italic.ttf",
+  "git_blob": "86c80c743201f476289c35ea5cf548e1b2eeaa9a"
+ },
+ "sourcecodepro": {
+  "path": "ofl/sourcecodepro/SourceCodePro-Italic[wght].ttf",
+  "git_blob": "f4321e7352540d2aa33023e19d9a65c447c5590a"
+ },
+ "sourcesans3": {
+  "path": "ofl/sourcesans3/SourceSans3-Italic[wght].ttf",
+  "git_blob": "ee54b36fd07749f63466845ae14d533be06f3c22"
+ },
+ "sourceserif4": {
+  "path": "ofl/sourceserif4/SourceSerif4-Italic[opsz,wght].ttf",
+  "git_blob": "ccb969aa6847e1169ff9c8c8bdc28daff6966861"
+ },
+ "sourgummy": {
+  "path": "ofl/sourgummy/SourGummy-Italic[wdth,wght].ttf",
+  "git_blob": "f4d53339b258b4e556c38ba2f4f3bda30cbd4e96"
+ },
+ "spacemono": {
+  "path": "ofl/spacemono/SpaceMono-Italic.ttf",
+  "git_blob": "9bca1029bf05a1912b7b7732567b54a186e1cdaa"
+ },
+ "spectral": {
+  "path": "ofl/spectral/Spectral-Italic.ttf",
+  "git_blob": "99d6c2def129dea2daa47652c2168c271c7a59a7"
+ },
+ "spectralsc": {
+  "path": "ofl/spectralsc/SpectralSC-Italic.ttf",
+  "git_blob": "35bad13ac9f59772a2d554b062ae88ca2add5356"
+ },
+ "splinesansmono": {
+  "path": "ofl/splinesansmono/SplineSansMono-Italic[wght].ttf",
+  "git_blob": "8ea9851d4e563d5f5ca7e51b68f6e04b60021f4f"
+ },
+ "stixtwotext": {
+  "path": "ofl/stixtwotext/STIXTwoText-Italic[wght].ttf",
+  "git_blob": "f7b444d116d5f00e678abb9f0b2e480869a31718"
+ },
+ "suse": {
+  "path": "ofl/suse/SUSE-Italic[wght].ttf",
+  "git_blob": "db6caac9761ca2aae47d6ebb0ad1df616023a7b9"
+ },
+ "susemono": {
+  "path": "ofl/susemono/SUSEMono-Italic[wght].ttf",
+  "git_blob": "ca907b311241da0f3857600d1b96e22ad8b82c83"
+ },
+ "taviraj": {
+  "path": "ofl/taviraj/Taviraj-Italic.ttf",
+  "git_blob": "2c829abcfa709d0108341f95de636df4302a4464"
+ },
+ "teachers": {
+  "path": "ofl/teachers/Teachers-Italic[wght].ttf",
+  "git_blob": "f716690e553c3d098a3654101929dc4f0869f0a0"
+ },
+ "texturina": {
+  "path": "ofl/texturina/Texturina-Italic[opsz,wght].ttf",
+  "git_blob": "4724da842e01e7222f6bce63d142885e7fe224b4"
+ },
+ "thasadith": {
+  "path": "ofl/thasadith/Thasadith-Italic.ttf",
+  "git_blob": "5350eee6ed2c25e92725efa9a001686e5a0c9321"
+ },
+ "tinos": {
+  "path": "ofl/tinos/Tinos-Italic.ttf",
+  "git_blob": "5aed4f3757537bf334ca89dd6893063a3ef9ecc9"
+ },
+ "tiny5": {
+  "path": "ofl/tiny5/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+  "git_blob": "408c709a55f2808f6ffecdee1729b5d87de02ebf"
+ },
+ "tiny5duo": {
+  "path": "ofl/tiny5duo/Tiny5Duo-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+  "git_blob": "1ec1fe7dbb76065f48edd234d71f7601bccd415f"
+ },
+ "tirobangla": {
+  "path": "ofl/tirobangla/TiroBangla-Italic.ttf",
+  "git_blob": "c2466570970f965d48e8b182515a0df4ceeaa975"
+ },
+ "tirodevanagarihindi": {
+  "path": "ofl/tirodevanagarihindi/TiroDevanagariHindi-Italic.ttf",
+  "git_blob": "b0a5bd9916bf6d912ce75bee30c24d9db42e5c41"
+ },
+ "tirodevanagarimarathi": {
+  "path": "ofl/tirodevanagarimarathi/TiroDevanagariMarathi-Italic.ttf",
+  "git_blob": "2602a438e9994b7411eaab422a9fa1b8f54b6e79"
+ },
+ "tirodevanagarisanskrit": {
+  "path": "ofl/tirodevanagarisanskrit/TiroDevanagariSanskrit-Italic.ttf",
+  "git_blob": "5e1633345296861cdaadf28df328aff1a41f512a"
+ },
+ "tirogurmukhi": {
+  "path": "ofl/tirogurmukhi/TiroGurmukhi-Italic.ttf",
+  "git_blob": "7eff254440e3bed3a19c2fab605dd03823655548"
+ },
+ "tirokannada": {
+  "path": "ofl/tirokannada/TiroKannada-Italic.ttf",
+  "git_blob": "57290cf72077b07551264205eec54687e2303422"
+ },
+ "tirotamil": {
+  "path": "ofl/tirotamil/TiroTamil-Italic.ttf",
+  "git_blob": "005bb5302574452ee8da423d375ae78f91630282"
+ },
+ "tirotelugu": {
+  "path": "ofl/tirotelugu/TiroTelugu-Italic.ttf",
+  "git_blob": "3119bb809989ebbc53de6a9b46fa0761f768d399"
+ },
+ "titilliumweb": {
+  "path": "ofl/titilliumweb/TitilliumWeb-Italic.ttf",
+  "git_blob": "950a07aa03687e629355df45fcffa3f3ce203890"
+ },
+ "tomorrow": {
+  "path": "ofl/tomorrow/Tomorrow-Italic.ttf",
+  "git_blob": "662a5aa83fbc3f006e4b3edf51e3728b827aa6f8"
+ },
+ "tourney": {
+  "path": "ofl/tourney/Tourney-Italic[wdth,wght].ttf",
+  "git_blob": "5faa091a2ee463c88a5b5bf861302da7f7684776"
+ },
+ "trirong": {
+  "path": "ofl/trirong/Trirong-Italic.ttf",
+  "git_blob": "5934927bd190907307ea10e04a5229b109981e4f"
+ },
+ "trochut": {
+  "path": "ofl/trochut/Trochut-Italic.ttf",
+  "git_blob": "95360822cf22d76c5ee48428b007d8c21339fb53"
+ },
+ "tuffy": {
+  "path": "ofl/tuffy/Tuffy-Italic.ttf",
+  "git_blob": "abd69ce858a874318ed68684df68cdb7cb6e099e"
+ },
+ "ubuntu": {
+  "path": "ufl/ubuntu/Ubuntu-Italic.ttf",
+  "git_blob": "9621a39877ecdf66bc319c14a943ec4b8740a44c"
+ },
+ "ubuntumono": {
+  "path": "ufl/ubuntumono/UbuntuMono-Italic.ttf",
+  "git_blob": "18f81a29258d13e1d6f1ce98cdd167091ea9bd4a"
+ },
+ "ubuntusans": {
+  "path": "ufl/ubuntusans/UbuntuSans-Italic[wdth,wght].ttf",
+  "git_blob": "5391d7d9e1082c74478d16a894dd95d12b65d28b"
+ },
+ "ubuntusansmono": {
+  "path": "ufl/ubuntusansmono/UbuntuSansMono-Italic[wght].ttf",
+  "git_blob": "f4ff323c8b074a6be7d48a45c053f918773efb4e"
+ },
+ "unna": {
+  "path": "ofl/unna/Unna-Italic.ttf",
+  "git_blob": "04be5e2b0f1cf229ee8d4f712dacb768867c342a"
+ },
+ "urbanist": {
+  "path": "ofl/urbanist/Urbanist-Italic[wght].ttf",
+  "git_blob": "dc7d58f78850ec83111b135d706eace33e236c6a"
+ },
+ "valleysans": {
+  "path": "ofl/valleysans/ValleySans-Italic[wght].ttf",
+  "git_blob": "24029ddfaead63d6a6473c6c0033cff89a7a396f"
+ },
+ "vendsans": {
+  "path": "ofl/vendsans/VendSans-Italic[wght].ttf",
+  "git_blob": "ea0f9d1da08c721b54cadc8ab41ce1f3ad338bcc"
+ },
+ "victormono": {
+  "path": "ofl/victormono/VictorMono-Italic[wght].ttf",
+  "git_blob": "333b3053ef0bbedf7a5bb68500086f0f20dc44bf"
+ },
+ "volkhov": {
+  "path": "ofl/volkhov/Volkhov-Italic.ttf",
+  "git_blob": "ac62f0368187a15832f03cafd53d2ee5ce729456"
+ },
+ "vollkorn": {
+  "path": "ofl/vollkorn/Vollkorn-Italic[wght].ttf",
+  "git_blob": "fceb84eb9744f602894ca942b0217e6a55e62cdc"
+ },
+ "winkyrough": {
+  "path": "ofl/winkyrough/WinkyRough-Italic[wght].ttf",
+  "git_blob": "bc471f4b9556e3bddc6881d9acb4a65f00d2913a"
+ },
+ "winkysans": {
+  "path": "ofl/winkysans/WinkySans-Italic[wght].ttf",
+  "git_blob": "56d5b26ea682ce676338cdce57e3fb7c6d197b95"
+ },
+ "wittgenstein": {
+  "path": "ofl/wittgenstein/Wittgenstein-Italic[wght].ttf",
+  "git_blob": "9417c63fde3946aa129548a585bbfdfd5b6fe0c1"
+ },
+ "wixmadefortext": {
+  "path": "ofl/wixmadefortext/WixMadeforText-Italic[wght].ttf",
+  "git_blob": "349c713a6a378024670b39521f2042753122b00b"
+ },
+ "worksans": {
+  "path": "ofl/worksans/WorkSans-Italic[wght].ttf",
+  "git_blob": "b114392cc4f8ac63324aee656c2a869cd853abbe"
+ },
+ "xanhmono": {
+  "path": "ofl/xanhmono/XanhMono-Italic.ttf",
+  "git_blob": "08176fb0f02ea0e2318664057addde37ea69f226"
+ },
+ "xmind": {
+  "path": "ofl/xmind/Xmind-Italic[wght].ttf",
+  "git_blob": "fad787a44b2fb567e37efdd3478430e6d65898c3"
+ },
+ "yrsa": {
+  "path": "ofl/yrsa/Yrsa-Italic[wght].ttf",
+  "git_blob": "5c3ff669601a0e5176b276e0acde06368e4f8109"
+ },
+ "ysabeau": {
+  "path": "ofl/ysabeau/Ysabeau-Italic[wght].ttf",
+  "git_blob": "cbe1d53556d99f8e22de77bbbd480086b1b43ec5"
+ },
+ "ysabeauinfant": {
+  "path": "ofl/ysabeauinfant/YsabeauInfant-Italic[wght].ttf",
+  "git_blob": "8afcf1cb62ba9f127c777be83b20b4a1429fc9cb"
+ },
+ "ysabeauoffice": {
+  "path": "ofl/ysabeauoffice/YsabeauOffice-Italic[wght].ttf",
+  "git_blob": "6c0eb7156c54ccd44cd8647862c13f27a62f4cc9"
+ },
+ "zain": {
+  "path": "ofl/zain/Zain-Italic.ttf",
+  "git_blob": "41efbe0cf4d83de9a66860538420eb3ae0cc1efc"
+ },
+ "zalandosans": {
+  "path": "ofl/zalandosans/ZalandoSans-Italic[wdth,wght].ttf",
+  "git_blob": "1a50c8a6c5eaed5e0a3459e03c02fb2e136b2ae1"
+ },
+ "zalandosansexpanded": {
+  "path": "ofl/zalandosansexpanded/ZalandoSansExpanded-Italic[wght].ttf",
+  "git_blob": "5ccb8bbf5cb0e5bf73c84c4a3dc6a1d5dbd62b54"
+ },
+ "zalandosanssemiexpanded": {
+  "path": "ofl/zalandosanssemiexpanded/ZalandoSansSemiExpanded-Italic[wght].ttf",
+  "git_blob": "3a91ffc5aa943edf460a99a9384e40e719e13347"
+ },
+ "zenloop": {
+  "path": "ofl/zenloop/ZenLoop-Italic.ttf",
+  "git_blob": "fc50d75356d739eb9bdcebb367810af49755120c"
+ },
+ "zillaslab": {
+  "path": "ofl/zillaslab/ZillaSlab-Italic.ttf",
+  "git_blob": "c9eeac72c36dc259df155cd726422082461877a3"
+ }
+}

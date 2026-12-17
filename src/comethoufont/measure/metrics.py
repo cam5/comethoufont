@@ -192,3 +192,29 @@ def measure(tt: TTFont, location: dict | None = "regular") -> dict:
     out["corners"] = sum(cn) / len(cn) if cn else None
     out["slant"] = float(tt["post"].italicAngle) if "post" in tt else 0.0
     return {k: (round(v, 4) if isinstance(v, float) else v) for k, v in out.items()}
+
+
+# Median n-stem / cap-height at each weight, measured across 30 variable sans and serif families from the
+# corpus (factory calibration, 2026-12-17). Used to place a single-weight face on a synthesized wght
+# axis and to aim its light/heavy masters at typical stems for their weights.
+STEM_BY_WEIGHT = {100: 0.0378, 200: 0.0645, 300: 0.0907, 400: 0.1204, 500: 0.1439, 600: 0.1716,
+                  700: 0.1975, 800: 0.2308, 900: 0.2694}
+
+
+def stem_for_weight(w: float) -> float:
+    ks = sorted(STEM_BY_WEIGHT)
+    w = min(max(w, ks[0]), 1000)
+    if w >= 900:
+        return STEM_BY_WEIGHT[900] + (w - 900) * (STEM_BY_WEIGHT[900] - STEM_BY_WEIGHT[800]) / 100
+    lo = max(k for k in ks if k <= w)
+    hi = min(k for k in ks if k >= w)
+    return STEM_BY_WEIGHT[lo] if lo == hi else STEM_BY_WEIGHT[lo] + (w - lo) * (STEM_BY_WEIGHT[hi] - STEM_BY_WEIGHT[lo]) / (hi - lo)
+
+
+def weight_for_stem(stem_ratio: float) -> float:
+    """Inverse of stem_for_weight, clamped to 100..1000."""
+    lo, hi = 100.0, 1000.0
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if stem_for_weight(mid) < stem_ratio else (lo, mid)
+    return round((lo + hi) / 2)

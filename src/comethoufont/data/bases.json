@@ -29,6 +29,10 @@
         "source": {
           "format": "designspace",
           "path": "sources/Roman/Fraunces.designspace"
+        },
+        "italic_source": {
+          "format": "designspace",
+          "path": "sources/Italic/FrauncesItalic.designspace"
         }
       },
       "tier1": true,

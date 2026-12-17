@@ -80,7 +80,7 @@ def test_recipe_rules_for_outline_ops():
 
 
 def test_shape_drift_catches_one_distorted_glyph():
-    r = rcp.new("fraunces", "Amberlow", [{"op": "axes.limit", "args": {"limits": {"opsz": 72, "SOFT": 100, "WONK": 1, "wght": 500}}}])
+    r = rcp.new("fraunces", "Amberlow", [{"op": "axes.limit", "args": {"limits": {"opsz": 72, "SOFT": 100, "WONK": 1, "wght": 500}}}], single_weight=True)
     c, ref = B.build(r), B.build(checks.ref_recipe(r))
     tt = fontio.roundtrip(c.font)
     name = tt.getBestCmap()[ord("E")]

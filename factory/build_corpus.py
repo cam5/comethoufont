@@ -52,6 +52,16 @@ def choose_upright(d: Path, entries):
     return reg[0]["filename"] if reg else None
 
 
+def _weight_range(tt, entries):
+    """[min, max] weight the family ships: the wght axis for variable fonts, else the static uprights."""
+    if "fvar" in tt:
+        w = next((a for a in tt["fvar"].axes if a.axisTag == "wght"), None)
+        if w:
+            return [w.minValue, w.maxValue]
+    ws = sorted({e["weight"] for e in entries if e["style"] == "normal" and e["weight"]})
+    return [ws[0], ws[-1]] if ws else [tt["OS/2"].usWeightClass] * 2
+
+
 def work(args):
     d, rel, commit = args
     d = Path(d)
@@ -61,7 +71,8 @@ def work(args):
         primary = pb1(meta, "primary_script")
         if "latin" not in subsets:
             return None
-        fname = choose_upright(d, font_entries(meta))
+        entries = font_entries(meta)
+        fname = choose_upright(d, entries)
         if not fname:
             return None
         lic_file = next((d / n for n in ("OFL.txt", "LICENSE.txt", "UFL.txt") if (d / n).exists()), None)
@@ -91,6 +102,7 @@ def work(args):
             "upstream": {"repo": repo, "commit": pb1(meta, "commit"), "license_path": None},
             "tier1": False, "axes": axes, "stylistic": [f for f in feats if re.match(r"ss\d\d|cv\d\d|salt", f)],
             "glyphs": len(tt.getGlyphOrder()), "measure": {k: m.get(k) for k in FEATURES + ["slant"]},
+            "weight_range": _weight_range(tt, entries),
         }
     except Exception as e:  # one broken family must not stop the factory
         return {"key": Path(d).name, "error": f"{type(e).__name__}: {e}"}

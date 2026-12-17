@@ -112,7 +112,8 @@
     "formats": [
       "ttf",
       "woff2"
-    ]
+    ],
+    "italic": "auto"
   },
   "tool": {
     "comethoufont": "0.4.0",

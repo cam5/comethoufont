@@ -1,0 +1,6050 @@
+{
+ "abeezee": {
+  "format": "glyphs",
+  "path": "sources/ABeeZee.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ABeeZee-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "abel": {
+  "format": "glyphs",
+  "path": "sources/Abel-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "abrilfatface": {
+  "format": "glyphs",
+  "path": "sources/AbrilFatface-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "acme": {
+  "format": "glyphs",
+  "path": "sources/Acme-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "actor": {
+  "format": "glyphs",
+  "path": "sources/Actor-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "adventpro": {
+  "format": "designspace",
+  "path": "sources/AdventPro.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "afacad": {
+  "format": "glyphs",
+  "path": "sources/Afacad.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Afacad-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "afacadflux": {
+  "format": "glyphs",
+  "path": "sources/Afacad.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Afacad-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "agbalumo": {
+  "format": "glyphspackage",
+  "path": "sources/Agbalumo.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "agdasima": {
+  "format": "designspace",
+  "path": "sources/Agdasima-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "agravepro": {
+  "format": "glyphs",
+  "path": "sources/AgravePro.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "aguafinascript": {
+  "format": "glyphs",
+  "path": "sources/AguafinaScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "agudisplay": {
+  "format": "glyphs",
+  "path": "sources/AguDisplay.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "akronim": {
+  "format": "glyphs",
+  "path": "sources/Akronim-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "akt": {
+  "format": "glyphs",
+  "path": "sources/Akt.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "aladin": {
+  "format": "glyphs",
+  "path": "sources/Aladin-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alansans": {
+  "format": "glyphs",
+  "path": "sources/AlanSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alata": {
+  "format": "glyphs",
+  "path": "sources/Alata.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alatsi": {
+  "format": "glyphs",
+  "path": "sources/Alatsi.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "albertsans": {
+  "format": "glyphs",
+  "path": "sources/AlbertSans-Roman.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlbertSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "aleo": {
+  "format": "glyphs",
+  "path": "sources/Aleo.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Aleo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alexbrush": {
+  "format": "glyphs",
+  "path": "sources/AlexBrush.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alfaslabone": {
+  "format": "glyphs",
+  "path": "sources/AlfaSlabOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alice": {
+  "format": "glyphs",
+  "path": "sources/Alice.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alike": {
+  "format": "glyphs",
+  "path": "sources/Alike.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alikeangular": {
+  "format": "glyphs",
+  "path": "sources/AlikeAngular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "allan": {
+  "format": "glyphs",
+  "path": "sources/Allan-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Allan-Regular.glyphs",
+   "sources/Allan-Bold.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "allerta": {
+  "format": "glyphs",
+  "path": "sources/Allerta-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "allison": {
+  "format": "glyphs",
+  "path": "sources/Allison.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "allura": {
+  "format": "glyphs",
+  "path": "sources/Allura.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "almendra": {
+  "format": "glyphs",
+  "path": "sources/Almendra-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Almendra-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Almendra-Bold.glyphs",
+   "sources/Almendra-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "almendradisplay": {
+  "format": "glyphs",
+  "path": "sources/AlmendraDisplay-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "almendrasc": {
+  "format": "glyphs",
+  "path": "sources/AlmendraSC-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "alumnisans": {
+  "format": "glyphs",
+  "path": "sources/AlumniSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSans-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alumnisanscollegiateone": {
+  "format": "glyphs",
+  "path": "sources/AlumniSansCollegiate.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSansCollegiate-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alumnisanscollegiateonesc": {
+  "format": "glyphs",
+  "path": "sources/AlumniSansCollegiate.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSansCollegiate-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alumnisansinlineone": {
+  "format": "glyphs",
+  "path": "sources/AlumniSansInline.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSansInline-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alumnisanspinstripe": {
+  "format": "glyphs",
+  "path": "sources/AlumniSansPinstripe.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSansPinstripe-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "alumnisanssc": {
+  "format": "glyphs",
+  "path": "sources/AlumniSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AlumniSans-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": true
+ },
+ "amarante": {
+  "format": "glyphs",
+  "path": "sources/Amarante-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "amaticsc": {
+  "format": "glyphs",
+  "path": "sources/AmaticSC.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "anaheim": {
+  "format": "glyphs",
+  "path": "sources/Anaheim.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "anta": {
+  "format": "glyphs",
+  "path": "sources/Anta-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "antic": {
+  "format": "glyphs",
+  "path": "sources/Antic-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "anticdidone": {
+  "format": "glyphs",
+  "path": "sources/AnticDidone-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "anticslab": {
+  "format": "glyphs",
+  "path": "sources/AnticSlab-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "anton": {
+  "format": "glyphs",
+  "path": "sources/Anton.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "antonsc": {
+  "format": "glyphs",
+  "path": "sources/Anton.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "arbutus": {
+  "format": "glyphs",
+  "path": "sources/Arbutus-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "arbutusslab": {
+  "format": "glyphs",
+  "path": "sources/ArbutusSlab-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "architectsdaughter": {
+  "format": "glyphs",
+  "path": "sources/ArchitectsDaughter-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "archivo": {
+  "format": "glyphs",
+  "path": "sources/Archivo.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Archivo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "archivonarrow": {
+  "format": "glyphs",
+  "path": "sources/ArchivoNarrow.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ArchivoNarrow-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "areyouserious": {
+  "format": "glyphs",
+  "path": "sources/AreYouSerious.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "arima": {
+  "format": "glyphs",
+  "path": "sources/Arima.glyphs",
+  "italic": null,
+  "config": "sources/builder.yaml",
+  "verified": null
+ },
+ "arimo": {
+  "format": "designspace",
+  "path": "sources/Arimo.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Arimo-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "arizonia": {
+  "format": "glyphs",
+  "path": "sources/Arizonia.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "armata": {
+  "format": "glyphs",
+  "path": "sources/Armata-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "aronesans": {
+  "format": "glyphs",
+  "path": "sources/AROneSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "artifika": {
+  "format": "glyphs",
+  "path": "sources/Artifika.glyphs",
+  "italic": null,
+  "config": "sources/builder.yaml",
+  "verified": true
+ },
+ "asap": {
+  "format": "glyphs",
+  "path": "sources/Asap.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Asap-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "asapcondensed": {
+  "format": "glyphs",
+  "path": "sources/Asap.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Asap-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "asapsharp": {
+  "format": "glyphs",
+  "path": "sources/AsapSharp.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AsapSharp-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "asset": {
+  "format": "glyphs",
+  "path": "sources/Asset.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "astloch": {
+  "format": "glyphs",
+  "path": "sources/Astloch-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Astloch-Bold.glyphs",
+   "sources/Astloch-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "asul": {
+  "format": "glyphs",
+  "path": "sources/Asul-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Asul-Bold.glyphs",
+   "sources/Asul-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "atkinsonhyperlegible": {
+  "format": "glyphs",
+  "path": "sources/AtkinsonHyperlegible.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AtkinsonHyperlegible-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "atkinsonhyperlegiblemono": {
+  "format": "glyphs",
+  "path": "sources/AtkinsonHyperlegibleMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AtkinsonHyperlegibleMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "atkinsonhyperlegiblenext": {
+  "format": "glyphs",
+  "path": "sources/AtkinsonHyperlegibleNext.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AtkinsonHyperlegibleNext-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "aubrey": {
+  "format": "glyphs",
+  "path": "sources/Aubrey.glyphs",
+  "italic": null,
+  "config": "sources/builder.yaml",
+  "verified": null
+ },
+ "autourone": {
+  "format": "glyphs",
+  "path": "sources/AutourOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "averagesans": {
+  "format": "glyphs",
+  "path": "sources/AverageSans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "averialibre": {
+  "format": "glyphs",
+  "path": "sources/AveriaLibre-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AveriaLibre-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/AveriaLibre-Bold.glyphs",
+   "sources/AveriaLibre-Light.glyphs",
+   "sources/AveriaLibre-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "averiasanslibre": {
+  "format": "glyphs",
+  "path": "sources/AveriaSansLibre-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AveriaSansLibre-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/AveriaSansLibre-Bold.glyphs",
+   "sources/AveriaSansLibre-Light.glyphs",
+   "sources/AveriaSansLibre-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "averiaseriflibre": {
+  "format": "glyphs",
+  "path": "sources/AveriaSerifLibre-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AveriaSerifLibre-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": true,
+  "weights": [
+   "sources/AveriaSerifLibre-Bold.glyphs",
+   "sources/AveriaSerifLibre-Light.glyphs",
+   "sources/AveriaSerifLibre-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "azeretmono": {
+  "format": "glyphs",
+  "path": "sources/AzeretMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/AzeretMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "babylonica": {
+  "format": "glyphs",
+  "path": "sources/Babylonica.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "bacasimeantique": {
+  "format": "designspace",
+  "path": "sources/Bacasime-Antique-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "badscript": {
+  "format": "glyphs",
+  "path": "sources/BadScript.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "balsamiqsans": {
+  "format": "glyphs",
+  "path": "sources/glyphs/BalsamiqSans-Roman.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/glyphs/BalsamiqSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "balthazar": {
+  "format": "glyphs",
+  "path": "sources/Balthazar-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bangers": {
+  "format": "glyphs",
+  "path": "sources/Bangers.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "baskervville": {
+  "format": "glyphs",
+  "path": "sources/Baskervville.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Baskervville-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "baskervvillesc": {
+  "format": "glyphs",
+  "path": "sources/Baskervville.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Baskervville-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "baumans": {
+  "format": "glyphs",
+  "path": "sources/Baumans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bbhbartle": {
+  "format": "glyphs",
+  "path": "sources/BBH-Bartle.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/BBH-Bartle.glyphs",
+   "sources/BBH-Bogle.glyphs",
+   "sources/BBH-Hegarty.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "duplicate weight classes [400, 400, 400]"
+ },
+ "bbhbogle": {
+  "format": "glyphs",
+  "path": "sources/BBH-Bartle.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/BBH-Bartle.glyphs",
+   "sources/BBH-Bogle.glyphs",
+   "sources/BBH-Hegarty.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "duplicate weight classes [400, 400, 400]"
+ },
+ "bbhhegarty": {
+  "format": "glyphs",
+  "path": "sources/BBH-Bartle.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/BBH-Bartle.glyphs",
+   "sources/BBH-Bogle.glyphs",
+   "sources/BBH-Hegarty.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "duplicate weight classes [400, 400, 400]"
+ },
+ "beaurivage": {
+  "format": "glyphs",
+  "path": "sources/BeauRivage-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": true
+ },
+ "belanosima": {
+  "format": "designspace",
+  "path": "sources/Belanosima-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "belgrano": {
+  "format": "glyphs",
+  "path": "sources/Belgrano-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "benchnine": {
+  "format": "glyphs",
+  "path": "sources/BenchNine-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/BenchNine-Bold.glyphs",
+   "sources/BenchNine-Light.glyphs",
+   "sources/BenchNine-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "bentham": {
+  "format": "glyphs",
+  "path": "sources/Bentham-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": false,
+  "error": "glyphs to UFO conversion failed (fontinfo.plist could not be written)"
+ },
+ "berkshireswash": {
+  "format": "glyphs",
+  "path": "sources/BerkshireSwash-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "besley": {
+  "format": "designspace",
+  "path": "sources/designspace/Besley.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/designspace/Besley-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "betaniapatmos": {
+  "format": "glyphs",
+  "path": "sources/betania-patmos.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "betaniapatmosgdl": {
+  "format": "glyphs",
+  "path": "sources/betania-patmos.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": false,
+  "error": "fontmake compatibility check failed (upstream sources)"
+ },
+ "betaniapatmosin": {
+  "format": "glyphs",
+  "path": "sources/betania-patmos.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "betaniapatmosingdl": {
+  "format": "glyphs",
+  "path": "sources/betania-patmos.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bethellen": {
+  "format": "glyphs",
+  "path": "sources/BethEllen-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bevan": {
+  "format": "glyphs",
+  "path": "sources/Bevan.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Bevan-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bevietnampro": {
+  "format": "glyphs",
+  "path": "sources/BeVietnamPro.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/BeVietnamPro-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bhavuka": {
+  "format": "glyphs",
+  "path": "sources/Bhavuka-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bigelowrules": {
+  "format": "glyphs",
+  "path": "sources/BigelowRules-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bigshotone": {
+  "format": "glyphs",
+  "path": "sources/BigshotOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bilbo": {
+  "format": "glyphs",
+  "path": "sources/BilboPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "bilboswashcaps": {
+  "format": "glyphs",
+  "path": "sources/BilboSwashCaps-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "biorhyme": {
+  "format": "glyphs",
+  "path": "sources/BioRhyme.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "biorhymeexpanded": {
+  "format": "glyphs",
+  "path": "sources/BioRhyme.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "birthstone": {
+  "format": "glyphs",
+  "path": "sources/BirthstonePro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "birthstonebounce": {
+  "format": "glyphs",
+  "path": "sources/BirthstoneBounce.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bitter": {
+  "format": "glyphs",
+  "path": "sources/Bitter.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Bitter-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bodonimoda": {
+  "format": "glyphs",
+  "path": "sources/BodoniModa.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/BodoniModa-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bodonimodasc": {
+  "format": "glyphs",
+  "path": "sources/BodoniModa.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/BodoniModa-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "boldonse": {
+  "format": "glyphs",
+  "path": "sources/UT Boldonse Font.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bonanova": {
+  "format": "glyphs",
+  "path": "sources/BonaNova.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/BonaNova-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bonanovasc": {
+  "format": "glyphs",
+  "path": "sources/BonaNova.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/BonaNova-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bonheurroyale": {
+  "format": "glyphs",
+  "path": "sources/BonheurRoyale.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "boogaloo": {
+  "format": "glyphs",
+  "path": "sources/Boogaloo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bowlbyone": {
+  "format": "glyphs",
+  "path": "sources/BowlbyOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bowlbyonesc": {
+  "format": "glyphs",
+  "path": "sources/BowlbyOneSC-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "brawler": {
+  "format": "glyphs",
+  "path": "sources/Brawler.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "breeserif": {
+  "format": "glyphs",
+  "path": "sources/BreeSerif-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bricolagegrotesque": {
+  "format": "glyphs",
+  "path": "sources/BricolageGrotesque.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "briemhand": {
+  "format": "glyphs",
+  "path": "sources/BriemHand.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "brygada1918": {
+  "format": "glyphs",
+  "path": "sources/Brygada1918.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Brygada1918-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bubblegumsans": {
+  "format": "glyphs",
+  "path": "sources/BubblegumSans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "bubblerone": {
+  "format": "glyphs",
+  "path": "sources/BubblerOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "buda": {
+  "format": "glyphs",
+  "path": "sources/Buda-Light.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "buenard": {
+  "format": "glyphs",
+  "path": "sources/Buenard.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "butterflykids": {
+  "format": "glyphs",
+  "path": "sources/ButterflyKids-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "caacupeone": {
+  "format": "glyphs",
+  "path": "sources/Caacupe.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "caesardressing": {
+  "format": "glyphs",
+  "path": "sources/CaesarDressing-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cagliostro": {
+  "format": "glyphs",
+  "path": "sources/Cagliostro-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "calistoga": {
+  "format": "glyphs",
+  "path": "sources/Calistoga.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "calligraffitti": {
+  "format": "glyphs",
+  "path": "sources/Calligraffitti-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cambo": {
+  "format": "glyphs",
+  "path": "sources/Cambo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "candal": {
+  "format": "glyphs",
+  "path": "sources/Candal.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cantarell": {
+  "format": "glyphs",
+  "path": "sources/Cantarell-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Cantarell-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Cantarell-Regular.glyphs",
+   "sources/Cantarell-Bold.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "pad/cache/sources/a9ede8da5b074dda67f2/ufo/Cantarell-Regular.ufo'> because the data is not properly formatted: All strings must be XML compatible: Unicode or ASCII, no NULL bytes or control characters"
+ },
+ "cantataone": {
+  "format": "glyphs",
+  "path": "sources/CantataOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cantoraone": {
+  "format": "glyphs",
+  "path": "sources/CantoraOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "caprasimo": {
+  "format": "designspace",
+  "path": "sources/Caprasimo-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "capriola": {
+  "format": "glyphspackage",
+  "path": "sources/Capriola.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "caramel": {
+  "format": "glyphs",
+  "path": "sources/CaramelPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "carattere": {
+  "format": "glyphs",
+  "path": "sources/Carattere.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "carlito": {
+  "format": "glyphs",
+  "path": "sources/Carlito-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Carlito-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Carlito-Bold.glyphs",
+   "sources/Carlito-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "carme": {
+  "format": "glyphs",
+  "path": "sources/Carme-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "carroisgothic": {
+  "format": "glyphs",
+  "path": "sources/CarroisGothic-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "carroisgothicsc": {
+  "format": "glyphs",
+  "path": "sources/CarroisGothicSC-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "carterone": {
+  "format": "glyphs",
+  "path": "sources/CarterOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "caudex": {
+  "format": "glyphs",
+  "path": "sources/Caudex-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Caudex-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Caudex-Regular.glyphs",
+   "sources/Caudex-Bold.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "cause": {
+  "format": "designspace",
+  "path": "sources/Cause.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cevicheone": {
+  "format": "glyphs",
+  "path": "sources/CevicheOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "changa": {
+  "format": "glyphs",
+  "path": "sources/Changa.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chango": {
+  "format": "glyphs",
+  "path": "sources/Chango-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "chauphilomeneone": {
+  "format": "glyphs",
+  "path": "sources/ChauPhilomeneOne-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ChauPhilomeneOne-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chelaone": {
+  "format": "glyphs",
+  "path": "sources/ChelaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chelseamarket": {
+  "format": "glyphs",
+  "path": "sources/ChelseaMarket-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cherish": {
+  "format": "glyphs",
+  "path": "sources/Cherish.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "cherrycreamsoda": {
+  "format": "glyphs",
+  "path": "sources/CherryCreamSoda-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cherryswash": {
+  "format": "glyphs",
+  "path": "sources/CherrySwash-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/CherrySwash-Bold.glyphs",
+   "sources/CherrySwash-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "chewy": {
+  "format": "glyphs",
+  "path": "sources/Chewy-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chicle": {
+  "format": "glyphs",
+  "path": "sources/Chicle-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chivo": {
+  "format": "glyphs",
+  "path": "sources/Chivo.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Chivo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "chivomono": {
+  "format": "glyphs",
+  "path": "sources/Chivo.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Chivo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "claritycity": {
+  "format": "glyphs",
+  "path": "sources/ClarityCity.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ClarityCity-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "clickerscript": {
+  "format": "glyphs",
+  "path": "sources/ClickerScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "climatecrisis": {
+  "format": "glyphs",
+  "path": "sources/ClimateCrisis.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "codystar": {
+  "format": "glyphs",
+  "path": "sources/Codystar-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Codystar-Light.glyphs",
+   "sources/Codystar-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "combo": {
+  "format": "glyphs",
+  "path": "sources/Combo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "comforter": {
+  "format": "glyphs",
+  "path": "sources/ComforterPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "comforterbrush": {
+  "format": "glyphs",
+  "path": "sources/ComforterBrush-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "comingsoon": {
+  "format": "glyphs",
+  "path": "sources/ComingSoon-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "comme": {
+  "format": "glyphs",
+  "path": "sources/Comme.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "commissioner": {
+  "format": "glyphs",
+  "path": "sources/Commissioner.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "concertone": {
+  "format": "glyphs",
+  "path": "sources/ConcertOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "condiment": {
+  "format": "glyphs",
+  "path": "sources/Condiment-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "contrailone": {
+  "format": "glyphs",
+  "path": "sources/ContrailOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "convergence": {
+  "format": "glyphs",
+  "path": "sources/Convergence-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cookie": {
+  "format": "glyphs",
+  "path": "sources/Cookie-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "copse": {
+  "format": "glyphs",
+  "path": "sources/Copse-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "coralpixels": {
+  "format": "glyphs",
+  "path": "sources/CoralPixels.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "corinthia": {
+  "format": "glyphs",
+  "path": "sources/Corinthia.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "courgette": {
+  "format": "glyphs",
+  "path": "sources/Courgette-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "coustard": {
+  "format": "glyphs",
+  "path": "sources/Coustard.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "coveredbyyourgrace": {
+  "format": "glyphs",
+  "path": "sources/CoveredByYourGrace.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "craftygirls": {
+  "format": "glyphs",
+  "path": "sources/CraftyGirls-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "creteround": {
+  "format": "glyphs",
+  "path": "sources/CreteRound-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/CreteRound-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "crimsonpro": {
+  "format": "glyphs",
+  "path": "sources/CrimsonPro.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/CrimsonPro-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "crimsontext": {
+  "format": "glyphs",
+  "path": "sources/CrimsonText.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/CrimsonText-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "croissantone": {
+  "format": "glyphs",
+  "path": "sources/CroissantOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cutive": {
+  "format": "glyphs",
+  "path": "sources/Cutive.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "cutivemono": {
+  "format": "glyphs",
+  "path": "sources/CutiveMono.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "damion": {
+  "format": "glyphs",
+  "path": "sources/Damion.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dancingscript": {
+  "format": "designspace",
+  "path": "sources/DancingScript.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "danfo": {
+  "format": "glyphs",
+  "path": "sources/Danfo.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "darkergrotesque": {
+  "format": "glyphs",
+  "path": "sources/DarkerGrotesque.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dawningofanewday": {
+  "format": "glyphs",
+  "path": "sources/DawningofaNewDay.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "daysone": {
+  "format": "glyphs",
+  "path": "sources/DaysOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "delicioushandrawn": {
+  "format": "glyphs",
+  "path": "sources/Delicious-Handrawn.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "delius": {
+  "format": "glyphs",
+  "path": "sources/Delius-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "deliusswashcaps": {
+  "format": "glyphs",
+  "path": "sources/DeliusSwashCaps-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "deliusunicase": {
+  "format": "glyphs",
+  "path": "sources/DeliusUnicase-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/DeliusUnicase-Bold.glyphs",
+   "sources/DeliusUnicase-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "denkone": {
+  "format": "glyphs",
+  "path": "sources/DenkOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "devonshire": {
+  "format": "glyphs",
+  "path": "sources/Devonshire-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "domine": {
+  "format": "designspace",
+  "path": "sources/Domine.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "donegalone": {
+  "format": "glyphs",
+  "path": "sources/DonegalOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "doppioone": {
+  "format": "glyphs",
+  "path": "sources/DoppioOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dorsa": {
+  "format": "glyphs",
+  "path": "sources/Dorsa-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dosis": {
+  "format": "glyphs",
+  "path": "sources/Dosis.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "doto": {
+  "format": "designspace",
+  "path": "sources/Doto.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "drsugiyama": {
+  "format": "glyphs",
+  "path": "sources/DrSugiyama-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "durusans": {
+  "format": "glyphs",
+  "path": "sources/DuruSans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dynalight": {
+  "format": "glyphs",
+  "path": "sources/Dynalight-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "dynapuff": {
+  "format": "glyphs",
+  "path": "sources/DynaPuff.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "eaglelake": {
+  "format": "glyphs",
+  "path": "sources/EagleLake-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "eater": {
+  "format": "glyphs",
+  "path": "sources/Eater-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ebgaramond": {
+  "format": "glyphs",
+  "path": "sources/EBGaramond.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/EBGaramond-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "economica": {
+  "format": "glyphs",
+  "path": "sources/Economica-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Economica-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Economica-Bold.glyphs",
+   "sources/Economica-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "eduauvicwantarrows": {
+  "format": "glyphs",
+  "path": "sources/AuVICWANT.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "eduauvicwantdots": {
+  "format": "glyphs",
+  "path": "sources/AuVICWANT.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "eduauvicwanthand": {
+  "format": "glyphs",
+  "path": "sources/AuVICWANT.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "eduauvicwantpre": {
+  "format": "glyphs",
+  "path": "sources/AuVICWANT.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "electrolize": {
+  "format": "glyphs",
+  "path": "sources/Electrolize-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "elmssans": {
+  "format": "glyphs",
+  "path": "sources/ElmsSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "elsie": {
+  "format": "glyphs",
+  "path": "sources/Elsie-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Elsie-Black.glyphs",
+   "sources/Elsie-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "elsieswashcaps": {
+  "format": "glyphs",
+  "path": "sources/ElsieSwashCaps-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/ElsieSwashCaps-Black.glyphs",
+   "sources/ElsieSwashCaps-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "emblemaone": {
+  "format": "glyphs",
+  "path": "sources/EmblemaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "emilyscandy": {
+  "format": "glyphs",
+  "path": "sources/EmilysCandy-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "engagement": {
+  "format": "glyphs",
+  "path": "sources/Engagement-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "englebert": {
+  "format": "glyphs",
+  "path": "sources/Englebert-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ephesis": {
+  "format": "glyphs",
+  "path": "sources/Ephesis.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "epilogue": {
+  "format": "glyphs",
+  "path": "sources/Epilogue.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Epilogue-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "epundasans": {
+  "format": "glyphspackage",
+  "path": "sources/EpundaSans.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/EpundaSans-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "epundaslab": {
+  "format": "glyphspackage",
+  "path": "sources/EpundaSlab.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/EpundaSlab-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "esteban": {
+  "format": "glyphs",
+  "path": "sources/Esteban-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "estonia": {
+  "format": "glyphs",
+  "path": "sources/EstoniaPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "euphoriascript": {
+  "format": "glyphs",
+  "path": "sources/EuphoriaScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ewert": {
+  "format": "glyphs",
+  "path": "sources/Ewert-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "exo": {
+  "format": "designspace",
+  "path": "sources/Exo.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Exo-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "exo2": {
+  "format": "glyphs",
+  "path": "sources/Glyphs/Exo2.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Glyphs/Exo2-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "expletussans": {
+  "format": "glyphs",
+  "path": "sources/ExpletusSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ExpletusSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "explora": {
+  "format": "glyphs",
+  "path": "sources/ExploraPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "facultyglyphic": {
+  "format": "glyphspackage",
+  "path": "sources/FacultyGlyphic .glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "familjengrotesk": {
+  "format": "glyphs",
+  "path": "sources/FamiljenGrotesk.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/FamiljenGrotesk-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fascinateinline": {
+  "format": "glyphs",
+  "path": "sources/FascinateInline-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "faustina": {
+  "format": "glyphs",
+  "path": "sources/Faustina.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Faustina-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "felipa": {
+  "format": "glyphs",
+  "path": "sources/Felipa-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fenix": {
+  "format": "glyphs",
+  "path": "sources/Fenix-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "festive": {
+  "format": "glyphs",
+  "path": "sources/Festive-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "figtree": {
+  "format": "glyphs",
+  "path": "sources/Figtree.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Figtree-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fingerpaint": {
+  "format": "glyphs",
+  "path": "sources/FingerPaint-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "finlandica": {
+  "format": "glyphs",
+  "path": "sources/Finlandica.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Finlandica-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "finlandicaheadline": {
+  "format": "glyphs",
+  "path": "sources/FinlandicaHeadline.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/FinlandicaHeadline-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "finlandicatext": {
+  "format": "glyphs",
+  "path": "sources/FinlandicaText.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/FinlandicaText-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fjordone": {
+  "format": "glyphs",
+  "path": "sources/FjordOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "flamenco": {
+  "format": "glyphs",
+  "path": "sources/Flamenco-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Flamenco-Light.glyphs",
+   "sources/Flamenco-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "flavors": {
+  "format": "glyphs",
+  "path": "sources/Flavors-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fleurdeleah": {
+  "format": "glyphs",
+  "path": "sources/FleurDeLeah.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "foldit": {
+  "format": "glyphs",
+  "path": "sources/glyphs-decomposed/Foldit.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fontdinerswanky": {
+  "format": "glyphs",
+  "path": "sources/FontdinerSwanky-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "forum": {
+  "format": "glyphs",
+  "path": "sources/Forum-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fragmentmono": {
+  "format": "glyphs",
+  "path": "sources/Fragment-Mono.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fragmentmonosc": {
+  "format": "glyphs",
+  "path": "sources/Fragment-Mono.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "francoisone": {
+  "format": "glyphs",
+  "path": "sources/FrancoisOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "frederickathegreat": {
+  "format": "glyphs",
+  "path": "sources/FrederickatheGreat-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fredoka": {
+  "format": "glyphs",
+  "path": "sources/Fredoka.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "freeman": {
+  "format": "glyphs",
+  "path": "sources/Freeman.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fresca": {
+  "format": "glyphs",
+  "path": "sources/Fresca-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "frijole": {
+  "format": "glyphs",
+  "path": "sources/Frijole-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fruktur": {
+  "format": "glyphs",
+  "path": "sources/Fruktur.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fugazone": {
+  "format": "glyphs",
+  "path": "sources/FugazOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fuggles": {
+  "format": "glyphs",
+  "path": "sources/Fuggles.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "funneldisplay": {
+  "format": "glyphs",
+  "path": "sources/FunnelSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/FunnelSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "funnelsans": {
+  "format": "glyphs",
+  "path": "sources/FunnelSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/FunnelSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "fuzzybubbles": {
+  "format": "glyphs",
+  "path": "sources/FuzzyBubbles.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "gabarito": {
+  "format": "glyphs",
+  "path": "sources/Gabarito.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gabriela": {
+  "format": "glyphs",
+  "path": "sources/Gabriela.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gafata": {
+  "format": "glyphs",
+  "path": "sources/Gafata-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "galdeano": {
+  "format": "glyphs",
+  "path": "sources/Galdeano-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "galindo": {
+  "format": "glyphs",
+  "path": "sources/Galindo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gamaamli": {
+  "format": "glyphs",
+  "path": "sources/GaMaamli.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gantari": {
+  "format": "glyphs",
+  "path": "sources/Gantari.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Gantari-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gelasio": {
+  "format": "glyphspackage",
+  "path": "sources/Gelasio.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/Gelasio-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "genos": {
+  "format": "glyphs",
+  "path": "sources/Genos.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Genos-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "geo": {
+  "format": "glyphs",
+  "path": "sources/Geo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Geo-Regular.glyphs",
+   "sources/Geo-Oblique.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "scratchpad/cache/sources/fe8d2d3794875f49d977/ufo/Geo-Medium.ufo'> because the data is not properly formatted: All strings must be XML compatible: Unicode or ASCII, no NULL bytes or control characters"
+ },
+ "geologica": {
+  "format": "designspace",
+  "path": "sources/master_ufo/Geologica.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "geom": {
+  "format": "glyphs",
+  "path": "sources/Geom.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Geom-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "geomini": {
+  "format": "designspace",
+  "path": "sources/ufo/Geomini.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "georama": {
+  "format": "designspace",
+  "path": "sources/Georama.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Georama-Italic.designspace"
+  },
+  "config": "sources/builder.yaml",
+  "verified": null
+ },
+ "geostar": {
+  "format": "glyphs",
+  "path": "sources/Geostar-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "geostarfill": {
+  "format": "glyphs",
+  "path": "sources/GeostarFill-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "germaniaone": {
+  "format": "glyphs",
+  "path": "sources/GermaniaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gideonroman": {
+  "format": "glyphs",
+  "path": "sources/GideonRoman.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "gidole": {
+  "format": "glyphspackage",
+  "path": "sources/Gidole-Regular.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "giveyouglory": {
+  "format": "glyphs",
+  "path": "sources/GiveYouGlory.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "glassantiqua": {
+  "format": "glyphs",
+  "path": "sources/GlassAntiqua-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "glegoo": {
+  "format": "glyphs",
+  "path": "sources/Glegoo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Glegoo-Regular.glyphs",
+   "sources/Glegoo-Bold.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "gloock": {
+  "format": "glyphs",
+  "path": "sources/Gloock.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "glory": {
+  "format": "glyphs",
+  "path": "sources/Glory.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Glory-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "goblinone": {
+  "format": "glyphs",
+  "path": "sources/GoblinOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gochihand": {
+  "format": "glyphs",
+  "path": "sources/GochiHand-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "golostext": {
+  "format": "glyphs",
+  "path": "sources/GolosText.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "googlesans": {
+  "format": "designspace",
+  "path": "sources/../source/GoogleSans/GoogleSans.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/../source/GoogleSans/GoogleSans-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "googlesanscode": {
+  "format": "glyphspackage",
+  "path": "sources/GoogleSansCode.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/GoogleSansCode-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "googlesansflex": {
+  "format": "glyphspackage",
+  "path": "sources/GoogleSansFlex.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gorditas": {
+  "format": "glyphs",
+  "path": "sources/Gorditas-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Gorditas-Bold.glyphs",
+   "sources/Gorditas-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "grandhotel": {
+  "format": "glyphs",
+  "path": "sources/GrandHotel-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "grapenuts": {
+  "format": "glyphs",
+  "path": "sources/GrapeNuts.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "gravitasone": {
+  "format": "glyphs",
+  "path": "sources/GravitasOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "greatvibes": {
+  "format": "glyphs",
+  "path": "sources/GreatVibes-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "grechenfuemen": {
+  "format": "glyphs",
+  "path": "sources/GrechenFuemen.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "grenze": {
+  "format": "glyphs",
+  "path": "sources/Grenze.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Grenze-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "grenzegotisch": {
+  "format": "glyphs",
+  "path": "sources/GrenzeGotisch.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "greyqo": {
+  "format": "glyphs",
+  "path": "sources/GreyQo.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "griffy": {
+  "format": "glyphs",
+  "path": "sources/Griffy-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "gudea": {
+  "format": "glyphs",
+  "path": "sources/Gudea-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Gudea-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Gudea-Bold.glyphs",
+   "sources/Gudea-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "gwendolyn": {
+  "format": "glyphs",
+  "path": "sources/GwendolynPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "habibi": {
+  "format": "glyphs",
+  "path": "sources/Habibi-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hammersmithone": {
+  "format": "glyphs",
+  "path": "sources/HammersmithOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hanalei": {
+  "format": "glyphs",
+  "path": "sources/Hanalei-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hanaleifill": {
+  "format": "glyphs",
+  "path": "sources/HanaleiFill-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "handlee": {
+  "format": "glyphs",
+  "path": "sources/Handlee-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hankengrotesk": {
+  "format": "glyphs",
+  "path": "sources/HankenGrotesk.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/HankenGrotesk-Italic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "happymonkey": {
+  "format": "glyphs",
+  "path": "sources/HappyMonkey-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "headlandone": {
+  "format": "glyphs",
+  "path": "sources/HeadlandOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "heptaslab": {
+  "format": "glyphs",
+  "path": "sources/HeptaSlab.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hermeneusone": {
+  "format": "glyphs",
+  "path": "sources/HermeneusOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "herrvonmuellerhoff": {
+  "format": "glyphs",
+  "path": "sources/HerrVonMuellerhoff-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "holtwoodonesc": {
+  "format": "glyphs",
+  "path": "sources/HoltwoodOneSC.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "homemadeapple": {
+  "format": "glyphs",
+  "path": "sources/HomemadeApple-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "homenaje": {
+  "format": "glyphs",
+  "path": "sources/Homenaje.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "honk": {
+  "format": "glyphs",
+  "path": "sources/HonkExportFile.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hostgrotesk": {
+  "format": "glyphs",
+  "path": "sources/HostGrotesk.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/HostGrotesk-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hubotsans": {
+  "format": "glyphspackage",
+  "path": "sources/HubotSans.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "hurricane": {
+  "format": "glyphs",
+  "path": "sources/Hurricane-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "imperialscript": {
+  "format": "glyphs",
+  "path": "sources/ImperialScript.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "inclusivesans": {
+  "format": "glyphs",
+  "path": "sources/InclusiveSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/InclusiveSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "inconsolata": {
+  "format": "glyphs",
+  "path": "sources/Inconsolata.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "inder": {
+  "format": "glyphs",
+  "path": "sources/Inder-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "indieflower": {
+  "format": "glyphs",
+  "path": "sources/IndieFlower.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ingriddarling": {
+  "format": "glyphs",
+  "path": "sources/IngridDarling.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "inika": {
+  "format": "glyphs",
+  "path": "sources/Inika-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Inika-Bold.glyphs",
+   "sources/Inika-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "instrumentsans": {
+  "format": "glyphs",
+  "path": "sources/InstrumentSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/InstrumentSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "instrumentserif": {
+  "format": "glyphs",
+  "path": "sources/Instrument_Serif.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Instrument_Serif_Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "intelonemono": {
+  "format": "designspace",
+  "path": "sources/masters/IntelOneMono.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/masters/IntelOneMono-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "intertight": {
+  "format": "glyphs",
+  "path": "sources/InterTight.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/InterTight-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "islandmoments": {
+  "format": "glyphs",
+  "path": "sources/IslandMomentsPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "italiana": {
+  "format": "glyphs",
+  "path": "sources/Italiana-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "italianno": {
+  "format": "glyphs",
+  "path": "sources/Italianno.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "jacquardabastarda9": {
+  "format": "glyphs",
+  "path": "sources/Jacquarda-Bastarda-9.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jaro": {
+  "format": "glyphs",
+  "path": "sources/Jaro.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jetbrainsmono": {
+  "format": "glyphs",
+  "path": "sources/JetBrainsMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/JetBrainsMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jimnightshade": {
+  "format": "glyphs",
+  "path": "sources/JimNightshade-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "joan": {
+  "format": "glyphs",
+  "path": "sources/Joan.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jockeyone": {
+  "format": "glyphs",
+  "path": "sources/JockeyOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jollylodger": {
+  "format": "glyphs",
+  "path": "sources/JollyLodger-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "josefinsans": {
+  "format": "designspace",
+  "path": "sources/JosefinSans.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/JosefinSans-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "josefinslab": {
+  "format": "designspace",
+  "path": "sources/JosefinSlab.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/JosefinSlab-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "juliussansone": {
+  "format": "glyphs",
+  "path": "sources/JuliusSansOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "junge": {
+  "format": "glyphs",
+  "path": "sources/Junge-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "jura": {
+  "format": "glyphs",
+  "path": "sources/Jura.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "justmeagaindownhere": {
+  "format": "glyphs",
+  "path": "sources/JustMeAgainDownHere.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kablammo": {
+  "format": "glyphs",
+  "path": "sources/Kablammo.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "kalnia": {
+  "format": "glyphs",
+  "path": "sources/Kalnia.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kalniaglaze": {
+  "format": "glyphs",
+  "path": "sources/KalniaGlaze.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kameron": {
+  "format": "glyphs",
+  "path": "sources/Kameron.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "karla": {
+  "format": "glyphs",
+  "path": "sources/Karla.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Karla-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kaushanscript": {
+  "format": "glyphs",
+  "path": "sources/KaushanScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "keaniaone": {
+  "format": "glyphs",
+  "path": "sources/KeaniaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kellyslab": {
+  "format": "glyphs",
+  "path": "sources/KellySlab-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kings": {
+  "format": "glyphs",
+  "path": "sources/KingsPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "kodemono": {
+  "format": "glyphs",
+  "path": "sources/KodeMono.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kolkerbrush": {
+  "format": "glyphs",
+  "path": "sources/KolkerBrush.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "kottaone": {
+  "format": "glyphs",
+  "path": "sources/KottaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "kranky": {
+  "format": "glyphs",
+  "path": "sources/Kranky-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kreon": {
+  "format": "glyphs",
+  "path": "sources/Kreon.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kronaone": {
+  "format": "glyphs",
+  "path": "sources/KronaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "kumbhsans": {
+  "format": "designspace",
+  "path": "sources/KumbhSans.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "labrada": {
+  "format": "glyphs",
+  "path": "sources/Labrada.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Labrada-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lato": {
+  "format": "glyphs",
+  "path": "sources/Lato-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Lato-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Lato-Black.glyphs",
+   "sources/Lato-Bold.glyphs",
+   "sources/Lato-ExtraBold.glyphs",
+   "sources/Lato-ExtraLight.glyphs",
+   "sources/Lato-Light.glyphs",
+   "sources/Lato-Medium.glyphs",
+   "sources/Lato-Regular.glyphs",
+   "sources/Lato-SemiBold.glyphs",
+   "sources/Lato-Thin.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "lavishlyyours": {
+  "format": "glyphs",
+  "path": "sources/LavishlyYours.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "leaguegothic": {
+  "format": "glyphs",
+  "path": "sources/LeagueGothic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "leaguespartan": {
+  "format": "glyphs",
+  "path": "sources/LeagueSpartan.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ledger": {
+  "format": "glyphs",
+  "path": "sources/Ledger-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lekton": {
+  "format": "glyphs",
+  "path": "sources/Lekton-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Lekton-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Lekton-Bold.glyphs",
+   "sources/Lekton-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "librebaskerville": {
+  "format": "glyphs",
+  "path": "sources/LibreBaskerville.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/LibreBaskerville-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "librebodoni": {
+  "format": "glyphs",
+  "path": "sources/LibreBodoni.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/LibreBodoni-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "librecasloncondensed": {
+  "format": "glyphs",
+  "path": "sources/LibreCaslonCondensed.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/LibreCaslonCondensed-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "librecaslondisplay": {
+  "format": "glyphs",
+  "path": "sources/LibreCaslonDisplay-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "librefranklin": {
+  "format": "glyphs",
+  "path": "sources/LibreFranklin.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/LibreFranklin-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "licorice": {
+  "format": "glyphs",
+  "path": "sources/Licorice.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "lifesavers": {
+  "format": "glyphs",
+  "path": "sources/LifeSavers.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lilex": {
+  "format": "glyphs",
+  "path": "sources/Lilex.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Lilex-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lilitaone": {
+  "format": "glyphs",
+  "path": "sources/LilitaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "limelight": {
+  "format": "glyphs",
+  "path": "sources/Limelight-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "liter": {
+  "format": "glyphs",
+  "path": "sources/liter.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "literata": {
+  "format": "glyphs",
+  "path": "sources/Literata.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Literata-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lobstertwo": {
+  "format": "glyphs",
+  "path": "sources/LobsterTwo-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/LobsterTwo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/LobsterTwo-Bold.glyphs",
+   "sources/LobsterTwo-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "lora": {
+  "format": "glyphs",
+  "path": "sources/Lora.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Lora-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lovedbytheking": {
+  "format": "glyphs",
+  "path": "sources/LovedbytheKing.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lovelight": {
+  "format": "glyphs",
+  "path": "sources/LoveLight.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "loversquarrel": {
+  "format": "glyphs",
+  "path": "sources/LoversQuarrel.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "loveyalikeasister": {
+  "format": "glyphs",
+  "path": "sources/LoveYaLikeASister.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lugrasimo": {
+  "format": "designspace",
+  "path": "sources/Lugrasimo-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "lumanosimo": {
+  "format": "designspace",
+  "path": "sources/Lumanosimo-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lunasima": {
+  "format": "designspace",
+  "path": "sources/Lunasima-Regular.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "lusitana": {
+  "format": "glyphs",
+  "path": "sources/Lusitana-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Lusitana-Bold.glyphs",
+   "sources/Lusitana-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "lustria": {
+  "format": "glyphs",
+  "path": "sources/Lustria-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "luxuriousroman": {
+  "format": "glyphs",
+  "path": "sources/Luxurious-Roman.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "luxuriousscript": {
+  "format": "glyphs",
+  "path": "sources/Luxurious-Script.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "macondo": {
+  "format": "glyphs",
+  "path": "sources/Macondo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "macondoswashcaps": {
+  "format": "glyphs",
+  "path": "sources/MacondoSwashCaps-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "madimione": {
+  "format": "glyphs",
+  "path": "sources/madimi.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "magra": {
+  "format": "glyphs",
+  "path": "sources/Magra-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Magra-Bold.glyphs",
+   "sources/Magra-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "mako": {
+  "format": "glyphs",
+  "path": "sources/Mako.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "manrope": {
+  "format": "glyphs",
+  "path": "sources/Manrope.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mansalva": {
+  "format": "glyphs",
+  "path": "sources/Mansalva.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "manuale": {
+  "format": "glyphs",
+  "path": "sources/Manuale.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Manuale-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "manufacturingconsent": {
+  "format": "glyphspackage",
+  "path": "sources/ManufacturingConsent.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "marcellus": {
+  "format": "glyphs",
+  "path": "sources/Marcellus-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "marcellussc": {
+  "format": "glyphs",
+  "path": "sources/MarcellusSC-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "marckscript": {
+  "format": "glyphs",
+  "path": "sources/MarckScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "margarine": {
+  "format": "glyphs",
+  "path": "sources/Margarine-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "marmelad": {
+  "format": "glyphs",
+  "path": "sources/Marmelad.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "martianmono": {
+  "format": "glyphs",
+  "path": "sources/MartianMono.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "marvel": {
+  "format": "glyphs",
+  "path": "sources/Marvel-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Marvel-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Marvel-Bold.glyphs",
+   "sources/Marvel-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "mclaren": {
+  "format": "glyphs",
+  "path": "sources/McLaren-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "meaculpa": {
+  "format": "glyphs",
+  "path": "sources/MeaCulpaPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": true
+ },
+ "medulaone": {
+  "format": "glyphs",
+  "path": "sources/MedulaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "megrim": {
+  "format": "glyphs",
+  "path": "sources/Megrim.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "meiescript": {
+  "format": "glyphs",
+  "path": "sources/MeieScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "meowscript": {
+  "format": "glyphs",
+  "path": "sources/MeowScript.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "mergeone": {
+  "format": "glyphs",
+  "path": "sources/MergeOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "merienda": {
+  "format": "glyphs",
+  "path": "sources/Merienda.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "merriweather": {
+  "format": "glyphspackage",
+  "path": "sources/Merriweather.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/Merriweather-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mervalescript": {
+  "format": "glyphs",
+  "path": "sources/MervaleScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "metalmania": {
+  "format": "glyphs",
+  "path": "sources/MetalMania-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "metamorphous": {
+  "format": "glyphspackage",
+  "path": "sources/Metamorphous.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "metrophobic": {
+  "format": "glyphs",
+  "path": "sources/Metrophobic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "metropolitanline": {
+  "format": "glyphs",
+  "path": "sources/MetropolitanLine.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "micro5": {
+  "format": "glyphs",
+  "path": "sources/Micro5.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "milonga": {
+  "format": "glyphs",
+  "path": "sources/Milonga-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "miltonian": {
+  "format": "glyphs",
+  "path": "sources/Miltonian-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "miltoniantattoo": {
+  "format": "glyphs",
+  "path": "sources/MiltonianTattoo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "miniver": {
+  "format": "glyphs",
+  "path": "sources/Miniver-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mirandasans": {
+  "format": "glyphs",
+  "path": "sources/MirandaSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/MirandaSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "missfajardose": {
+  "format": "glyphs",
+  "path": "sources/MissFajardose-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "moderustic": {
+  "format": "glyphs",
+  "path": "sources/Moderustic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mohave": {
+  "format": "glyphs",
+  "path": "sources/Mohave.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Mohave-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "momosignature": {
+  "format": "glyphs",
+  "path": "sources/MomoSignature.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "momotrustdisplay": {
+  "format": "glyphs",
+  "path": "sources/MomoTrustDisplay.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "momotrustsans": {
+  "format": "glyphs",
+  "path": "sources/MomoTrustSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "monasans": {
+  "format": "glyphspackage",
+  "path": "sources/MonaSans.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "monda": {
+  "format": "glyphs",
+  "path": "sources/Monda.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "monoton": {
+  "format": "glyphs",
+  "path": "sources/Monoton-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "monsieurladoulaise": {
+  "format": "glyphs",
+  "path": "sources/MonsieurLaDoulaise-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montaga": {
+  "format": "glyphs",
+  "path": "sources/Montaga-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montecarlo": {
+  "format": "glyphs",
+  "path": "sources/MonteCarloPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "montenegringothicone": {
+  "format": "glyphs",
+  "path": "sources/MontenegrinGothicOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montserrat": {
+  "format": "glyphs",
+  "path": "sources/Montserrat.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Montserrat-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montserratalternates": {
+  "format": "glyphs",
+  "path": "sources/Montserrat.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Montserrat-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montserratsubrayada": {
+  "format": "glyphs",
+  "path": "sources/Montserrat.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Montserrat-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "montserratunderline": {
+  "format": "glyphs",
+  "path": "sources/Montserrat.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Montserrat-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "moolahlah": {
+  "format": "glyphs",
+  "path": "sources/MooLahLah.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "mooli": {
+  "format": "glyphs",
+  "path": "sources/Mooli.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "moondance": {
+  "format": "glyphs",
+  "path": "sources/MoonDancePro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "mountainsofchristmas": {
+  "format": "glyphs",
+  "path": "sources/MountainsofChristmas-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/MountainsofChristmas-Bold.glyphs",
+   "sources/MountainsofChristmas-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "mousememoirs": {
+  "format": "glyphs",
+  "path": "sources/MouseMemoirs-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mozillaheadline": {
+  "format": "glyphs",
+  "path": "sources/MozillaHeadline.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mozillatext": {
+  "format": "glyphs",
+  "path": "sources/MozillaText.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mrbedfort": {
+  "format": "glyphs",
+  "path": "sources/MrBedfort-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mrdafoe": {
+  "format": "glyphs",
+  "path": "sources/MrDafoe-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mrdehaviland": {
+  "format": "glyphs",
+  "path": "sources/MrDeHaviland-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mrssaintdelafield": {
+  "format": "glyphs",
+  "path": "sources/MrsSaintDelafield-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mrssheppards": {
+  "format": "glyphs",
+  "path": "sources/MrsSheppards-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "msmadi": {
+  "format": "glyphs",
+  "path": "sources/MsMadi.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "mulish": {
+  "format": "glyphs",
+  "path": "sources/Mulish.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Mulish-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "museomoderno": {
+  "format": "glyphs",
+  "path": "sources/MuseoModerno.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/MuseoModerno-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "mysoul": {
+  "format": "glyphs",
+  "path": "sources/MySoul.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "mysteryquest": {
+  "format": "glyphs",
+  "path": "sources/MysteryQuest-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "natasans": {
+  "format": "glyphs",
+  "path": "NataSans.glyphs",
+  "italic": null,
+  "config": "config.yaml",
+  "verified": null
+ },
+ "nationalpark": {
+  "format": "glyphs",
+  "path": "sources/NationalPark.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "neonderthaw": {
+  "format": "glyphs",
+  "path": "sources/NeonDerThaw.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "nevermind": {
+  "format": "glyphs",
+  "path": "sources/Nevermind.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "newamsterdam": {
+  "format": "glyphs",
+  "path": "sources/NewAmsterdam.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "newrocker": {
+  "format": "glyphs",
+  "path": "sources/NewRocker-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "niconne": {
+  "format": "glyphs",
+  "path": "sources/Niconne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "nixieone": {
+  "format": "glyphs",
+  "path": "sources/NixieOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "norican": {
+  "format": "glyphs",
+  "path": "sources/Norican.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "notable": {
+  "format": "glyphs",
+  "path": "sources/Notable.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "nothingyoucoulddo": {
+  "format": "glyphs",
+  "path": "sources/NothingYouCouldDo.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "notoserifhentaigana": {
+  "format": "glyphspackage",
+  "path": "sources/NotoSerifHentaigana.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "notoserifottomansiyaq": {
+  "format": "glyphs",
+  "path": "sources/NotoSerifOttomanSiyaq.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novacut": {
+  "format": "glyphs",
+  "path": "sources/NovaCut.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novaflat": {
+  "format": "glyphs",
+  "path": "sources/NovaFlat.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novaoval": {
+  "format": "glyphs",
+  "path": "sources/NovaOval.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novaround": {
+  "format": "glyphs",
+  "path": "sources/NovaRound.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novaslim": {
+  "format": "glyphs",
+  "path": "sources/NovaSlim.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "novasquare": {
+  "format": "glyphs",
+  "path": "sources/NovaSquare.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "numans": {
+  "format": "glyphs",
+  "path": "sources/Numans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "nunito": {
+  "format": "glyphs",
+  "path": "sources/Nunito.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "nunitosans": {
+  "format": "glyphs",
+  "path": "sources/NunitoSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/NunitoSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "oi": {
+  "format": "glyphs",
+  "path": "sources/Oi.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ojuju": {
+  "format": "glyphs",
+  "path": "sources/Ojuju.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ole": {
+  "format": "glyphs",
+  "path": "sources/Ole.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "oleoscript": {
+  "format": "glyphs",
+  "path": "sources/OleoScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/OleoScript-Bold.glyphs",
+   "sources/OleoScript-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "oleoscriptswashcaps": {
+  "format": "glyphs",
+  "path": "sources/OleoScriptSwashCaps-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/OleoScriptSwashCaps-Bold.glyphs",
+   "sources/OleoScriptSwashCaps-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "onest": {
+  "format": "glyphs",
+  "path": "sources/Onest.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ooohbaby": {
+  "format": "glyphs",
+  "path": "sources/OoohBaby.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "oranienbaum": {
+  "format": "glyphs",
+  "path": "sources/Oranienbaum-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "orbitron": {
+  "format": "glyphs",
+  "path": "sources/Orbitron.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "oregano": {
+  "format": "glyphs",
+  "path": "sources/Oregano-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Oregano-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "originalsurfer": {
+  "format": "glyphs",
+  "path": "sources/OriginalSurfer-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "oswald": {
+  "format": "glyphs",
+  "path": "sources/Oswald.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "outfit": {
+  "format": "glyphs",
+  "path": "sources/Outfit.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "overlocksc": {
+  "format": "glyphs",
+  "path": "sources/OverlockSC-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "overpass": {
+  "format": "designspace",
+  "path": "sources/Overpass.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Overpass-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "overpassmono": {
+  "format": "designspace",
+  "path": "sources/Overpass.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Overpass-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "overtherainbow": {
+  "format": "glyphs",
+  "path": "sources/OvertheRainbow.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "ovo": {
+  "format": "glyphs",
+  "path": "sources/Ovo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "paprika": {
+  "format": "glyphs",
+  "path": "sources/Paprika.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "parisienne": {
+  "format": "glyphs",
+  "path": "sources/Parisienne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "parkinsans": {
+  "format": "glyphs",
+  "path": "sources/Parkinsans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "passionsconflict": {
+  "format": "glyphs",
+  "path": "sources/PassionsConflict.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "pathwayextreme": {
+  "format": "glyphs",
+  "path": "sources/PathwayExtreme.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PathwayExtreme-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "patrickhand": {
+  "format": "glyphs",
+  "path": "sources/PatrickHand-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "patuaone": {
+  "format": "glyphs",
+  "path": "sources/PatuaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "paytoneone": {
+  "format": "glyphs",
+  "path": "sources/PaytoneOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "peralta": {
+  "format": "glyphs",
+  "path": "sources/Peralta-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "permanentmarker": {
+  "format": "glyphs",
+  "path": "sources/PermanentMarker-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "petemoss": {
+  "format": "glyphs",
+  "path": "sources/Petemoss.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "petitformalscript": {
+  "format": "glyphs",
+  "path": "sources/PetitFormalScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "philosopher": {
+  "format": "glyphs",
+  "path": "sources/Philosopher.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Philosopher-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "phudu": {
+  "format": "glyphs",
+  "path": "sources/Phudu.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "piedra": {
+  "format": "glyphs",
+  "path": "sources/Piedra-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "pinyonscript": {
+  "format": "glyphs",
+  "path": "sources/PinyonScript.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "pirataone": {
+  "format": "glyphs",
+  "path": "sources/PirataOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "pixelifysans": {
+  "format": "glyphs",
+  "path": "sources/PixelifySans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "platypi": {
+  "format": "glyphs",
+  "path": "sources/Platypi.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Platypi-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "playball": {
+  "format": "glyphs",
+  "path": "sources/Playball.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "playfair": {
+  "format": "glyphspackage",
+  "path": "sources/Playfair.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/Playfair-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "playfairdisplay": {
+  "format": "glyphs",
+  "path": "sources/PlayfairDisplay.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PlayfairDisplay-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "pliant": {
+  "format": "glyphs",
+  "path": "sources/Pliant.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Pliant-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "plusjakartasans": {
+  "format": "glyphs",
+  "path": "sources/PlusJakartaSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PlusJakartaSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "podkova": {
+  "format": "glyphs",
+  "path": "sources/Podkova.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "poetsenone": {
+  "format": "glyphs",
+  "path": "sources/PoetsenOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "poltawskinowy": {
+  "format": "glyphs",
+  "path": "sources/PoltawskiNowy.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PoltawskiNowy-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "pompiere": {
+  "format": "glyphs",
+  "path": "sources/Pompiere-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "pontanosans": {
+  "format": "glyphs",
+  "path": "sources/PontanoSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "portersansblock": {
+  "format": "glyphs",
+  "path": "sources/PorterSansBlock-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "portlligatsans": {
+  "format": "glyphs",
+  "path": "sources/PortLligatSans-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "portlligatslab": {
+  "format": "glyphs",
+  "path": "sources/PortLligatSlab-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "praise": {
+  "format": "glyphs",
+  "path": "sources/Praise-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "princesssofia": {
+  "format": "glyphs",
+  "path": "sources/PrincessSofia-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "prostoone": {
+  "format": "glyphs",
+  "path": "sources/ProstoOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ptsans": {
+  "format": "glyphs",
+  "path": "sources/PT_Sans-Web-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PT_Sans-Web-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/PT_Sans-Web-Bold.glyphs",
+   "sources/PT_Sans-Web-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "ptsanscaption": {
+  "format": "glyphs",
+  "path": "sources/PT_Sans-Caption-Web-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/PT_Sans-Caption-Web-Bold.glyphs",
+   "sources/PT_Sans-Caption-Web-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "ptsansnarrow": {
+  "format": "glyphs",
+  "path": "sources/PT_Sans-Narrow-Web-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/PT_Sans-Narrow-Web-Bold.glyphs",
+   "sources/PT_Sans-Narrow-Web-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "ptserif": {
+  "format": "glyphs",
+  "path": "sources/PT_Serif-Web-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PT_Serif-Web-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/PT_Serif-Web-Bold.glyphs",
+   "sources/PT_Serif-Web-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "ptserifcaption": {
+  "format": "glyphs",
+  "path": "sources/PT_Serif-Caption-Web-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/PT_Serif-Caption-Web-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "puppiesplay": {
+  "format": "glyphs",
+  "path": "sources/PuppiesPlay.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "puritan": {
+  "format": "glyphs",
+  "path": "sources/Puritan-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Puritan-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Puritan-Bold.glyphs",
+   "sources/Puritan-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "purplepurse": {
+  "format": "glyphs",
+  "path": "sources/PurplePurse-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "quando": {
+  "format": "glyphs",
+  "path": "sources/Quando-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "quantico": {
+  "format": "glyphs",
+  "path": "sources/Quantico-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Quantico-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Quantico-Bold.glyphs",
+   "sources/Quantico-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "quattrocento": {
+  "format": "glyphs",
+  "path": "sources/Quattrocento-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Quattrocento-Bold.glyphs",
+   "sources/Quattrocento-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "quattrocentosans": {
+  "format": "glyphs",
+  "path": "sources/QuattrocentoSans-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/QuattrocentoSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/QuattrocentoSans-Bold.glyphs",
+   "sources/QuattrocentoSans-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "questrial": {
+  "format": "glyphspackage",
+  "path": "sources/Questrial.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "quintessential": {
+  "format": "glyphs",
+  "path": "sources/Quintessential-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "qwigley": {
+  "format": "glyphs",
+  "path": "sources/Qwigley.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "qwitchergrypen": {
+  "format": "glyphs",
+  "path": "sources/QwitcherGrypenPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "racingsansone": {
+  "format": "glyphs",
+  "path": "sources/RacingSansOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "radiocanada": {
+  "format": "glyphs",
+  "path": "sources/RadioCanada.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/RadioCanada-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "radiocanadabig": {
+  "format": "glyphs",
+  "path": "sources/RadioCanadaBig.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/RadioCanadaBig-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rambla": {
+  "format": "glyphs",
+  "path": "sources/Rambla-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rambla-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Rambla-Bold.glyphs",
+   "sources/Rambla-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "rammettoone": {
+  "format": "glyphs",
+  "path": "sources/Rammetto.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ranchers": {
+  "format": "glyphs",
+  "path": "sources/Ranchers-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rancho": {
+  "format": "glyphs",
+  "path": "sources/Rancho-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "reeniebeanie": {
+  "format": "glyphs",
+  "path": "sources/ReenieBeanie.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "rem": {
+  "format": "glyphs",
+  "path": "sources/REM.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/REM-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rethinksans": {
+  "format": "glyphs",
+  "path": "sources/RethinkSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/RethinkSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "revalia": {
+  "format": "glyphs",
+  "path": "sources/Revalia-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ribeye": {
+  "format": "glyphs",
+  "path": "sources/Ribeye-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "risque": {
+  "format": "glyphs",
+  "path": "sources/Risque-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "roadrage": {
+  "format": "glyphs",
+  "path": "sources/RoadRage.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "robotoflex": {
+  "format": "designspace",
+  "path": "sources/RobotoFlex.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "robotomono": {
+  "format": "designspace",
+  "path": "sources/RobotoMono.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/RobotoMono-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "robotoserif": {
+  "format": "designspace",
+  "path": "sources/RobotoSerif.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/RobotoSerif-Italic.designspace"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "robotoslab": {
+  "format": "glyphs",
+  "path": "sources/RobotoSlab.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rochester": {
+  "format": "glyphs",
+  "path": "sources/Rochester-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rocksalt": {
+  "format": "glyphs",
+  "path": "sources/RockSalt-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rokkitt": {
+  "format": "glyphs",
+  "path": "sources/Rokkitt.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rokkitt-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "romanesco": {
+  "format": "glyphs",
+  "path": "sources/Romanesco-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rosario": {
+  "format": "glyphs",
+  "path": "sources/Rosario.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rosario-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rosarivo": {
+  "format": "glyphs",
+  "path": "sources/Rosarivo-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rosarivo-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rougescript": {
+  "format": "glyphs",
+  "path": "sources/RougeScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "rubik": {
+  "format": "glyphs",
+  "path": "sources/Rubik.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rubik-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rubikone": {
+  "format": "glyphs",
+  "path": "sources/Rubik.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Rubik-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ruda": {
+  "format": "designspace",
+  "path": "sources/Ruda.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rufina": {
+  "format": "glyphs",
+  "path": "sources/Rufina-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Rufina-Bold.glyphs",
+   "sources/Rufina-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "rugeboogie": {
+  "format": "glyphs",
+  "path": "sources/RugeBoogiePro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "ruluko": {
+  "format": "glyphs",
+  "path": "sources/Ruluko-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "rumraisin": {
+  "format": "glyphs",
+  "path": "sources/RumRaisin-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "russoone": {
+  "format": "glyphs",
+  "path": "sources/RussoOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ruthie": {
+  "format": "glyphs",
+  "path": "sources/Ruthie.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "sail": {
+  "format": "glyphs",
+  "path": "sources/Sail-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sairastencil": {
+  "format": "glyphs",
+  "path": "sources/SairaStencil.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SairaStencil-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "salsa": {
+  "format": "glyphs",
+  "path": "sources/Salsa-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sancreek": {
+  "format": "glyphs",
+  "path": "sources/Sancreek.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sankofadisplay": {
+  "format": "glyphs",
+  "path": "sources/Sankofa.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sansation": {
+  "format": "glyphs",
+  "path": "sources/Sansation-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Sansation-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Sansation-Bold.glyphs",
+   "sources/Sansation-Light.glyphs",
+   "sources/Sansation-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "sansitaone": {
+  "format": "glyphs",
+  "path": "sources/SansitaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sassyfrass": {
+  "format": "glyphs",
+  "path": "sources/SassyFrass.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "satisfy": {
+  "format": "glyphs",
+  "path": "sources/Satisfy-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "savate": {
+  "format": "glyphs",
+  "path": "sources/Savate.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Savate-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "schibstedgrotesk": {
+  "format": "glyphs",
+  "path": "sources/SchibstedGrotesk.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SchibstedGrotesk-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "schoolbell": {
+  "format": "glyphs",
+  "path": "sources/Schoolbell-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "scoutiesans": {
+  "format": "glyphs",
+  "path": "sources/Scoutie-Sans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Scoutie-Sans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "seaweedscript": {
+  "format": "glyphs",
+  "path": "sources/SeaweedScript-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sedan": {
+  "format": "glyphs",
+  "path": "sources/Sedan-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Sedan-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sedansc": {
+  "format": "glyphs",
+  "path": "sources/Sedan-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Sedan-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sedgwickave": {
+  "format": "glyphs",
+  "path": "sources/Sedgwick-Ave.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sedgwickavedisplay": {
+  "format": "glyphs",
+  "path": "sources/Sedgwick-Ave.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sekuya": {
+  "format": "glyphs",
+  "path": "sources/Sekuya.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sendflowers": {
+  "format": "glyphs",
+  "path": "sources/SendFlowers.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "seymourone": {
+  "format": "glyphs",
+  "path": "sources/SeymourOne.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "shadowsintolighttwo": {
+  "format": "glyphs",
+  "path": "sources/ShadowsIntoLightTwo-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "shalimar": {
+  "format": "glyphs",
+  "path": "sources/Shalimar.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "shanti": {
+  "format": "glyphs",
+  "path": "sources/Shanti.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "share": {
+  "format": "glyphs",
+  "path": "sources/Share-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Share-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Share-Bold.glyphs",
+   "sources/Share-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "shojumaru": {
+  "format": "glyphs",
+  "path": "sources/Shojumaru-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "shortstack": {
+  "format": "glyphs",
+  "path": "sources/ShortStack-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "signika": {
+  "format": "glyphs",
+  "path": "sources/Signika.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "signikanegative": {
+  "format": "designspace",
+  "path": "sources/Signika.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "signikanegativesc": {
+  "format": "glyphs",
+  "path": "sources/Signika.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "signikasc": {
+  "format": "glyphs",
+  "path": "sources/Signika.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "silkscreen": {
+  "format": "glyphs",
+  "path": "sources/Silkscreen.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sistype": {
+  "format": "glyphs",
+  "path": "sources/Sistype.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Sistype-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sixcaps": {
+  "format": "glyphs",
+  "path": "sources/SixCaps.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "skranji": {
+  "format": "glyphs",
+  "path": "sources/Skranji-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Skranji-Bold.glyphs",
+   "sources/Skranji-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "slackey": {
+  "format": "glyphs",
+  "path": "sources/Slackey-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "smooch": {
+  "format": "glyphs",
+  "path": "sources/SmoochPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "smoochsans": {
+  "format": "glyphs",
+  "path": "sources/SmoochSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "snpro": {
+  "format": "glyphspackage",
+  "path": "sources/SNPro.glyphspackage",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sofadione": {
+  "format": "glyphs",
+  "path": "sources/SofadiOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sofia": {
+  "format": "glyphs",
+  "path": "sources/Sofia-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sometypemono": {
+  "format": "glyphs",
+  "path": "sources/SometypeMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SometypeMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sonsieone": {
+  "format": "glyphs",
+  "path": "sources/SonsieOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "sourgummy": {
+  "format": "glyphs",
+  "path": "sources/SourGummy.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SourGummy-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "spacemono": {
+  "format": "glyphs",
+  "path": "sources/SpaceMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SpaceMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "specialgothic": {
+  "format": "glyphs",
+  "path": "sources/SpecialGothic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "specialgothiccondensedone": {
+  "format": "glyphs",
+  "path": "sources/SpecialGothic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "specialgothicexpandedone": {
+  "format": "glyphs",
+  "path": "sources/SpecialGothic.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "spectral": {
+  "format": "designspace",
+  "path": "sources/Spectral.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Spectral-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "spectralsc": {
+  "format": "designspace",
+  "path": "sources/Spectral.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/Spectral-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "spicyrice": {
+  "format": "glyphs",
+  "path": "sources/SpicyRice-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "spirax": {
+  "format": "glyphs",
+  "path": "sources/Spirax-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "splash": {
+  "format": "glyphs",
+  "path": "sources/Splash.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "splinesans": {
+  "format": "glyphs",
+  "path": "sources/SplineSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "splinesansmono": {
+  "format": "glyphs",
+  "path": "sources/SplineSansMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SplineSansMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "squadaone": {
+  "format": "glyphs",
+  "path": "sources/SquadaOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "squarepeg": {
+  "format": "glyphs",
+  "path": "sources/SquarePeg.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "stalemate": {
+  "format": "glyphs",
+  "path": "sources/Stalemate-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "stalinistone": {
+  "format": "glyphs",
+  "path": "sources/StalinistOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "stintultracondensed": {
+  "format": "glyphs",
+  "path": "sources/StintUltraCondensed-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "stintultraexpanded": {
+  "format": "glyphs",
+  "path": "sources/StintUltraExpanded-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": true
+ },
+ "storyscript": {
+  "format": "glyphs",
+  "path": "sources/StoryScript.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "strichpunktsans": {
+  "format": "glyphs",
+  "path": "sources/StrichpunktSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "strong": {
+  "format": "glyphs",
+  "path": "sources/Strong-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "stylescript": {
+  "format": "glyphs",
+  "path": "sources/StyleScript-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "sunshiney": {
+  "format": "glyphs",
+  "path": "sources/Sunshiney-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "suse": {
+  "format": "glyphs",
+  "path": "sources/SUSE.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SUSE-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "susemono": {
+  "format": "glyphs",
+  "path": "sources/SUSE.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/SUSE-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "swankyandmoomoo": {
+  "format": "glyphs",
+  "path": "sources/SwankyandMooMoo.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "tacone": {
+  "format": "glyphs",
+  "path": "sources/Tac.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "tagesschrift": {
+  "format": "glyphs",
+  "path": "sources/Tagesschrift.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "tapestry": {
+  "format": "glyphs",
+  "path": "sources/Tapestry.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "teachers": {
+  "format": "glyphs",
+  "path": "sources/Teachers.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Teachers-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "tektur": {
+  "format": "designspace",
+  "path": "sources/UFO/Tektur.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "textmeone": {
+  "format": "glyphs",
+  "path": "sources/TextMeOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "texturina": {
+  "format": "glyphs",
+  "path": "sources/Texturina.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Texturina-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "thegirlnextdoor": {
+  "format": "glyphs",
+  "path": "sources/TheGirlNextDoor.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "thenautigal": {
+  "format": "glyphs",
+  "path": "sources/TheNautigalPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "tiktoksans": {
+  "format": "designspace",
+  "path": "sources/TikTokSans.designspace",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "tinos": {
+  "format": "glyphs",
+  "path": "sources/Tinos-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Tinos-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Tinos-Bold.glyphs",
+   "sources/Tinos-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "titanone": {
+  "format": "glyphs",
+  "path": "sources/TitanOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "titilliumweb": {
+  "format": "glyphs",
+  "path": "sources/TitilliumWeb-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/TitilliumWeb-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/TitilliumWeb-Black.glyphs",
+   "sources/TitilliumWeb-Bold.glyphs",
+   "sources/TitilliumWeb-Light.glyphs",
+   "sources/TitilliumWeb-Regular.glyphs",
+   "sources/TitilliumWeb-SemiBold.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "tradewinds": {
+  "format": "glyphs",
+  "path": "sources/TradeWinds-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "trochut": {
+  "format": "glyphs",
+  "path": "sources/Trochut-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Trochut-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Trochut-Bold.glyphs",
+   "sources/Trochut-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "tulpenone": {
+  "format": "glyphs",
+  "path": "sources/TulpenOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "twinklestar": {
+  "format": "glyphs",
+  "path": "sources/TwinkleStar-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "ubuntusans": {
+  "format": "designspace",
+  "path": "sources/UbuntuSans.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/UbuntuSans-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ubuntusansmono": {
+  "format": "designspace",
+  "path": "sources/UbuntuSansMono.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/UbuntuSansMono-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "uncialantiqua": {
+  "format": "glyphs",
+  "path": "sources/UncialAntiqua-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "underdog": {
+  "format": "glyphs",
+  "path": "sources/Underdog-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "unifrakturcook": {
+  "format": "glyphs",
+  "path": "sources/UnifrakturCook-Bold.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "unkempt": {
+  "format": "glyphs",
+  "path": "sources/Unkempt-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Unkempt-Bold.glyphs",
+   "sources/Unkempt-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "updock": {
+  "format": "glyphs",
+  "path": "sources/Updock-Pro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "urbanist": {
+  "format": "glyphs",
+  "path": "sources/Urbanist.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "valleysans": {
+  "format": "glyphspackage",
+  "path": "sources/ValleySans.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/ValleySans-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "varelaround": {
+  "format": "glyphs",
+  "path": "sources/VarelaRound.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "vendsans": {
+  "format": "glyphs",
+  "path": "sources/VendSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/VendSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "victormono": {
+  "format": "glyphs",
+  "path": "sources/VictorMono.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/VictorMono-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "vidaloka": {
+  "format": "glyphs",
+  "path": "source/Vidaloka.glyphs",
+  "italic": null,
+  "config": "source/config.yaml",
+  "verified": null
+ },
+ "vinasans": {
+  "format": "glyphs",
+  "path": "sources/Vina Sans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "voces": {
+  "format": "glyphs",
+  "path": "sources/Voces.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "volkhov": {
+  "format": "glyphs",
+  "path": "sources/Volkhov-Regular.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Volkhov-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/Volkhov-Bold.glyphs",
+   "sources/Volkhov-Regular.glyphs"
+  ],
+  "weights_compatible": false,
+  "weights_error": "the per-weight sources are not interpolation-compatible"
+ },
+ "voltaire": {
+  "format": "glyphs",
+  "path": "sources/Voltaire.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "vujahdayscript": {
+  "format": "glyphs",
+  "path": "sources/VujahDayPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "walterturncoat": {
+  "format": "glyphs",
+  "path": "sources/WalterTurncoat-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "waterbrush": {
+  "format": "glyphs",
+  "path": "sources/WaterBrush.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "waterfall": {
+  "format": "glyphs",
+  "path": "sources/WaterfallPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "wendyone": {
+  "format": "glyphs",
+  "path": "sources/WendyOne-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "whisper": {
+  "format": "glyphs",
+  "path": "sources/Whisper.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "windsong": {
+  "format": "glyphs",
+  "path": "sources/WindSongPro.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "winkyrough": {
+  "format": "glyphspackage",
+  "path": "sources/WinkyRough.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/WinkyRough-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "winkysans": {
+  "format": "glyphspackage",
+  "path": "sources/WinkySans.glyphspackage",
+  "italic": {
+   "format": "glyphspackage",
+   "path": "sources/WinkySans-Italic.glyphspackage"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "wireone": {
+  "format": "glyphs",
+  "path": "sources/WireOne.glyphs",
+  "italic": null,
+  "config": "sources/builder.yaml",
+  "verified": null
+ },
+ "wittgenstein": {
+  "format": "glyphs",
+  "path": "sources/Wittgenstein.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Wittgenstein-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "wixmadefordisplay": {
+  "format": "designspace",
+  "path": "sources/WixMadeforDisplay.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/WixMadeforText-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/WixMadeforDisplay.designspace",
+   "sources/WixMadeforText.designspace"
+  ],
+  "weights_compatible": false,
+  "weights_error": "sources/WixMadeforDisplay.designspace has several masters; can't combine per-weight files"
+ },
+ "wixmadefortext": {
+  "format": "designspace",
+  "path": "sources/WixMadeforDisplay.designspace",
+  "italic": {
+   "format": "designspace",
+   "path": "sources/WixMadeforText-Italic.designspace"
+  },
+  "config": "sources/config.yaml",
+  "verified": null,
+  "weights": [
+   "sources/WixMadeforDisplay.designspace",
+   "sources/WixMadeforText.designspace"
+  ],
+  "weights_compatible": false,
+  "weights_error": "sources/WixMadeforDisplay.designspace has several masters; can't combine per-weight files"
+ },
+ "worksans": {
+  "format": "glyphs",
+  "path": "sources/WorkSans.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/WorkSans-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "xmind": {
+  "format": "glyphs",
+  "path": "sources/Xmind.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "yanonekaffeesatz": {
+  "format": "glyphs",
+  "path": "sources/YanoneKaffeesatz.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "yesteryear": {
+  "format": "glyphs",
+  "path": "sources/Yesteryear-Regular.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "youngserif": {
+  "format": "glyphs",
+  "path": "sources/Young-Serif.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ysabeau": {
+  "format": "glyphs",
+  "path": "sources/Ysabeau.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Ysabeau-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ysabeauinfant": {
+  "format": "glyphs",
+  "path": "sources/Ysabeau.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Ysabeau-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ysabeauoffice": {
+  "format": "glyphs",
+  "path": "sources/Ysabeau.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Ysabeau-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "ysabeausc": {
+  "format": "glyphs",
+  "path": "sources/Ysabeau.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/Ysabeau-Italic.glyphs"
+  },
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "yuyu": {
+  "format": "glyphs",
+  "path": "sources/Yuyu.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "yuyushort": {
+  "format": "glyphs",
+  "path": "sources/Yuyu.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "zalandosans": {
+  "format": "glyphs",
+  "path": "sources/ZalandoSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "zalandosansexpanded": {
+  "format": "glyphs",
+  "path": "sources/ZalandoSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "zalandosanssemiexpanded": {
+  "format": "glyphs",
+  "path": "sources/ZalandoSans.glyphs",
+  "italic": null,
+  "config": "sources/config.yaml",
+  "verified": null
+ },
+ "zendots": {
+  "format": "glyphs",
+  "path": "sources/ZenDots.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "zenloop": {
+  "format": "glyphs",
+  "path": "sources/ZenLoop.glyphs",
+  "italic": {
+   "format": "glyphs",
+   "path": "sources/ZenLoopItalic.glyphs"
+  },
+  "config": "sources/config.yml",
+  "verified": null
+ },
+ "zentokyozoo": {
+  "format": "glyphs",
+  "path": "sources/TokyoZoo.glyphs",
+  "italic": null,
+  "config": "sources/config.yml",
+  "verified": null
+ }
+}

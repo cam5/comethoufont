@@ -11,7 +11,7 @@ STATIC = [{"op": "axes.limit", "args": {"limits": {"opsz": 72, "SOFT": 100, "WON
 
 @pytest.fixture(scope="module")
 def pair():
-    r = rcp.new("fraunces", "Amberlow", STATIC)
+    r = rcp.new("fraunces", "Amberlow", STATIC, single_weight=True)
     c = B.build(r)
     ref = B.build(checks.ref_recipe(r))
     return r, c, ref
@@ -115,7 +115,7 @@ def test_collision_caught(pair):
 
 def test_max_tracking_is_uniform():
     """Tracking at the limit changes every advance by the same amount: sidebearings stay matched."""
-    r = rcp.new("fraunces", "Amberlow", STATIC + [{"op": "spacing.track", "args": {"units_per_1000": -80}}])
+    r = rcp.new("fraunces", "Amberlow", STATIC + [{"op": "spacing.track", "args": {"units_per_1000": -80}}], single_weight=True)
     c, ref = B.build(r), B.build(checks.ref_recipe(r))
     s = checks.run_invariants(c.font, ref.font, "Fraunces", [], only=["sidebearings"])["checks"][0]
     assert s["status"] == "pass" and s["data"]["advance_deltas"] == [-160]

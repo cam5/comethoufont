@@ -47,8 +47,9 @@ def ref_recipe(r: dict) -> dict:
     rr = copy.deepcopy(r)
     if any(get(o["op"], o.get("v", 1)).tier >= 1 for o in r["ops"]):
         rr["base"]["build_from"] = "upstream"  # compare against the unmodified sources, built the same way
-    rr["ops"] = [o for o in rr["ops"] if o["op"] in ("axes.limit", "axes.unhide")]
+    rr["ops"] = [o for o in rr["ops"] if o["op"] in ("axes.synthesize_weight", "axes.limit", "axes.unhide")]
     rr["ops"].append({"op": "names.rename", "v": 1, "args": {"family": "Reference Build"}})
+    rr["outputs"] = {**rr["outputs"], "italic": "none", "weights": "single"}  # a comparison, not a deliverable
     rr["name"] = {"family": "Reference Build"}
     return rr
 

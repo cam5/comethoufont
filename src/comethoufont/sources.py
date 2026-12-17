@@ -19,7 +19,8 @@ class SourceError(RuntimeError):
 
 
 def _key(src: dict) -> str:
-    return hashlib.sha256(json.dumps({k: src[k] for k in ("repo", "commit", "path", "format")}, sort_keys=True).encode()).hexdigest()[:20]
+    return hashlib.sha256(json.dumps({k: src.get(k) for k in ("repo", "commit", "path", "format", "weights")},
+                                     sort_keys=True).encode()).hexdigest()[:20]
 
 
 def source_info(base_key: str) -> dict | None:
@@ -58,13 +59,23 @@ def prepare(src: dict) -> Path:
     if root.exists():
         shutil.rmtree(root)
     root.mkdir(parents=True)
-    if src["format"] == "glyphs":
+    if src.get("weights"):
+        ds_path = _combine_weights(src, root)
+    elif src["format"] == "glyphs":
         data = fetch.get_bytes(src["repo"], src["commit"], src["path"])
         gpath = root / Path(src["path"]).name
         gpath.write_bytes(data)
         import glyphsLib
         ds_path = root / "ufo" / (gpath.stem + ".designspace")
         glyphsLib.build_masters(str(gpath), str(root / "ufo"), designspace_path=str(ds_path), minimal=True, generate_GDEF=True)
+    elif src["format"] == "glyphspackage":  # a folder: sparse-clone just it
+        _sparse_clone(src["repo"], src["commit"], src["path"], root / "git")
+        pkg = root / "git" / src["path"]
+        if not pkg.exists():
+            raise SourceError(f"{src['path']} not found after sparse clone")
+        import glyphsLib
+        ds_path = root / "ufo" / (pkg.stem + ".designspace")
+        glyphsLib.build_masters(str(pkg), str(root / "ufo"), designspace_path=str(ds_path), minimal=True, generate_GDEF=True)
     elif src["format"] == "designspace":
         sub = str(Path(src["path"]).parent)
         _sparse_clone(src["repo"], src["commit"], sub, root / "git")
@@ -75,6 +86,56 @@ def prepare(src: dict) -> Path:
         raise SourceError(f"unknown source format {src['format']!r}")
     done.write_text(str(ds_path))
     return ds_path
+
+
+_WEIGHT_WORDS = [("extralight", 200), ("ultralight", 200), ("semibold", 600), ("demibold", 600), ("extrabold", 800),
+                 ("ultrabold", 800), ("hairline", 100), ("thin", 100), ("light", 300), ("regular", 400), ("book", 400),
+                 ("medium", 500), ("bold", 700), ("black", 900), ("heavy", 900)]
+
+
+def _weight_from_name(stem: str) -> int | None:
+    """Weight from a per-weight source file name (Lato-SemiBold -> 600). Longest words are tried first."""
+    s = stem.lower().replace("-", "").replace("_", "").replace(" ", "")
+    for word, w in _WEIGHT_WORDS:
+        if word in s:
+            return w
+    return None
+
+
+def _combine_weights(src: dict, root: Path) -> Path:
+    """Families that ship one source file per weight (Lato-Light.glyphs, Lato-Regular.glyphs, ...):
+    convert each, place them on a wght axis by weight class, and require interpolation compatibility."""
+    from fontTools.designspaceLib import AxisDescriptor, DesignSpaceDocument, SourceDescriptor
+    import ufoLib2
+    from fontmake.compatibility import CompatibilityChecker
+    ufos = []
+    for p in src["weights"]:
+        one = prepare({k: v for k, v in src.items() if k != "weights"} | {"path": p})
+        ds1 = DesignSpaceDocument.fromfile(str(one))
+        default = ds1.findDefault() or ds1.sources[0]
+        if len({s.path for s in ds1.sources}) > 1:
+            raise SourceError(f"{p} has several masters; can't combine per-weight files")
+        f = ufoLib2.Font.open(default.path)
+        ufos.append((_weight_from_name(Path(p).stem) or int(f.info.openTypeOS2WeightClass or 400), default.path, f))
+    ufos.sort(key=lambda x: x[0])
+    weights = [w for w, _, _ in ufos]
+    if len(set(weights)) != len(weights):
+        raise SourceError(f"duplicate weight classes {weights}")
+    if not CompatibilityChecker([f for _, _, f in ufos]).check():
+        raise SourceError("the per-weight sources are not interpolation-compatible")
+    ds = DesignSpaceDocument()
+    ax = AxisDescriptor()
+    ax.tag, ax.name, ax.minimum, ax.maximum = "wght", "Weight", weights[0], weights[-1]
+    ax.default = min(weights, key=lambda w: abs(w - 400))
+    ds.addAxis(ax)
+    for w, path, f in ufos:
+        sd = SourceDescriptor()
+        sd.path, sd.location = path, {"Weight": w}
+        sd.familyName, sd.styleName = f.info.familyName, f.info.styleName
+        ds.addSource(sd)
+    out = root / "combined.designspace"
+    ds.write(str(out))
+    return out
 
 
 def working_copy(ds_path: Path) -> Path:
