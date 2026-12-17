@@ -18,7 +18,7 @@ Principles:
 ## 0. Setup (every session)
 
 ```bash
-pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.2.0"
+pip install -q "comethoufont @ git+https://github.com/cam5/comethoufont@v0.3.0"
 comethoufont doctor
 ```
 If `ok` is false, report which check failed and stop. Fonts download on demand from
@@ -92,10 +92,32 @@ their note and make the change it asks for in the recipe yourself (for example "
 lower `SOFT`/`WONK`), then rebuild. Publish the single specimen the same way. Repeat until they're
 happy. Add `--pin` when they want axes other than weight fixed.
 
+## 4b. Outline edits (Tier 1)  (checkpoint: ask "want to go further than settings?")
+
+Tier 0 picks settings inside a font's design space; a type person would still recognise the base.
+Tier 1 changes the **outlines** in the upstream sources (every master), then compiles them with
+fontmake. That's what makes the result its own face. Only bases with `"tier1": true` in
+`comethoufont bases` support it (Fraunces, Bricolage Grotesque, Commissioner today).
+
+```bash
+pip install -q "comethoufont[sources] @ git+https://github.com/cam5/comethoufont@v0.3.0"   # adds fontmake
+```
+Outline ops go **before** Tier 0 ops, and `outline.round_corners` goes **last** among them:
+- `outline.weight {x, y}`: stems (x) and horizontals (y), as fractions of the master's own stroke. `y>0` lowers contrast (friendlier, sturdier); `y<0` raises it. Range −0.5..0.8.
+- `outline.width {factor}`: condense or extend while keeping stem weight. 0.7..1.35.
+- `outline.xheight {factor}`: taller or shorter lowercase; ascenders keep their tops, accents follow. 0.85..1.25.
+- `spacing.scale {factor}`: proportional re-spacing (sidebearings and kerning). 0.5..1.6.
+- `outline.round_corners {radius, which}`: soft corners and terminals; radius in 1/1000 em (2..120); `which` all, convex or concave.
+
+A build takes 15–60 s (fontmake, every master). `check` compares the font with the **unmodified
+sources built the same way**. Look closely at `shape_drift`: a letter that changed much more than
+the others is usually a bug, not a style. Always look at a proof at display size
+(`comethoufont proof … --var wght=700`) before showing a Tier 1 candidate.
+
 ## 5. Final checks, then deliver
 
 ```bash
-pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.2.0"   # once
+pip install -q "comethoufont[qa] @ git+https://github.com/cam5/comethoufont@v0.3.0"   # once
 comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 ```
 - `fail` blocks delivery. `fontbakery` reports only checks that are **worse than the base**; upstream issues are listed as inherited and don't block.
@@ -126,5 +148,5 @@ comethoufont check final.recipe.json --fontbakery --diff -o build/checks
 |---|---|
 | Building anything | `doctor.ok` |
 | Every build | licence check (GF copy + upstream + name table agree; allowlisted; RFN-free name) runs inside the build |
-| Showing a grid | each candidate builds and passes invariants (stems, overshoot, sidebearings, contours, extrema, composites, kerning collisions, vertical metrics, variation corners, names); you looked at the proofs |
+| Showing a grid | each candidate builds and passes invariants (stems, overshoot, sidebearings, contours, extrema, composites, kerning collisions, vertical metrics, variation corners, shape drift, names); you looked at the proofs |
 | Delivering | `check --fontbakery` has no `fail`; specimen within budget; licence and attribution present (the builder enforces this) |

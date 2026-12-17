@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "comethoufont"
-version = "0.2.0"
+version = "0.3.0"
 description = "Vibe brief to custom typeface, by modifying open-licensed fonts. Recipes, specimens, proofs."
 readme = "README.md"
 license = "Apache-2.0"
@@ -14,6 +14,7 @@ dependencies = [
   "uharfbuzz>=0.45",
   "skia-python>=87",
   "certifi",
+  "numpy",
 ]
 
 [project.optional-dependencies]
@@ -30,3 +31,5 @@ packages = ["src/comethoufont"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+markers = ["slow: builds from upstream sources with fontmake"]

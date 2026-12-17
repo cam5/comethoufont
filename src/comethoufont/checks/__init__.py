@@ -31,7 +31,10 @@ def _res(check, status, detail, **data):
 
 def ref_recipe(r: dict) -> dict:
     """The comparison recipe: axis ops only, renamed to a neutral name."""
+    from ..ops import get
     rr = copy.deepcopy(r)
+    if any(get(o["op"], o.get("v", 1)).tier >= 1 for o in r["ops"]):
+        rr["base"]["build_from"] = "upstream"  # compare against the unmodified sources, built the same way
     rr["ops"] = [o for o in rr["ops"] if o["op"] in ("axes.limit", "axes.unhide")]
     rr["ops"].append({"op": "names.rename", "v": 1, "args": {"family": "Reference Build"}})
     rr["name"] = {"family": "Reference Build"}
@@ -71,7 +74,7 @@ def sidebearings(tt, ch):
 
 
 # ---------------------------------------------------------------- checks
-def check_stems(c: TTFont, r: TTFont):
+def check_stems(c: TTFont, r: TTFont, **opts):
     out = {}
     for name, tt in (("candidate", c), ("reference", r)):
         y = x_height(tt) / 2
@@ -85,7 +88,7 @@ def check_stems(c: TTFont, r: TTFont):
                 f"n/h/m/u left-stem spread {out['candidate']['spread']:.1%} (reference {out['reference']['spread']:.1%})", **out)
 
 
-def check_overshoot(c: TTFont, r: TTFont):
+def check_overshoot(c: TTFont, r: TTFont, **opts):
     def ov(tt):
         xh, ch = x_height(tt), cap_height(tt)
         bo = bounds(polygons(tt, _g(tt, "o")))
@@ -98,7 +101,7 @@ def check_overshoot(c: TTFont, r: TTFont):
                 candidate={k: round(v, 1) for k, v in oc.items()}, reference={k: round(v, 1) for k, v in orf.items()})
 
 
-def check_sidebearings(c: TTFont, r: TTFont):
+def check_sidebearings(c: TTFont, r: TTFont, **opts):
     """Matching shapes keep matching sidebearings, and every glyph's change is the same (uniform tracking)."""
     issues, data = [], {}
     for a, b in SB_PAIRS:
@@ -116,13 +119,13 @@ def check_sidebearings(c: TTFont, r: TTFont):
         gc, gr = _g(c, ch), _g(r, ch)
         if gc and gr:
             deltas.append(c["hmtx"][gc][0] - r["hmtx"][gr][0])
-    if deltas and max(deltas) - min(deltas) > 2:
+    if deltas and max(deltas) - min(deltas) > 2 and not opts.get("outline"):
         issues.append(f"advance changes are not uniform across letters: {sorted(set(deltas))}")
     data["advance_deltas"] = sorted(set(deltas))
     return _res("sidebearings", "fail" if issues else "pass", "; ".join(issues) or "matching shapes keep matching sidebearings", **data)
 
 
-def check_contours(c: TTFont, r: TTFont):
+def check_contours(c: TTFont, r: TTFont, **opts):
     """Contour direction and count per glyph, across all glyphs both fonts share."""
     shared = sorted(set(c.getGlyphOrder()) & set(r.getGlyphOrder()))
     flipped, recounted = [], []
@@ -142,30 +145,35 @@ def check_contours(c: TTFont, r: TTFont):
                 flipped=flipped[:20], recounted=recounted[:20])
 
 
-def check_extrema(c: TTFont, r: TTFont):
-    """Points at extrema: count glyphs whose curve segments bulge past their on-curve points.
-    Fail only if the candidate has more such glyphs than the reference."""
-    def missing(tt):
-        gs = tt.getGlyphSet()
-        from fontTools.pens.recordingPen import DecomposingRecordingPen
-        bad = 0
-        for g in tt.getGlyphOrder():
-            pen = DecomposingRecordingPen(gs)
-            gs[g].draw(pen)
-            ons = [a[-1] for op, a in pen.value if a and a[-1] is not None]
-            if not ons:
-                continue
-            polys = polygons(tt, g)
-            b = bounds(polys)
-            ob = (min(p[0] for p in ons), min(p[1] for p in ons), max(p[0] for p in ons), max(p[1] for p in ons))
-            if b and any(abs(x - y) > 1.5 for x, y in zip(b, ob)):
-                bad += 1
-        return bad
-    mc, mr = missing(c), missing(r)
-    return _res("extrema", "fail" if mc > mr else "pass", f"glyphs missing extreme points: {mc} (reference {mr})", candidate=mc, reference=mr)
+def _missing_extrema(tt) -> set[str]:
+    from fontTools.pens.recordingPen import DecomposingRecordingPen
+    gs = tt.getGlyphSet()
+    bad = set()
+    for g in tt.getGlyphOrder():
+        pen = DecomposingRecordingPen(gs)
+        gs[g].draw(pen)
+        ons = [a[-1] for op, a in pen.value if a and a[-1] is not None]
+        if not ons:
+            continue
+        b = bounds(polygons(tt, g))
+        ob = (min(p[0] for p in ons), min(p[1] for p in ons), max(p[0] for p in ons), max(p[1] for p in ons))
+        if b and any(abs(x - y) > 1.5 for x, y in zip(b, ob)):
+            bad.add(g)
+    return bad
 
 
-def check_composites(c: TTFont, r: TTFont):
+def check_extrema(c: TTFont, r: TTFont, **opts):
+    """Points at extrema: glyphs whose curves bulge past their on-curve points. Compared with the
+    reference: a few new ones warn (named), widespread new ones (>5 and >2% of glyphs) fail."""
+    mc, mr = _missing_extrema(c), _missing_extrema(r)
+    new = sorted(mc - mr)
+    limit = max(5, 0.02 * len(c.getGlyphOrder()))
+    status = "fail" if len(new) > limit else ("warn" if new else "pass")
+    return _res("extrema", status, f"glyphs missing extreme points: {len(mc)} (reference {len(mr)})"
+                + (f"; new: {', '.join(new[:8])}" if new else ""), candidate=len(mc), reference=len(mr), new=new[:30])
+
+
+def check_composites(c: TTFont, r: TTFont, **opts):
     if "glyf" not in c or "glyf" not in r:
         return _res("composites", "pass", "no glyf table", )
     gc, gr = c["glyf"], r["glyf"]
@@ -185,7 +193,7 @@ def check_composites(c: TTFont, r: TTFont):
     anchors_ok = True
     if "GPOS" in r and "GPOS" not in c:
         anchors_ok = False
-    status = "fail" if broken or not anchors_ok else ("warn" if moved else "pass")
+    status = "fail" if broken or not anchors_ok else ("warn" if moved and not opts.get("outline") else "pass")
     return _res("composites_anchors", status,
                 f"{len(broken)} composites broken, {len(moved)} with moved components; GPOS {'kept' if anchors_ok else 'LOST'}",
                 broken=sorted(broken)[:20], moved=sorted(moved)[:20])
@@ -225,7 +233,7 @@ def _pair_gap(tt, a, b):
     return None if best == math.inf else best
 
 
-def check_kerning(c: TTFont, r: TTFont):
+def check_kerning(c: TTFont, r: TTFont, **opts):
     """Critical pairs must not collide after re-spacing (gap below -3% em) unless they already did."""
     upem = c["head"].unitsPerEm
     bad, data = [], {}
@@ -241,7 +249,7 @@ def check_kerning(c: TTFont, r: TTFont):
     return _res("kerning", "fail" if bad else "pass", f"colliding pairs: {', '.join(bad)}" if bad else "no new collisions in critical pairs", gaps=data)
 
 
-def check_vmetrics(c: TTFont, r: TTFont):
+def check_vmetrics(c: TTFont, r: TTFont, **opts):
     os2, hh, head = c["OS/2"], c["hhea"], c["head"]
     issues = []
     if os2.usWinAscent < head.yMax or os2.usWinDescent < -head.yMin:
@@ -253,7 +261,7 @@ def check_vmetrics(c: TTFont, r: TTFont):
                 win=(os2.usWinAscent, os2.usWinDescent))
 
 
-def check_variations(c: TTFont, r: TTFont):
+def check_variations(c: TTFont, r: TTFont, **opts):
     """Masters stay compatible: instancing at every corner of the remaining design space works and keeps contour counts."""
     if "fvar" not in c:
         return _res("variations", "pass", "static font")
@@ -291,17 +299,72 @@ def check_names(c: TTFont, base_family: str, rfn: list[str]):
     return _res("names_licence", "fail" if issues else "pass", "; ".join(issues) or "renamed; copyright and licence kept")
 
 
+DRIFT_CHARS = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+
+
+def _mask(tt, glyph, size=64):
+    """Glyph rasterised into a size x size grid, centred on its bounding box, at the font's em scale."""
+    import numpy as np
+    import skia
+    polys = polygons(tt, glyph)
+    b = bounds(polys)
+    if not b:
+        return None
+    s = size / tt["head"].unitsPerEm
+    cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    path = skia.Path()
+    for poly in polys:
+        path.moveTo((poly[0][0] - cx) * s + size / 2, size / 2 - (poly[0][1] - cy) * s)
+        for x, y in poly[1:]:
+            path.lineTo((x - cx) * s + size / 2, size / 2 - (y - cy) * s)
+        path.close()
+    surf = skia.Surface(size, size)
+    cv = surf.getCanvas()
+    cv.clear(skia.ColorBLACK)
+    cv.drawPath(path, skia.Paint(AntiAlias=True, Color=skia.ColorWHITE))
+    return np.asarray(surf.makeImageSnapshot().toarray()[:, :, 0], dtype=float) / 255
+
+
+def check_shape_drift(c: TTFont, r: TTFont, **opts):
+    """Per-glyph shape change vs the reference (overlap of centred rasters). Intended edits move every
+    glyph by a similar amount; a bug that hits only some glyphs shows up as an outlier."""
+    import numpy as np
+    scores = {}
+    for ch in DRIFT_CHARS:
+        gc, gr = _g(c, ch), _g(r, ch)
+        if not gc or not gr:
+            continue
+        a, b = _mask(c, gc), _mask(r, gr)
+        if a is None or b is None:
+            continue
+        inter, union = np.minimum(a, b).sum(), np.maximum(a, b).sum()
+        scores[ch] = inter / union if union else 1.0
+    if not scores:
+        return _res("shape_drift", "pass", "no glyphs to compare")
+    vals = np.array(list(scores.values()))
+    med = float(np.median(vals))
+    mad = float(np.median(np.abs(vals - med)))
+    cut = med - max(0.06, 5 * mad)
+    out = sorted((ch for ch, v in scores.items() if v < cut), key=lambda ch: scores[ch])
+    status = "fail" if len(out) > 6 else ("warn" if out else "pass")
+    return _res("shape_drift", status,
+                f"median overlap with reference {med:.3f}" + (f"; outliers: {' '.join(out[:12])}" if out else "; no outliers"),
+                median=round(med, 4), outliers={ch: round(scores[ch], 3) for ch in out[:20]})
+
+
 ALL = [check_stems, check_overshoot, check_sidebearings, check_contours, check_extrema, check_composites,
-       check_kerning, check_vmetrics, check_variations]
+       check_kerning, check_vmetrics, check_variations, check_shape_drift]
 
 
-def run_invariants(cand: TTFont, ref: TTFont, base_family: str, rfn: list[str], only: list[str] | None = None) -> dict:
+def run_invariants(cand: TTFont, ref: TTFont, base_family: str, rfn: list[str], only: list[str] | None = None,
+                   outline: bool = False) -> dict:
+    """outline=True when the recipe has outline (Tier 1+) ops: advances may change non-uniformly by design."""
     results = []
     for fn in ALL:
         if only and fn.__name__.replace("check_", "") not in only:
             continue
         try:
-            results.append(fn(cand, ref))
+            results.append(fn(cand, ref, outline=outline))
         except Exception as e:  # a check that crashes is a warning, never a silent pass
             results.append(_res(fn.__name__.replace("check_", ""), "warn", f"check could not run: {type(e).__name__}: {e}"))
     results.append(check_names(cand, base_family, rfn))

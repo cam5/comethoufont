@@ -26,6 +26,12 @@ BASES = {
 }
 
 
+# Upstream sources for Tier 1 (checked by hand: the file GF's config builds from, at the pinned commit).
+SOURCES = {"fraunces": {"format": "designspace", "path": "sources/Roman/Fraunces.designspace"},
+           "bricolagegrotesque": {"format": "glyphs", "path": "sources/BricolageGrotesque.glyphs"},
+           "commissioner": {"format": "glyphs", "path": "sources/Commissioner.glyphs"}}
+
+
 def gh(*args):
     return subprocess.run(["gh", "api", *args], check=True, capture_output=True, text=True).stdout
 
@@ -76,7 +82,9 @@ def main():
             "license_id": {"OFL": "OFL-1.1", "APACHE2": "Apache-2.0", "UFL": "UFL-1.0"}.get(pb_field(meta, "license"), pb_field(meta, "license")),
             "gf_license_path": f"{d}/{lic_name}",
             "fonts": fonts,
-            "upstream": {"repo": up_repo, "commit": up_commit, "license_path": up_lic},
+            "upstream": {"repo": up_repo, "commit": up_commit, "license_path": up_lic,
+                         **({"source": SOURCES[key]} if key in SOURCES else {})},
+            "tier1": key in SOURCES,
         }
         print(key, out["bases"][key]["family"], len(fonts), "fonts; upstream licence:", up_lic, file=sys.stderr)
     OUT.parent.mkdir(parents=True, exist_ok=True)

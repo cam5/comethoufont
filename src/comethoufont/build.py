@@ -49,6 +49,75 @@ def _finalize(tt: TTFont, ctx) -> None:
             ctx.log.append("finalize: U+00A0 mapped to the space glyph")
 
 
+def _build_from_sources(r: dict, outline_ops: list, ctx) -> TTFont:
+    """Upstream sources -> outline ops on every master -> fontmake variable font (Tier 1 path).
+    With no outline ops (a reference build) the compiled result is cached."""
+    import hashlib, tempfile
+    from fontTools.designspaceLib import DesignSpaceDocument
+    import ufoLib2
+    from . import sources
+    us = r["base"].get("upstream_source")
+    if not us:
+        raise BuildError(f"{r['base']['family']} has no supported upstream sources")
+    try:
+        ds_path = sources.prepare(us)
+    except Exception as e:
+        raise BuildError(f"fetching sources: {e}") from e
+    # Unmodified (reference) builds go through the same repairs as edited ones, then are cached.
+    cached = ds_path.parent / f"_unmodified-{__version__}-VF.ttf"
+    if not outline_ops and cached.exists():
+        ctx.log.append("built from upstream sources (unmodified, cached)")
+        return fontio.load(cached.read_bytes())
+    from .ops.tier1.geom import Master, erase_open_corners, repair_component_mismatches
+    work = sources.working_copy(ds_path)
+    ds = DesignSpaceDocument.fromfile(str(work))
+    default = ds.findDefault()
+    fonts, masters, keys = {}, [], []
+    for s in ds.sources:
+        k = (s.path, s.layerName)
+        if k in keys:
+            continue
+        if s.path not in fonts:
+            fonts[s.path] = ufoLib2.Font.open(s.path)
+        keys.append(k)
+        masters.append(Master(fonts[s.path], s.layerName))
+    ctx.default_master = keys.index((default.path, default.layerName)) if default else 0
+    # pre-filters that depend on geometry must see the designer's outlines, not ours
+    for f in fonts.values():
+        flt = f.lib.get("com.github.googlei18n.ufo2ft.filters", [])
+        if any(x.get("name") == "eraseOpenCorners" for x in flt):
+            for m in masters:
+                if m.font is f:
+                    erase_open_corners(m)
+            f.lib["com.github.googlei18n.ufo2ft.filters"] = [x for x in flt if x.get("name") != "eraseOpenCorners"]
+    fixed = repair_component_mismatches(masters, ctx.default_master)
+    if fixed:
+        ctx.log.append(f"sources: unified components of {len(fixed)} glyphs that differed across masters ({', '.join(fixed[:5])})")
+    for i, o, op in outline_ops:
+        args = o.get("args", {})
+        try:
+            inspect.signature(op.fn).bind(masters, ctx, **args)
+        except TypeError as e:
+            raise BuildError(f"op {i} ({o['op']}): bad arguments: {e}") from e
+        try:
+            op.check(masters, args)
+            op.fn(masters, ctx, **args)
+        except opsmod.OpError as e:
+            raise BuildError(f"op {i} ({o['op']}): {e}") from e
+    for pth, f in fonts.items():
+        f.save(pth, overwrite=True)
+    out = Path(tempfile.mkdtemp(prefix="cmtf-vf-")) / "out-VF.ttf"
+    try:
+        sources.compile_variable(work, out)
+    except sources.SourceError as e:
+        raise BuildError(str(e)) from e
+    if not outline_ops:
+        import shutil
+        shutil.copyfile(out, cached)
+        ctx.log.append("built from upstream sources (unmodified)")
+    return fontio.load(out.read_bytes())
+
+
 def build(r: dict) -> Built:
     rcp.validate(r)
     r = copy.deepcopy(r)
@@ -63,10 +132,16 @@ def build(r: dict) -> Built:
     ctx = opsmod.Ctx(base_family=r["base"]["family"], rfn=report.rfn, recipe_id=r["id"])
     lic.check_new_name(r["name"]["family"], ctx.base_family, ctx.rfn)
 
-    tt = fontio.load(path)
-    created = tt["head"].created
-    for i, o in enumerate(r["ops"]):
-        op = opsmod.get(o["op"], o.get("v", 1))
+    created = TTFont(path, lazy=True)["head"].created
+    ops = [(i, o, opsmod.get(o["op"], o.get("v", 1))) for i, o in enumerate(r["ops"])]
+    outline_ops = [x for x in ops if x[2].tier >= 1]
+    if outline_ops or r["base"].get("build_from") == "upstream":
+        tt = _build_from_sources(r, outline_ops, ctx)
+    else:
+        tt = fontio.load(path)
+    for i, o, op in ops:
+        if op.tier >= 1:
+            continue
         args = o.get("args", {})
         try:
             inspect.signature(op.fn).bind(tt, ctx, **args)

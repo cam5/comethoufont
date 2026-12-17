@@ -25,8 +25,13 @@
       "upstream": {
         "repo": "undercasetype/Fraunces",
         "commit": "d6d385783609ceb11ac0f220f3abd9f1631c8a36",
-        "license_path": "OFL.txt"
-      }
+        "license_path": "OFL.txt",
+        "source": {
+          "format": "designspace",
+          "path": "sources/Roman/Fraunces.designspace"
+        }
+      },
+      "tier1": true
     },
     "recursive": {
       "family": "Recursive",
@@ -46,7 +51,8 @@
         "repo": "googlefonts/recursive",
         "commit": "071fc21f217781110d67e8d0bf5021f31cbdcb85",
         "license_path": "OFL.txt"
-      }
+      },
+      "tier1": false
     },
     "robotoflex": {
       "family": "Roboto Flex",
@@ -66,7 +72,8 @@
         "repo": "googlefonts/Roboto-Flex",
         "commit": "739e06dc46ebb14cddd88b9768a6c1504d4677f6",
         "license_path": "OFL.txt"
-      }
+      },
+      "tier1": false
     },
     "bricolagegrotesque": {
       "family": "Bricolage Grotesque",
@@ -85,8 +92,13 @@
       "upstream": {
         "repo": "googlefonts/bricolage",
         "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
-        "license_path": "OFL.txt"
-      }
+        "license_path": "OFL.txt",
+        "source": {
+          "format": "glyphs",
+          "path": "sources/BricolageGrotesque.glyphs"
+        }
+      },
+      "tier1": true
     },
     "commissioner": {
       "family": "Commissioner",
@@ -105,8 +117,13 @@
       "upstream": {
         "repo": "googlefonts/Commissioner",
         "commit": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
-        "license_path": "OFL.txt"
-      }
+        "license_path": "OFL.txt",
+        "source": {
+          "format": "glyphs",
+          "path": "sources/Commissioner.glyphs"
+        }
+      },
+      "tier1": true
     },
     "inter": {
       "family": "Inter",
@@ -132,7 +149,8 @@
         "repo": "googlefonts/inter",
         "commit": "66647c0bbbe41a850d79d9c76fb13add3378940f",
         "license_path": "LICENSE.txt"
-      }
+      },
+      "tier1": false
     }
   }
 }

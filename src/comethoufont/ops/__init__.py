@@ -19,6 +19,7 @@ class Ctx:
     rfn: list[str]
     recipe_id: str
     log: list[str] = field(default_factory=list)
+    default_master: int = 0
 
 
 @dataclass
@@ -56,3 +57,4 @@ def describe() -> list[dict]:
 
 # populate the registry
 from .tier0 import axes, features, spacing, vmetrics, names  # noqa: E402,F401
+from . import tier1  # noqa: E402,F401

@@ -1,0 +1,111 @@
+{
+  "schema": "comethoufont.recipe/1",
+  "id": "chirpwell-20261217-2860",
+  "name": {
+    "family": "Chirpwell"
+  },
+  "why": "Bricolage made soft and sunny: every corner rounded, x-height up 7%, horizontals thickened for lower contrast, spacing tightened. Outlines changed, not just settings.",
+  "base": {
+    "key": "bricolagegrotesque",
+    "family": "Bricolage Grotesque",
+    "license": {
+      "id": "OFL-1.1",
+      "rfn": null,
+      "copyright": null
+    },
+    "source": {
+      "kind": "gf-binary",
+      "repo": "google/fonts",
+      "commit": "214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+      "path": "ofl/bricolagegrotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682"
+    },
+    "upstream": {
+      "repo": "googlefonts/bricolage",
+      "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+      "license_path": "OFL.txt"
+    },
+    "upstream_source": {
+      "repo": "googlefonts/bricolage",
+      "commit": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
+      "format": "glyphs",
+      "path": "sources/BricolageGrotesque.glyphs"
+    }
+  },
+  "ops": [
+    {
+      "v": 1,
+      "op": "outline.xheight",
+      "args": {
+        "factor": 1.07
+      }
+    },
+    {
+      "v": 1,
+      "op": "outline.weight",
+      "args": {
+        "y": 0.3
+      }
+    },
+    {
+      "v": 1,
+      "op": "spacing.scale",
+      "args": {
+        "factor": 0.88
+      }
+    },
+    {
+      "v": 1,
+      "op": "outline.round_corners",
+      "args": {
+        "radius": 45
+      }
+    },
+    {
+      "v": 1,
+      "op": "axes.limit",
+      "args": {
+        "limits": {
+          "opsz": [
+            12,
+            36,
+            96
+          ],
+          "wdth": 100,
+          "wght": [
+            300,
+            600,
+            800
+          ]
+        }
+      }
+    },
+    {
+      "v": 1,
+      "op": "vmetrics.set",
+      "args": {
+        "preset": "ui-centered",
+        "center": "mid"
+      }
+    },
+    {
+      "op": "names.rename",
+      "v": 1,
+      "args": {
+        "family": "Chirpwell"
+      }
+    }
+  ],
+  "outputs": {
+    "subset": "latin",
+    "formats": [
+      "ttf",
+      "woff2"
+    ]
+  },
+  "tool": {
+    "comethoufont": "0.2.0"
+  },
+  "result": null,
+  "history": []
+}

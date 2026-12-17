@@ -34,7 +34,9 @@ def new(base: str, family: str, ops: list[dict] | None = None, italic: bool = Fa
             "license": {"id": info["license_id"], "rfn": None, "copyright": None},
             "source": {"kind": "gf-binary", "repo": meta["gf_repo"], "commit": meta["gf_commit"],
                        "path": f["path"], "sha256": f["sha256"]},
-            "upstream": info["upstream"],
+            "upstream": {k: v for k, v in info["upstream"].items() if k != "source"},
+            **({"upstream_source": {"repo": info["upstream"]["repo"], "commit": info["upstream"]["commit"],
+                                    **info["upstream"]["source"]}} if info["upstream"].get("source") else {}),
         },
         "ops": [{"v": 1, **o} if "v" not in o else o for o in ops],
         "outputs": {"subset": "latin", "formats": ["ttf", "woff2"]},
@@ -67,10 +69,24 @@ def validate(r: dict) -> None:
         raise RecipeError("names.rename must appear exactly once")
     if ops[-1]["args"].get("family") != r["name"]["family"]:
         raise RecipeError("names.rename family must equal name.family")
+    seen_tier0 = False
     for i, o in enumerate(ops):
         if not isinstance(o.get("args", {}), dict):
             raise RecipeError(f"op {i} args must be an object")
-        get(o["op"], o.get("v", 1))
+        op = get(o["op"], o.get("v", 1))
+        if op.tier >= 1:
+            if seen_tier0:
+                raise RecipeError(f"op {i} ({o['op']}) is an outline op; outline ops must come before Tier 0 ops")
+            us = r["base"].get("upstream_source") or {}
+            if not all(us.get(k) for k in ("repo", "commit", "path", "format")):
+                raise RecipeError(f"op {o['op']} edits outlines and needs base.upstream_source; "
+                                  f"{r['base']['family']} has no supported upstream sources yet")
+        else:
+            seen_tier0 = True
+    outline = [o["op"] for o in ops if get(o["op"], o.get("v", 1)).tier >= 1]
+    if "outline.round_corners" in outline and outline[-1] != "outline.round_corners":
+        raise RecipeError("outline.round_corners must be the last outline op: it splits curves at their "
+                          "extremes, and later ops would move those points off the extremes")
     if r["outputs"].get("subset", "latin") not in ("none", "latin", "latin-core", "ascii"):
         raise RecipeError("outputs.subset must be none, latin, latin-core or ascii")
 

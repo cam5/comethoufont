@@ -28,8 +28,19 @@ def polygons(font: TTFont, glyph: str, location: dict | None = None) -> list[lis
     gs = font.getGlyphSet(location=location) if location else font.getGlyphSet()
     pen = DecomposingRecordingPen(gs)
     gs[glyph].draw(pen)
+    return polygons_from_pen(pen.value)
+
+
+def ufo_polygons(layer, name: str) -> list[list[tuple[float, float]]]:
+    """Polygons of a UFO glyph (ufoLib2 layer), components decomposed."""
+    pen = DecomposingRecordingPen(layer)
+    layer[name].draw(pen)
+    return polygons_from_pen(pen.value)
+
+
+def polygons_from_pen(value) -> list[list[tuple[float, float]]]:
     polys, cur, start = [], [], None
-    for op, args in pen.value:
+    for op, args in value:
         if op == "moveTo":
             cur, start = [args[0]], args[0]
         elif op == "lineTo":
