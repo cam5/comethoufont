@@ -11,9 +11,23 @@ Working names: repo `comethoufont`, Python package `comethoufont`, CLI `comethou
 
 ## 1. Environment check results
 
-Run locally on 2026-12-17 (macOS arm64, Python 3.12 venv via uv). **The claude.ai
-sandbox has not been checked yet.** `scripts/doctor.py` (stdlib only) probes it; see
-§11, open question 1.
+Run locally on 2026-12-17 (macOS arm64, Python 3.12 venv via uv), then **in a claude.ai
+sandbox the same day** with `scripts/doctor.py` (stdlib only).
+
+**claude.ai sandbox results:** Linux x86_64, glibc 2.39, **Python 3.13**, **2 CPUs**, 64 GB free in tmp.
+
+| Host or tool | Sandbox result | Consequence |
+|---|---|---|
+| pypi.org, files.pythonhosted.org | ✅ | Wheels for every native dep exist for cp313 manylinux: fontTools, uharfbuzz, skia-python, skia-pathops, freetype-py, fontmake. |
+| raw.githubusercontent.com | ✅ | Main font fetch path, as planned. |
+| release-assets.githubusercontent.com | ✅ (unexpected) | Usable, but not relied on. |
+| **codeload.github.com** | ❌ **403** | **`pip install …/archive/….zip` will fail.** Install through git instead. |
+| github.com over plain HTTPS | 403 for a page GET | But **`git clone` over HTTPS works** (partial clone, 1.1 s). The proxy seems to allow git traffic and block web pages. |
+| api.github.com | ❌ 403 | Confirms: never use the API at session time. |
+| Headless browser | ✅ **google-chrome + Playwright importable** | Browser proofs are **available** in the sandbox. Still optional (other users' sandboxes may differ), but the specimen can be screenshot-tested in-session. |
+
+Allowlists may differ per user or organization, so `comethoufont doctor` stays the first
+skill step, and every fetch path has a fallback.
 
 | Assumption | Result | Consequence |
 |---|---|---|
@@ -104,9 +118,9 @@ comethoufont/
     test_ops_tier0.py  test_build_determinism.py  test_subset_gvar_regression.py  ...
 ```
 
-Install in the sandbox, as the skill's first step (no git needed, uses codeload):
-`pip install "comethoufont @ https://github.com/cam5/comethoufont/archive/refs/tags/v0.1.0.zip"`.
-**This requires the repo to be public** (§11, open question 2).
+Install in the sandbox, as the skill's first step (codeload is blocked there; git works):
+`pip install "comethoufont @ git+https://github.com/cam5/comethoufont@v0.1.0"`.
+The repo is public (done 2026-12-17). Fallback if git is blocked somewhere: publish to PyPI.
 
 ---
 
@@ -266,7 +280,8 @@ high-resolution raster (2048 px/em), as a field computation, not vision.
 
 ## 10. Risks
 
-1. **The claude.ai sandbox network allowlist is unverified.** Phase 1 needs pypi, files.pythonhosted.org, raw.githubusercontent.com, codeload.github.com, plus github.com if git is used. If raw is blocked, the plan breaks; the fallback would be shipping the 5 Phase 1 bases as a separate PyPI data package (fonts are OFL, so redistribution is allowed with the licence).
+1. **Sandbox network allowlist**: verified for one account (§1). It may differ for other users or orgs, and may change. If raw is blocked, the fallback is shipping the 5 Phase 1 bases as a separate PyPI data package (fonts are OFL, so redistribution is allowed with the licence). If git is blocked, install from PyPI.
+11. **2 CPUs in the sandbox**: fontmake and fontbakery runs are slower than locally. Time-box them and run Tier 1 builds one master set at a time.
 2. **Artifact iframe restrictions**: clipboard write and `download` may be blocked. Fallbacks are designed in (textarea, base64, CLI line). **First Phase 1 task: publish a 1 KB test artifact** and check both.
 3. **fontTools gvar subset bug** (above): worked around, regression-tested, report upstream.
 4. **Upstream sources differ from GF binaries**: gftools post-processing changes hidden axes, STAT and names. A Tier 1 build from source is not byte-comparable to the GF binary. The diffenator2 baseline is **our own build of the unmodified source**, not the GF file.
@@ -281,8 +296,8 @@ high-resolution raster (2048 px/em), as a field computation, not vision.
 
 ## 11. Open questions for you
 
-1. **Run the probe in claude.ai**: paste `scripts/doctor.py` into a claude.ai chat with code execution and ask it to run it, then paste the JSON here. This confirms §10.1 before I build on it.
-2. **Repo visibility**: I created `cam5/comethoufont` as **private**. The skill's install step needs a **public** repo (or a PyPI release) to `pip install` from a claude.ai sandbox without credentials. OK to make it public before Phase 1 ends?
+1. ~~Run the probe in claude.ai~~: done, results in §1.
+2. ~~Repo visibility~~: made public.
 3. **Phase 1 bases**, proposed for range and different Tier 0 levers:
    - **Fraunces**: soft "wonky" serif; SOFT/WONK/opsz (warm, 70s).
    - **Recursive**: casual/linear/mono axes; CASL/MONO/CRSV.
@@ -299,7 +314,7 @@ high-resolution raster (2048 px/em), as a field computation, not vision.
 1. Tier 2 (signature glyphs): keep the op interface, ship no ops.
 2. Terminal-style classification: report "unknown", lean on proofs.
 3. In-session diffenator2: keep in CI and Claude Code only.
-4. Browser (Playwright) proofs.
+4. Browser (Playwright) proofs (Chrome is available in the sandbox, so this is cheaper to keep than expected).
 5. Real-token in-context panel in the claude.ai half (generic components only); keep it for the Claude Code half.
 6. Tuned pool-distance weights (equal weights).
 7. Static-font fallback in the design-system package (variable only).
