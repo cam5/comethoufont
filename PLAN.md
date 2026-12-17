@@ -298,14 +298,8 @@ high-resolution raster (2048 px/em), as a field computation, not vision.
 
 1. ~~Run the probe in claude.ai~~: done, results in §1.
 2. ~~Repo visibility~~: made public.
-3. **Phase 1 bases**, proposed for range and different Tier 0 levers:
-   - **Fraunces**: soft "wonky" serif; SOFT/WONK/opsz (warm, 70s).
-   - **Recursive**: casual/linear/mono axes; CASL/MONO/CRSV.
-   - **Roboto Flex**: parametric (XTRA, YTLC, XOPQ…), close to the common pool by default but moves far once modified. It is the test case for unhiding axes.
-   - **Bricolage Grotesque**: quirky grotesque with opsz/wdth.
-   - **Commissioner**: flare/volume axes (FLAR, VOLM).
-   It's missing a high-contrast text serif (for example Newsreader or Literata). Swap one in?
-4. **Common-pool reference font in the grid**: default Inter. Fine?
+3. ~~Phase 1 bases~~: approved as proposed: Fraunces, Recursive, Roboto Flex, Bricolage Grotesque, Commissioner (no serif swap).
+4. ~~Common-pool reference font~~: Inter, approved.
 
 ---
 
